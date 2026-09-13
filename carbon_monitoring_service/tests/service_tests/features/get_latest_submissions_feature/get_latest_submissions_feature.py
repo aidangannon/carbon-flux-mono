@@ -1,4 +1,4 @@
-from datetime import datetime, timezone, timedelta
+from datetime import datetime, timezone, timedelta, UTC
 
 from carbon_monitoring_service.src.infrastructure.icos import (
     SubmissionObjectIdMalformed,
@@ -39,7 +39,7 @@ def test_when_no_submissions_are_available_for_site(
 def test_when_submission_url_is_malformed(
     get_latest_submissions_feature: GetLatestSubmissionsContext,
 ):
-    submission_time = datetime.now(tz=timezone.utc)
+    submission_time = datetime.now(tz=UTC)
 
     ctx = get_latest_submissions_feature
     ctx.runner \
@@ -53,7 +53,7 @@ def test_when_submission_url_is_malformed(
 def test_when_a_submission_is_has_already_been_processed_for_the_site(
     get_latest_submissions_feature: GetLatestSubmissionsContext,
 ):
-    submission_time = datetime.now(tz=timezone.utc)
+    submission_time = datetime.now(tz=UTC)
 
     ctx = get_latest_submissions_feature
     ctx.runner \
@@ -68,7 +68,7 @@ def test_when_a_submission_is_has_already_been_processed_for_the_site(
 def test_when_a_submission_is_deleted_for_site(
     get_latest_submissions_feature: GetLatestSubmissionsContext,
 ):
-    last_fetched_for_site = datetime.now(tz=timezone.utc)
+    last_fetched_for_site = datetime.now(tz=UTC)
     submission_time = last_fetched_for_site - timedelta(days=5)
 
     ctx = get_latest_submissions_feature
@@ -84,7 +84,7 @@ def test_when_a_submission_is_deleted_for_site(
 def test_when_a_new_submission_is_added_for_site(
     get_latest_submissions_feature: GetLatestSubmissionsContext,
 ):
-    submission_time = datetime.now(tz=timezone.utc)
+    submission_time = datetime.now(tz=UTC)
     last_fetched_for_site = submission_time - timedelta(days=1)
 
     ctx = get_latest_submissions_feature
@@ -102,7 +102,7 @@ def test_when_a_new_submission_is_added_for_site(
 def test_when_first_submission_is_added_for_site(
     get_latest_submissions_feature: GetLatestSubmissionsContext,
 ):
-    submission_time = datetime.now(tz=timezone.utc)
+    submission_time = datetime.now(tz=UTC)
 
     ctx = get_latest_submissions_feature
     ctx.runner \
@@ -117,8 +117,8 @@ def test_when_first_submission_is_added_for_site(
 def test_when_multiple_submissions_are_added_for_different_sites(
     get_latest_submissions_feature: GetLatestSubmissionsContext,
 ):
-    submission_time = datetime.now(tz=timezone.utc)
-    last_fetched = datetime.now(tz=timezone.utc) - timedelta(days=5)
+    submission_time = datetime.now(tz=UTC)
+    last_fetched = datetime.now(tz=UTC) - timedelta(days=5)
 
     ctx = get_latest_submissions_feature
     ctx.runner \
