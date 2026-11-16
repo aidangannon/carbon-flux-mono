@@ -1,0 +1,28 @@
+A user say wants to buy a carbon credit which specifies number of tonnes of co2 and an amount of time
+The whole system can say for x amount of time this credit was fulfiled and can be set to COMPLETE
+
+CreditOrder
+- id
+- amount: int (number of credits bought)
+- project: str (id of the project which contains site of the verification, aka who which company the money was given to)
+- state: COMPLETE | IN_PROGRESS | FAILED
+- time_duration (upper bound of how long it will take for the removal to complete)
+- order_meta: {desc, title} (metadata about the order, for example what specific thing the credits purchase offsets)
+
+Project
+- id
+- site_id
+- name
+- location: {lat, long}
+- description
+
+EddyCovarianceMeasurement
+- id
+- project_id
+- value
+- from: datetime
+- until: datetime
+
+there can then be a view in the UI that shows the progress of the carbon sequestration
+
+This system is specifically for agricultural carbon offsetting like with regenerative farms etc
