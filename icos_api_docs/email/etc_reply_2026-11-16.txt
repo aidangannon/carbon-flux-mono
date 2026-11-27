@@ -1,0 +1,219 @@
+From: Simone Sabbatini <simone.sabbatini@cmcc.it>
+Date: Mon, 16 Nov 2026 12:14:10 +0100
+Subject: Re: ICOS ETC Eddy Flux Raw ASCII daily archive - Data format documentation
+
+Dear Aidan,
+thanks for your interest in ICOS Ecosystem Eddy Covariance raw data files.
+I'm sorry to hear that you had some troubles in their interpretation.
+However, most of your doubts are easily explained by the available
+documentation, and I can answer all of your points, except number 7, which
+will be added soon as we are working on it, but didn't complete this yet.
+You will find *my reply* below your text. *An important premise: the raw
+files are not edited by ETC. We follow a strict transparency and tracking
+policy in which we strongly recommend that the files are transferred from
+the datalogger directly to the Carbon Portal, so that not only the ETC, but
+not even the station team is allowed to edit them, intentionally or by
+accident. An MD5 checksum is calculated and sent by the SmartFlux2, and
+recalculated when received: if they don't match, the files are not used
+during the processing by the ETC. *
+If you wish, I am also curious to know how you are using this raw data
+
+Best Regards
+Simone
+
+Il giorno lun 16 nov 2026 alle ore 01:53 Aidan Gannon <
+aidanwilliamgannon@gmail.com> ha scritto:
+
+> Hi Simone,
+>
+> Thanks for getting back to me, and sorry my first email was vague. Here
+> are two example files from FR-Lqu (Gill HS-50 + LI-7200, logged by a LI-COR
+> SmartFlux2, logger L10):
+>
+> - FR-Lqu_EC_20261111_L10_F01.zip, PID 11676/5cVpkbwPH8TsfIoeTVD-ann2
+> - FR-Lqu_EC_20261112_L10_F01.zip, PID 11676/FE3LIzI57dh6OTchFMwTAO9r
+>
+> I've attached one half-hour from the first file
+> (FR-Lqu_EC_202611110030_L10_F01.csv: 36,000 rows at 20 Hz, 40 columns). The
+> only format document I've found is "ICOS Ecosystem Instructions for Raw
+> Data Format for CO2 Eddy Covariance Measurements" (v20180810). Tables 1a/1b
+> cover the column names and units well, but a few fields aren't fully
+> defined there:
+>
+*The document is the right one. *
+
+>
+> 1. SA_DIAG_TYPE / SA_DIAG_VALUE
+> SA_DIAG_TYPE cycles through 10 addresses (01 to 10, one per record), but
+> the HS-50/HS-100 manual I have lists only 6 status addresses. In the
+> attached file, addresses 01-07 and 09 hold constant values (18, 38, 04, 00,
+> 00, 02, ff, ff), while 08 and 10 change (e.g. 6a/72/6c and 51/4c/49). What
+> do addresses 07-10 mean, and which Gill manual or firmware version
+> documents them?
+>
+*Not sure which manual version you are using. When we wrote the
+Instructions we were referring to Doc. No 1199-PS-0035 Issue 1 March 2017
+(attached). As you can see at page 36, section 14.2, there are the 11
+status addresses described. From 7 to 10 they refer to the inclinometer.
+Pages 37 to 39 describe the interpretation of each of the Status Data for
+each address, including the inclinometer. This field cycles from 01 to 10
+during normal operation, and is set to 00 when the sonic is in an error
+status.   *
+
+>
+> 2. GA_CHKSUM
+> Values are 3-digit decimals from 000 to 255. I tried recomputing it from
+> each CSV row (sum of bytes mod 256, XOR, with and without the timestamp)
+> and matched only about 1 in 256 rows, which is chance. Is it computed over
+> the LI-7200's original output record before the SmartFlux/ETC reformatting?
+> Which algorithm does it use, and can a user actually verify it from these
+> files?
+>
+*As mentioned above, ETC is not reformatting the raw data files. They are
+as they come from the SmartFlux, which creates this ICOS .csv version of
+the files following exactly this ICOS Instruction, and so you should refer
+to the LICOR manual for its interpretation. Now, on the CHK column indeed
+there is not much info in the LICOR manual. As this checksum is generated
+in the .ghg file, my assumption is that these checksums refers to the
+records therein, and the SmartFlux simply copies this value in the ICOS
+files. *
+
+>
+> 3. GA_DIAG_CODE
+> It's 8191 for the whole file. The 2018 document says this value "will be
+> converted by ETC". What conversion is that, and can you confirm the bit
+> layout you use (I'm assuming the LI-7200 diagnostic word, where 8191 means
+> all flags OK)?
+>
+*This sentence refers to the processing phase: this means that the
+interpretation of the GA_DIAG_CODE is done by us during the processing, and
+will be reflected on the output files. I confirm that the code you find in
+this file is exactly the one issued by the LICOR system.   *
+
+>
+> A few other things I couldn't find in the ICOS documentation:
+>
+> 4. Is there a newer version of the raw format instructions than 20180810?
+> It references the LI-7200 manual from Oct 2016, and I'm not sure it still
+> matches current SmartFlux2 / LI-7200RS output.
+>
+*See above: this is the most recent version of the Instruction. Even if it
+refers to an old version of the LICOR manual, its most recent updates
+didn't change the ICOS file structure, that is following exactly this
+Instruction document.*
+
+
+> 5. Archive structure: each daily zip contains 48 half-hourly zips, each
+> holding one CSV, and the last one is timestamped 0000 of the next day (end
+> of the half-hour). Is this nesting documented anywhere, and is it the same
+> for all stations?
+>
+*The fact that the file timestamp refers to the end of the half-hour is in
+the same Instruction document. The fact that the files are then archived on
+daily zip seems to be hard to find indeed: we will work with the CP to
+improve this (unless @Alex Vermeulen <alex.vermeulen@mgeo.lu.se> can
+address us to the right source).  *
+
+> 6. Time reference: the spec says raw timestamps are local standard time,
+> and the portal's acquisition interval for these files runs 23:00Z to
+> 23:00Z. Can you confirm the in-file TIMESTAMP is always LST (UTC+1 here)
+> and never UTC?
+>
+*I confirm the in-file TIMESTAMP is always LST, while the CP reports
+everything in UTC. *
+
+> 7. Header and metadata files: are the external ECHEADER files, and the
+> BADM that maps each logger/file and column to an instrument and serial
+> number, available to users? The L2 archive's INST file has
+> GRP_INST/GRP_INSTPAIR/GRP_INSTOM but no logger or file mapping, so I can't
+> tell which instrument wrote which column of an L10_F01 file.
+>
+*No, unfortunately this is not yet available. In addition to the groups
+that you mentioned, also the group VARINFO has some info linking the
+variables in output to the sensors that measured them. But no mapping
+relative to the raw files is reported, as the raw files are not part of the
+L2 archive. However, we are working to find the best strategy to export
+this info to the users as well*
+
+> 8. Is there an up-to-date list of which sensor models and firmware
+> versions are in use, so I can cross-reference against the right datasheets?
+>
+*I am not sure I got your point: the sensor models used and their firmware
+as reported by the station teams are in the GRP_INST.*
+
+>
+> Thanks again for your help, and sorry for the long list.
+>
+> Best regards,
+> Aidan
+>
+> On Fri, 9 Jan 2026 at 17:19, Simone Sabbatini <simone.sabbatini@cmcc.it>
+> wrote:
+>
+>> Dear Aidan,
+>> I was forwarded your email but to be honest I am struggling a bit in
+>> understanding what you are having trouble with. Could you please provide a
+>> PID of one or two raw files where you found problems, and explain in some
+>> more details what is not clear using these two files as an example?
+>>
+>> Thanks and all the best
+>> Simone from ICOS ETC
+>>
+>> ---------- Forwarded message ---------
+>> Da: Aidan Gannon <aidanwilliamgannon@gmail.com>
+>> Date: gio 8 gen 2026 alle ore 13:23
+>> Subject: Fwd: ICOS ETC Eddy Flux Raw ASCII daily archive - Data format
+>> documentation
+>> To: <info@icos-etc.eu>
+>>
+>>
+>>
+>>
+>> *From:* Aidan Gannon <aidanwilliamgannon@gmail.com>
+>> *Date:* 4 January 2026 at 13:29:29 GMT
+>> *To:* Alex.Vermeulen@nateko.lu.se, zheng.duan@nateko.lu.se,
+>> Wouter.Peters@wur.nl
+>> *Subject:* *ICOS ETC Eddy Flux Raw ASCII daily archive - Data format
+>> documentation*
+>>
+>> ﻿
+>> Hi All,
+>>
+>> I've been tinkering with some of the ICOS raw flux data and applying my
+>> own Eddy covariance calculations. Thank you for providing such a brilliant
+>> python SDK as well as sparql apis to make this data access possible and
+>> open to anyone who's remotely interested.
+>>
+>> After some frantic searching over the past week, I've been unable to find
+>> any reasonable or accurate data format for the Raw ASCII sensor data files.
+>>
+>> Found a data format file from 2018, and I've been cross referencing that
+>> with the HS-50 & HS-100 and LI-7200 sensor datasheets; but a few things
+>> seem to be inconsistent.
+>>
+>> I've not been able to decipher the GA_CHECKSUM. Also the HS-50 & HS-100
+>> datasheets mention 6 cyclic status codes, but the SA_DIAG_TYPE shows 10.
+>>
+>> If anyone could point me in the right direction to some up to date
+>> documentation and instrument datasheets for cross referencing I would
+>> really appreciate it.
+>>
+>> Thanks.
+>>
+>>
+>>
+>> --
+>> Simone Sabbatini
+>> >> Euro-Mediterranean Centre on Climate Change (CMCC) - IAFES Division
+>> >> ICOS Ecosystem Thematic Centre
+>> c/o University of Tuscia - DIBAF - Viterbo (IT)
+>> phone: +39 0761 357261 <+39%200761%20357261>
+>>
+>
+
+-- 
+Simone Sabbatini
+>> Euro-Mediterranean Centre on Climate Change (CMCC) - IAFES Division
+>> ICOS Ecosystem Thematic Centre
+c/o University of Tuscia - DIBAF - Viterbo (IT)
+phone: +39 0761 357261

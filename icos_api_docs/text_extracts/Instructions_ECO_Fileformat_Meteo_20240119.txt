@@ -1,0 +1,862 @@
+
+
+===== page 1 =====
+
+                                                                     ICOS Ecosystem Instructions
+                                                                     METEO DATA FILE FORMAT
+
+                                                                     Version: 20240119
+
+
+
+
+                                        INSTRUCTIONS FOR
+
+              METEOROLOGICAL DATA
+                                            FORMAT
+
+
+
+
+
+
+
+
+
+
+
+
+ Version              Release date             Summary of changes
+ 20170901             20170901                 Added G_SF in Table 1
+ 20171013             20171013                 Changed file name structure requiring 2 digits for logger and file
+                                               ID.  Clarified  how  to  submit  TIMESTAMP        and  missing  values.
+                                               Clarified the header format
+ 20180321             20180321                 Improved explanation on the use of the H and V indexes in the
+                                               variable names. Clarified the use of instrument units, when not
+                                               mandatory and the units.
+ 20180419             20180419                 Added SW_T_BODY as variable (used in some radiometer)
+ 20180502             20180502                 Added SW_DIF as variable.
+ 20180615             20180615                 Changed the units of PA (from Pa to kPa) and SWC (from m3 m-3
+                                               to %) to be in line with international standards.
+ 20190419             20190419                 Corrected   an   inconsistency   with   WDT   Instructions   (WTD   is
+                                               negative  when  below  ground).  Added  that  a  custom  code  for
+                                               meteo  file  preparation  is  allowed.     Specified  that  in  case  of
+                                               missing  lines  it  is  not  mandatory  to  fill  in  them  with  series  of
+                                               missing values.
+
+===== page 2 =====
+
+                                                                         ICOS Ecosystem Instructions
+                                                                         METEO DATA FILE FORMAT
+
+                                                                         Version: 20240119
+
+ 20200522               20200522                  Added how to prepare a file containing only one precipitation
+                                                  measurement
+ 20211223               20211223                  Clarified that non-ICOS variables will not be processed, but will
+                                                  be stored
+ 20230809               20230809                  Updated the options in case of files with the same content and
+                                                  checksum (e.g. only one P or SNOW_DEPTH variable)
+ 20240119               20240119                  Updated the list of variables to include those related to the tree
+                                                  diameter (RBH and CBH)
+
+The ICOS protocols and the derived Instructions documents can be changed and amended in time, because
+new methods become available or to improve their clearness. For this reason, it is crucial to keep track of the
+versions and differences.
+
+===== page 3 =====
+
+                                                                                                            ICOS Ecosystem Instructions
+                                                                                                            METEO DATA FILE FORMAT
+
+                                                                                                            Version: 20240119
+
+
+CONTENTS
+
+INTRODUCTION ................................................................................................................................................. 2
+        Summary on implementations and hardware setup for data acquisition ................................................ 2
+VARIABLES STRUCTURE ..................................................................................................................................... 3
+        Definitions ................................................................................................................................................. 3
+    Variable names .............................................................................................................................................. 3
+        Positional qualifier indices meaning and definition .................................................................................. 4
+            Horizontal position index (H) ................................................................................................................. 4
+            Vertical position (V) ............................................................................................................................... 4
+            Replicates (R) ......................................................................................................................................... 4
+        Adding sensors........................................................................................................................................... 4
+        Example of variable names composition ................................................................................................... 5
+FILE FORMAT ..................................................................................................................................................... 6
+            Special case: file with only one constant variable (e.g. precipitation)                                                .................................................. 6
+        File name ................................................................................................................................................... 7
+        External header file name ......................................................................................................................... 7
+        ASCII format specifications ........................................................................................................................ 7
+        Binary format specifications ...................................................................................................................... 9
+    Use of custom codes for file preparation .................................................................................................... 10
+    Metadata and non-continuous information ............................................................................................... 10
+EXAMPLES ........................................................................................................................................................ 11
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                                                                          1
+
+
+===== page 4 =====
+
+                                                                        ICOS Ecosystem Instructions
+                                                                        METEO DATA FILE FORMAT
+
+                                                                        Version: 20240119
+
+INTRODUCTION
+
+
+The  following  document  describes  the  accepted  formatting  and  file  structure  and  name  for  the
+submission of continuous        low-frequency (seconds to minute) meteorological                  raw data in ICOS. This
+group  of  variables  includes      all  the  meteo  and  soil  climate  sensors  installed  following  the  ICOS
+protocols.
+Summary on implementations and hardware setup for data acquisition
+
+All the information on how to collect the measurements following the ICOS standard                          is reported in
+the relative protocols and instruction documents. Here a summary                    is made in order to contextualize
+the  file  format  information       , but   it  does  not  constitute  an  instruction  document               for  actual
+implementation.
+
+The time resolution of low      -frequency variables submitted will be different for the different variables
+reported in Table 1. These variables can be arranged in three different groups: 1) Soil meteorological
+sensors; 2) Radiation sensors; 3) Other sensors.
+
+Each group has a different minimum acquisition frequency: 1/60 Hz (one measurement every 60 s)
+for the soil meteo and precipitation, 1/20 Hz (one measurement every 20 s) for the radiation and
+1/30 Hz (one measurement every 30 s) for all the other sensors. Higher frequencies are possible, if
+compatible with logger memory and internet connection of the station but need to be discussed
+with the ETC. More information can be found in the specific measurement Instruction documents.
+
+Different loggers can be used but their clocks must be synchronised                   via GPS or NTP, also with the
+EC data logging system. The data can be recorded in multiple files                  but each file can contain only
+variables with the same time resolution.
+
+
+
+
+
+
+
+
+
+This Instruction document is based on the following ICOS Ecosystem protocols:
+    -    Instructions for: Meteorology; Radiations; Precipitations; Soil meteorological variables; Water Table
+         Depth;
+    -    Discussions between MSA and ETC;
+    -    Requirements on data collection, traceability, processing, standardization and distribution in the
+         Data Life Cycle, Data Policy and Data Licence.
+
+
+
+                                                                                                                           2
+
+
+===== page 5 =====
+
+                                                                        ICOS Ecosystem Instructions
+                                                                        METEO DATA FILE FORMAT
+
+                                                                        Version: 20240119
+
+VARIABLES STRUCTURE
+
+Definitions
+
+In  order  to   help  the  document  interpretation  and  enhance  clearness  it  is  useful  to  define  the
+meaning of the names used:
+
+         Sensor: it is the physical instrument generating a signal or a timeseries (e.g. a thermometer)
+         Variable: it is the definition of the quantity measured by the sensor in ecological/physical
+         meaning (e.g. air temperature)
+
+         Variable code: it is a standard code, defined by ETC in agreement with other international
+         standards, that identifies the variable (e.g. TA)
+
+         Variable name: it is the name that must be used as label to identify a given variable measured
+         by a given sensor or that has been subject to post             -processing. It is composed by the variable
+         code and one or more suffixes and parameters (e.g. TA_IU, TA_1_1_1, …)
+
+
+Variable names
+
+Data  must  be     submitted  per  single  sensor,  e.g.  in  case  of  5  different  vertical  arrays  of  5  soil
+temperature  sensors  each  (profiles),  25  variables  are  expected.  The  variable  name  used  in  the
+submission  is  composed  by  a  variable  code  (Table  1)  and  three  numeric  digits  se                   parated  by
+underscore. The three digits (positional qualifiers) identify univocally the variable submitted and link
+it to the sensor:
+                                                      VAR_H_V_R
+
+VAR = is the official variable code (Table 1), only alphabetic characters and underscores, all capital.
+H = horizontal position index       , integer number
+V = vertical position index     , integer number
+R = replicate index    , integer number
+
+In case of instrument units, the suffix _IU is interposed between the variable code and the positional
+indices:
+
+                                                   VAR_IU_H_V_R
+
+Note that the instrument units are not needed for in a number of cases. Refer to the table 1 and
+text thereafter for more details.
+
+
+
+                                                                                                                            3
+
+
+===== page 6 =====
+
+                                                                        ICOS Ecosystem Instructions
+                                                                        METEO DATA FILE FORMAT
+
+                                                                        Version: 20240119
+
+Positional qualifier indices meaning and definition
+
+Horizontal position index (H): each value identifies one location in the horizontal plane for a specific
+variable, so the datasets with the same H index value for a given variable are collected in the same
+position in the horizontal plane. For example all the datasets associated to sensors measuring the
+same  variable     in  a  vertical  profile  will  have  the  same  H  qualifier.      This  means  that  two  sensors
+measuring different variables (e.g. temperature and radiation) in the same horizontal location can
+have different H values.
+
+Vertical position (V): indexes must be in order, starting from the highest (for example V=1 for the
+highest temperature sensor of a profile or for the higher, i.e. more superficial, soil temperature
+sensor in a profile). The order can be disrupt in case of addition of new sensors in an existing profile.
+The indexes are assigned on the basis of the relative position for each vertical profile separately.
+Similarly to the H index it is assigned separately for each variable and also for each location. This
+means that two  sensors  measuring  two  different  variables  (e.g.  soil  temperature  and  soil  water
+content) could have different V indexes even if installed at the same depth. The same is valid for
+two sensors measuring the same variable but installed at two different locations. See the example
+below for more info.
+
+Replicates  (R):  index  identifying  a  variable  measured  in  the  same  position  (H  and  V)  but  with
+different sensors. Two collocated sensors should be considered “replicates” if the differences in the
+values  measured  are  mainly  due  to  differences  in  the  instruments/technique                      and  not  to  the
+difference in the position (i.e. if the effect of spatial heterogeneity has a minor role). This is clearly
+different for different variables. For example two radiometers for incoming radiation at 1 meter of
+distance could be considered replicates while two soil water content sensors at the same distance
+could be treated as different positions (different H values).
+
+
+Adding sensors
+
+When a new sensor for a given variable is added in the horizontal space in a position not yet sampled
+for that variable, a new value of the H qualifier is added.
+When a new level is added in an existing vertical profile the whole profile should be renamed to
+follow the rule described above. In exceptional case it is possible to discuss with the ETC the
+possibility to use a different code (even if not in the correct order) and the information in the
+metadata will be used to consider the real relative position and rename the whole profile by the
+ETC.
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                            4
+
+
+===== page 7 =====
+
+                                                                     ICOS Ecosystem Instructions
+                                                                     METEO DATA FILE FORMAT
+
+                                                                     Version: 20240119
+
+Example of variable names composition
+
+Two profiles of soil temperature        are installed   in two different horizonta     l positions: the first profile
+has four sensors at -2, -5, -10 and -30 cm; the second profile has 3 sensors, one at               -5 and two at -30
+cm (two different sensor, A and B). The codes will be:
+
+
+
+               Sensor position             Sensor depth            Variable name               Comment
+                   Profile 1                    -2 cm                 TS_1_1_1
+                   Profile 1                    -5 cm                 TS_1_2_1
+                   Profile 1                   -10 cm                 TS_1_3_1
+                   Profile 1                   -30 cm                 TS_1_4_1
+                   Profile 2                    -5 cm                 TS_2_1_1
+                   Profile 2                   -30 cm                 TS_2_2_1                  Sensor A
+                   Profile 2                   -30 cm                 TS_2_2_2                  Sensor B
+
+Note that the sensors at -30 cm in the two profiles have different V index even if the depth is the
+same. This because the V index is assigned independently in each location.
+
+If after a period of operation two new sensors are added, one in a new position at -30 cm and the
+other along profile number 2 at -20 cm the codes will become:
+
+
+
+               Sensor position             Sensor depth            Variable name               Comment
+                   Profile 1                    -2 cm                 TS_1_1_1
+                   Profile 1                    -5 cm                 TS_1_2_1
+                   Profile 1                   -10 cm                 TS_1_3_1
+                   Profile 1                   -30 cm                 TS_1_4_1
+                   Profile 2                    -5 cm                 TS_2_1_1
+                   Profile 2                   -20 cm                 TS_2_2_1                New added
+                   Profile 2                   -30 cm                 TS_2_3_1                  Sensor A
+                   Profile 2                   -30 cm                 TS_2_3_2                  Sensor B
+                   Profile 3                   -30 cm                 TS_3_1_1                New added
+
+
+
+
+
+
+
+
+                                                                                                                      5
+
+
+===== page 8 =====
+
+                                                                        ICOS Ecosystem Instructions
+                                                                        METEO DATA FILE FORMAT
+
+                                                                        Version: 20240119
+
+FILE FORMAT
+
+
+Two formats are accepted for           meteorological data files: ASCII and binary. Each file must contain                  1
+day of measurements. The order of t             he variables is not relevant        but a header     must be submitted
+reporting the variable      names using the codes reported in Table 1 and the relative suffixes (note: for
+the updated version of the table always refer to the version online in the ICOS ETC portal: www.icos-
+etc.eu).  Variables  with  codes  different  from  the  ones  reported  in  Table  1 will  be  stored  in  the
+repository  at  the  Carbon  Portal,  but  they  will  be  recognised  as  non-ICOS  variables,  and  will  be
+ignored during QAQC and processing. Variables have to be sent in both physical and instrument
+units. In case the instrument output is already in physical units, t               here is no need to replicate data.
+Physical units of the variables must be those indicated in Table 1.
+
+Each  row  in  the  file  must  contain  a  single  record  and  timestamp  has  to  report  the  moment  of
+sampling, truncated at the relevant time resolution, in Local Standard Time (without Daylight Saving
+Time). The formatting of timestamp and missing data is different between ASCII and binary files,
+and is described in the respective sections (see below). For ASCII format, t                   he minimum number of
+digits must correspond to the resolution of the sensor, as found in the instruments manual.                              The
+data format must be consistent with time: all the characteristics selected by the PI among those
+listed in the present document cannot be changed, unless agreed with the ETC.                           The timestamp is
+used in the processing and for this reason it is not needed, in case of entire lines missing, to fill in
+them artificially with all missing values (i.e. the file can be shorted than the expected length in case
+of issues with all the sensors or the logger).
+
+
+
+Special case: file with only one constant variable (e.g. precipitation)
+
+The data ingestion system in the Carbon Portal is based on the checksum of the                          files. In case two
+files  have  identical  checksum  (identical  content)  only          the one arriving  first     is imported. This is a
+situation  that  can  easily  happen  if  a  file  containing  only       the  timestamp(s)       and  one  precipitation
+measurement column (also with the IU version) is submitted by two or more station, in particular in
+a period of no rain (all zeros and same timestamps). The same can happen for the snow depth in
+periods without snow.
+
+In this situation one of the following solutions must be used:
+
+    •    (ASCII files only): compress the file: in that way the file name of the ASCII file will be part of
+         the content of the archive and the checksum will be unique.
+
+    •    Use the internal header with at least a redundant line having the site ID or the serial number
+         of the data logger included.
+
+    •    Add a column with data that will vary and make the file unique: this can be also a non-ICOS
+         variable   (e.g.  voltage  or  temperature  of  the  logger)         or  even  a  random  number, the          only
+         purpose is to make the file unique.
+
+                                                                                                                            6
+
+
+===== page 9 =====
+
+                                                                     ICOS Ecosystem Instructions
+                                                                     METEO DATA FILE FORMAT
+
+                                                                     Version: 20240119
+
+
+
+File name
+
+The raw bio-meteorological (BM) data           filename must follow the structure:
+
+                                CC-###_BM_YYYYMMDD_LLN_FFN.zzz
+
+where:
+    −    CC-### is the official station code (case sensitive)
+    −    YYYYMMDD is the time stamp indicating the day of measurements
+    −    LN (2 digits) is the logger number (each logger must be identified by a unique number)
+    −    FN (2  digits) is the  number of  the  file  generated  by  the  logger  (in  case  multiple files  are
+         generated in the same logger each file must be identified by a unique number)
+    −   .zzz is the file extension. Accepted extensions: .csv for ASCII uncompressed files; .zip for ASCII
+        compressed files; .bin for binary files; .dat is accepted for both ASCII and binary formats.
+
+
+External header file name
+
+An external header file must be submitted directly to the ETC through the PI Area for each type of
+file (see description below), even if a header is present in the raw data files. This file must have the
+following name structure:
+
+
+
+                     CC-###_BMHEADER_YYYYMMDDHHMM_LLN_FFN.csv
+
+where all the variable parameters are the same of the raw data file except for the timestamp that
+must report the starting date and time of validity of the header. Whenever the structure of the raw
+data files will change, a new header must be submitted. Header file format can only be in comma
+separated value format with .csv extension.
+
+It is important to note that in case of change of the data file content and structure (and consequently
+the header) for the day when this happens there will be two data files, and a new header file will be
+needed. This will be reflected in a new file number in both the file names (FFN). See the examples
+at the end of this section.
+
+
+ASCII format specifications
+
+ASCII files must be comma-separated, possibly compressed (*.zip) to save transfer time (but not
+mandatory). They may or may not contain one or more header lines, one of them reporting the
+
+                                                                                                                       7
+
+
+===== page 10 =====
+
+                                                                       ICOS Ecosystem Instructions
+                                                                       METEO DATA FILE FORMAT
+
+                                                                       Version: 20240119
+
+variable names. For each type of file, i.e. for each combination of logger and file numbers (LN and
+FN in the filename), a header must be sent as a separate ASCII, comma                  -separated file, independently
+from the choice of the PI to embed it or not also in the           file. This external header file will be composed
+of 1 line only, listing the variables in the order they are reported in the raw files, and according to
+the codes indicated in Table 1. The external header file must only be sent before (in the same day
+of) the first data submission event, and then only when a change will occur,                     in the same day when
+it becomes valid (before midnight). The (new) header will be considered valid for all the data files
+received starting from the date and time reported in the header filename, and until replaced with a
+new one. Fields in both the external and, if present, in the internal header must be put between
+double quotes (“ - ASCII code: 34). Both the header and the data must be comma                      -separated (, - ASCII
+code: 44), with the end of line indicated by a combination of carriage return (CR                      - ASCII code: 13)
+and line feed (LF    - ASCII code: 10), and the dot (.        - ASCII code 46) as decimal mark. Information on
+the raw file structure must be reported to the ETC via the BADM system, in                        cluding file number,
+logger  number,  number  of  header          -lines  (if  embedded)  and  header  line  number  reporting  the
+variable names (if embedded).
+
+The  timestamp  must  be  in  the  first  column  (variable  name  TIMESTAMP)  for  each  record  in  the
+numeric format YYYYMMDDHHMMSS.SS truncated at the relevant time resolution as shown in the
+examples below. Alternatively, a string between double quotes correspondin                     g to the same structure
+will also be accepted.      Missing data will be accepted either as            -9999 (without decimal digits, i.e.         -
+9999.000 not accepted), NaN (numeric), or “NaN” (string between double quotes).
+
+
+
+       Examples of time stamp – data collected on November 24                  th 2015
+
+       Sensor with 60 seconds time resolution:
+       - first timestamp of the file: 201511240001;
+       - last timestamp of the file: 201511250000.
+
+       Sensor with 30 seconds time resolution:
+       - first timestamp of the file: 20151124000030;
+       - last timestamp of the file: 20151125000000.
+
+       Sensor with 20 seconds time resolution:
+       - first timestamp of the file: 20151124000020;
+       - last timestamp of the file: 20151125000000.
+
+       The three datasets would be in different files because of different time resolutions. Note
+       that the TIMESTAMP has been truncated at the relevant time resolution.
+
+
+
+
+                                                                                                                           8
+
+
+===== page 11 =====
+
+                                                                       ICOS Ecosystem Instructions
+                                                                       METEO DATA FILE FORMAT
+
+                                                                       Version: 20240119
+
+Binary format specifications
+
+The binary files may or may not have a comma             -separated ASCII header included, made of 2 or more
+lines with one of them reporting the variable names in the order they are reported in the raw files,
+and according to the codes indicated in Table 1, and one th               e corresponding data type. Data will be
+reported below as sequences of binary values. Binary data can be only of the types: signed and
+unsigned  longword;  signed  and  unsigned  halfword;  4              -byte  and  8-byte  standard  floating  point
+(standard  IEEE   -754).  The  unsigned  longword  will  be  used  only  for  the  timestamps.  The  latter  2
+formats consist of a single sign bit, an eight        -bit and eleven-bit binary exponent respectively, and a
+23-bit and 52-bit significand respectively. For each type of file, i.e. for each combination of logger
+and file numbers (LN and FN in the filename), a header containing the names of the variables using
+the  codes  defined  in  Tab.  1  must  be  submitted  in  a  separate  ASCII,  comma-separated  file,
+independently from the choice of the PI to embed it or not in the file. This external header file will
+be composed of 2 lines, the first listing the variables in the order they are reported in the raw files,
+and according to the codes indicated in Table 1; and the second indicating the corresponding data
+type. Labels for the data type must be:
+
+
+
+             Data type label                    Data type description
+             U_LONG                             Unsigned longword
+             LONG                               Signed longword
+             U_HALF                             Unsigned halfword
+             HALF                               Signed halfword
+             IEEE_4                             4-byte standard floating point
+             IEEE_8                             8-byte standard floating point
+
+
+This header file must be sent before (in the same day of) the first data submission event, and then
+only when a change will occur, in the same day when it becomes valid (before midnight). The (new)
+header  will  be  considered  valid  for  all  the  data  files  received  starting  from  the  date  and  time
+reported in the header filename, and until replaced with a new one. Fields in the header must be
+between double quotes (“ - ASCII code: 34) and comma separated (, - ASCII code: 44). The end of
+line must be the combination of carriage return (CR - ASCII code: 13) and line feed (LF - ASCII code:
+10).  Information  on  the  raw  file  structure  must  be  reported  to  the  ETC  via  the  BADM  system,
+including file number, logger number, number of header-lines (if embedded), header line number
+reporting  variable     names  (if  embedded),  and  header  line           number     containing  the  data  type  (if
+embedded). The timestamp must be split in two columns, the first reporting the seconds from an
+epoch date, the other the nanoseconds (variable names: TIMESTAMP_DLSS and TIMESTAMP_DLNS
+respectively) for each record. The epoch date and time zone must be reported in the BADM. Missing
+data must be as defined in the IEEE-754 standard: the infinity is represented with an exponent made
+of all 1 bits, and the fraction made of all 0 bits. NaN is also represented by an all-1-bits exponent,
+
+                                                                                                                          9
+
+
+===== page 12 =====
+
+                                                                      ICOS Ecosystem Instructions
+                                                                      METEO DATA FILE FORMAT
+
+                                                                      Version: 20240119
+
+but the fraction will be composed of anything except all 0 bits. For both, the sign will be 0 for positive
+and 1 for negative sign.
+
+Note:   TOB1  files  from  Campbell  Scientific  dataloggers  are  compliant  with  the  scheme  above,
+provided that they are set correctly (e.g. with the reported data types)
+
+
+Use of custom codes for file preparation
+
+Although the most safe and preferred option is to have the data logger preparing already the ICOS
+compliant file and submitting it to the Carbon Portal,            it is possible to use custom codes or software
+to perform specific actions. In particular it is possible to do timestamp formatting, filename creation,
+variables labelling, saving and compressing file, submission to the CP, conversion in physical units,
+merging of two files in the same day, filling missing lines to prepare complete files (although not
+needed).
+
+In case of use of custom codes it is requested to prepare, store and submit when requested all the
+codes used and one example of each file in the two versions 1) as collected by the logger and 2) the
+final result (i.e. the input and output of the code).
+
+
+Metadata and non-continuous information
+
+Metadata and variables relevant for the meteorological measurements must be reported using the
+BADM system. These include the description of all the sensors used, their characteristics, setup and
+position, the mapping between sensor and               variables produced including the logger identification
+and all the calibration, maintenance and disturbance events. More information about the BADM
+system, including how to fill and use it and the list of the metadata to be submitted are reported in
+the relative instruction documents.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                        10
+
+
+===== page 13 =====
+
+                                                                     ICOS Ecosystem Instructions
+                                                                     METEO DATA FILE FORMAT
+
+                                                                     Version: 20240119
+
+EXAMPLES
+
+In   a   station   with   code   FI-Hyy,   on   September   6   th 2015   there   are   three   sensors   collecting
+meteorological data at three different time resolutions: S1 (60 seconds), S2 (30 seconds) and S3 (20
+seconds). The sensors with resolution 60 and 30 seconds are in the same logger (L                   01), the other in
+a different logger (L02). Having different time resolution they will have to be stored in different files
+with names:
+        S1: FI-Hyy_BM_20150906_L01_F01.csv
+        S2: FI-Hyy_BM_20150906_L01_F02.csv
+        S3: FI-Hyy_BM_20150906_L02_F01.csv
+And their header files (submitted only one time when created) will be named:
+        S1: FI-Hyy_BMHEADER_201509060000_L01_F01.csv
+        S2: FI-Hyy_BMHEADER_201509060000_L01_F02.csv
+        S3: FI-Hyy_BMHEADER_201509060000_L02_F01.csv
+
+On November 11th 2015 at 11:25 a second sensor with 60 seconds resolution (S4) is added to the
+logger L1 and registered in the same file with S1 because they have the same time resolution: two
+files will be created (one with one sensor until 11:25 and one with two sensors                    from 11:25) with
+different file number. On that day these are the files expected:
+
+        S1 (data until 11:25): FI-Hyy_BM_20151111_L01_F01.csv
+        S2: FI-Hyy_BM_20151111_L01_F02.csv
+        S1+S4 (data from 11:25): FI-Hyy_BM_20151111_L01_F03.csv
+        S3: FI-Hyy_BM_20151111_L02_F01.csv
+
+Also a new external header file is created:
+
+        S1+S4 (header valid from 11:25): FI        -Hyy_BMHEADER_201511111125_L01_F03.csv
+
+From the day after (November 12          th in the example) the old file (F     01 in logger L01) is not anymore
+produced, and then logger L01 will produce files named F02 and F03:
+
+        S1+S4: FI-Hyy_BM_20151112_L01_F03.csv
+        S2: FI-Hyy_BM_20151112_L01_F02.csv
+        S3: FI-Hyy_BM_20151112_L02_F01.csv
+
+The  header  file  relative  to  file  F03  of  logger  L01  does  not  need  to  be  sent  again.  If  a  second
+modification to the file structure will occur in the future, the file numeration will go on (i.e. “missing”
+file numbers due to previous changes like F01 in the example will not be created again).
+
+                                                                                                                     11
+
+
+===== page 14 =====
+
+                                                                       ICOS Ecosystem Instructions
+                                                                       METEO DATA FILE FORMAT
+
+                                                                       Version: 20240119
+
+This example holds true not only when adding sensors, but for whatever change may occur to the
+data file structure. When sending a new header file, there is no need to map again all the variables
+in the data file via the BADM, but only those that have been                 added in the file, if any. This includes,
+for example, variables in output         from new sensors, but also variables          from sensors already in place
+and previously recorded in a different file          . Any other information that changed must be promptly
+communicated   usi      ng   as   usually   the   BADM   system   (e.g.   removal   of   sensors,   change   of
+position/height, etc.)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                         12
+
+
+===== page 15 =====
+
+                                                                         ICOS Ecosystem Instructions
+                                                                         METEO DATA FILE FORMAT
+
+                                                                         Version: 20240119
+
+Table 1. Meteorological and climatic variable codes, units         and descriptions. Sign convention for physical units:
+G→positive when downward (through the plate); WTD               → negative if below soil surface (positive only in case
+of flooding); Radiations→all  positive.  Refer to the table  on  the  ETC  portal for updated  versions.             Variable
+“TIMESTAMP”  is only  used  in  ASCII  files, variables  “TIMESTAMP_DLSS”  and “TIMESTAMP_DLNS”  are only
+used in binary files.
+
+ Variable code                       Units                    Description
+ TIMESTAMP                           Date                     Time in the form YYYYMMDDHHMMSS.ss
+ TIMESTAMP_DLSS                      seconds                  Seconds since the epoch reference date
+ TIMESTAMP_DLNS                      nanoseconds              Nanoseconds from the beginning of the second
+ TS                                  °C                       Soil temperature
+ SWC                                 %                        Soil water content
+ G                                   W m-2                    Soil heat flux
+ G_SF                                µV (W m-2)-1             calibration/sensitivity factor of G
+ G_ISCAL                             dimensionless            calibration flag for G (without digits)
+ WCP                                 Pa                       Water column pressure (for WTD calculation)
+ WTD                                 m                        Water table depth
+ TA                                  °C                       Air temperature
+ PA                                  kPa                      Air pressure
+ RH                                  %                        Relative humidity
+ LW_T_BODY                           °C                       Body temperature of LW sensor
+ SW_T_BODY                           °C                       Body temperature of SW sensor (when measured)
+ SW_IN                               W m-2                    ShortWave incoming radiation
+ SW_OUT                              W m-2                    ShortWave outgoing radiation
+ SW_DIF                              W m-2                    ShortWave diffuse radiation
+ LW_IN                               W m-2                    LongWave incoming radiation (corrected for T_BODY)
+ LW_OUT                              W m-2                    LongWave outgoing radiation (corrected for T_BODY)
+ PPFD_IN                             μmol m-2 s-1             Photosynthetic photon flux density incoming
+ PPFD_OUT                            μmol m-2 s-1             Photosynthetic photon flux density outgoing
+ PPFD_DIF                            μmol m-2 s-1             Photosynthetic photon flux density diffuse
+ PPFD_BC_IN                          μmol m-2 s-1             PPFD below canopy incoming
+ PPFD_BC_OUT                         μmol m-2 s-1             PPFD below canopy outgoing
+ P                                   mm                       Precipitation
+ P_SNOW                              mm                       Snow Fall
+ THROUGHFALL                         mm                       Throughfall
+ STEMFLOW                            mm                       Stem flow
+ WS                                  m s-1                    Wind speed
+ WD                                  degrees N                Wind direction respect to geographic north
+ D_SNOW                              cm                       Snow depth
+ CBH                                 μm                       Circumference at breast height
+ RBH                                 μm                       Radius at breast height
+
+All the variables must be submitted in both physical and instrument units except WTD (WCP will be
+also in IU), LW_T_BODY and SW_T_BODY (directly as temperature because equation is fixed) and
+sensors where IU are identical to the physical units. Specific cases can be discussed with the ETC.
+
+
+                                                                                                                            13
+
+
+===== page 16 =====
+
+                                                                       ICOS Ecosystem Instructions
+                                                                       METEO DATA FILE FORMAT
+
+                                                                       Version: 20240119
+
+For the instrument unit version of         any given variable, the variable name to be used is composed by
+the code reported in Table 1 of the corresponding variable with the addition of the suffix _IU before
+the  H_V_R  triplet  (e.g.  SW_IN_1_1_1  is  the  global  radiation  expressed  in  physical  units,  w                 hile
+SW_IN_IU_1_1_1 is the same variable expressed in instrument units).
+
+The instrument units have to be those of the signal sent by the instrument to the logger, and then
+used into the equations to convert them in physical units. That signal will often, but not always, be
+a voltage value. If it is a voltage, instrument units a          re expected to be mV        . The equation to covert
+instrument units in physical units must be reported using the BADM (variable INST_CALIB_FUNC)
+and must take into consideration the units used by the sensor.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                         14

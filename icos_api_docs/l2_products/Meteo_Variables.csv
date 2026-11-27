@@ -1,0 +1,33 @@
+VARIABLE NAME,VARIABLE DESCRIPTION,UNIT
+TIMESTAMP_START,ISO timestamp start of averaging period (up to a 12-digit integer as specified by the data's temporal resolution),yyyymmddHHMM
+TIMESTAMP_END,ISO timestamp end of averaging period (up to a 12-digit integer as specified by the data's temporal resolution),yyyymmddHHMM
+D_SNOW,Snow depth,cm
+G,Soil heat flux,W m-2
+G_ISCAL,calibration flag for G (without digits),nondimensional
+G_SF,calibration/sensitivity factor of G,µV (W m-2)-1
+LW_IN,LongWave incoming radiation (corrected for T_BODY),W m-2
+LW_OUT,LongWave outgoing radiation (corrected for T_BODY),W m-2
+LW_T_BODY,Body temperature of LW sensor,deg C
+P,Precipitation,mm
+P_SNOW,Snow Fall,mm
+PA,Air pressure,kPa
+PPFD_BC_IN,PPFD below canopy incoming,µmolPhotons m-2 s-1
+PPFD_BC_OUT,PPFD below canopy outgoing,µmolPhotons m-2 s-1
+PPFD_DIF,Photosynthetic photon flux density diffuse,µmolPhotons m-2 s-1
+PPFD_IN,Photosynthetic photon flux density incoming,µmolPhotons m-2 s-1
+PPFD_OUT,Photosynthetic photon flux density outgoing,µmolPhotons m-2 s-1
+RH,Relative humidity,%
+SG,Soil heat storage flux ,W m-2
+STEMFLOW,Stem flow,mm
+SW_DIF,ShortWave diffuse radiation,W m-2
+SW_IN,ShortWave incoming radiation,W m-2
+SW_OUT,ShortWave outgoing radiation,W m-2
+SW_T_BODY,Body temperature of SW sensor (when measured),deg C
+SWC,Soil water content,%
+TA,Air temperature,deg C
+THROUGHFALL,Throughfall,mm
+TS,Soil temperature,deg C
+WCP,Water column pressure (for WTD calculation),Pa
+WD,Wind direction respect to geographic north,degrees N
+WS,Wind speed,m s-1
+WTD,Water table depth,m

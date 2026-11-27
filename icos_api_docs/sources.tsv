@@ -1,0 +1,63 @@
+local_path	source_url
+etc_format_docs/Instructions_ECO_Fileformat_EC_20180810.pdf	https://fileshare.icos-cp.eu/s/dP7pRPGLnLd6jwA/download
+etc_format_docs/Instructions_ECO_EC_CO2_20240119.pdf	https://fileshare.icos-cp.eu/s/J7DjCmA6jL6QWFb/download
+badm/instructions/Instructions_ECO_Using_BADM_20171013.pdf	https://fileshare.icos-cp.eu/s/ssdn6HtopXcGXFZ/download
+l2_products/ICOSETC_Archive_product_description.pdf	https://data.icos-cp.eu/objects/kxHPYpZF-l-VRFHaWpLrBlba
+l2_products/ICOSETC_AuxData_product_description.pdf	https://data.icos-cp.eu/objects/4TYcTMhpRFy7SE9irv8zP1QV
+l2_products/AuxData_Variables.csv	https://data.icos-cp.eu/objects/4EhU78dkDOJj9KkWA0iBplqM
+l2_products/superseded/ICOSETC_Fluxes_product_description.pdf (superseded, renamed with date)	https://data.icos-cp.eu/objects/_Vb_c34v0nfTA_fG0kiIAmXM
+l2_products/superseded/Fluxes_Variables.csv (superseded, renamed with date)	https://data.icos-cp.eu/objects/tive6J2GP6n0kQcokzYXTr7W
+l2_products/ICOSETC_FLUXNET_HH_product_description.pdf	https://data.icos-cp.eu/objects/OQYIy6J8mvXCklu3M7uqOX7E
+l2_products/superseded/Fluxnet_Variables.csv (superseded, renamed with date)	https://data.icos-cp.eu/objects/x4W1OhRrHkVmY_a-8Y4lF0tI
+l2_products/superseded/ICOSETC_Meteo_product_description.pdf (superseded, renamed with date)	https://data.icos-cp.eu/objects/AOceWQsLL6wjS2fKUylSKsrY
+l2_products/Meteo_Variables.csv	https://data.icos-cp.eu/objects/rlIMSsmAoDi2W3W44rGzQI3X
+l2_products/superseded/ICOSETC_MeteoSens_product_description.pdf (superseded, renamed with date)	https://data.icos-cp.eu/objects/H51Y34JoWmUffyKoNIpDVg2I
+badm/instructions/BADM_system_slides.pdf	https://fileshare.icos-cp.eu/s/NJsf3cE8GBZf2Bb/download
+badm/instructions/Instructions_ECO_Ancillary_Grassland_20200316.pdf	https://fileshare.icos-cp.eu/s/DCkoY9Z3r6KzsxY/download
+badm/instructions/Instructions_ECO_Species_20231128.pdf	https://fileshare.icos-cp.eu/s/cDmsmBYEi6swgQy/download
+badm/instructions/Instructions_ECO_SiteDescription_20161220.pdf	https://fileshare.icos-cp.eu/s/WGcibMCMR4nFJp5/download
+badm/templates/ICOSBADM_MeteoMeas_20240119.xlsx	https://fileshare.icos-cp.eu/s/2o2kRXqLXE5oxtA/download
+badm/templates/ICOSBADM_Allometric_20180626.xlsx	https://fileshare.icos-cp.eu/s/79WySPL6mW5THjD/download
+badm/templates/ICOSBADM_DHP_20200728.xlsx	https://fileshare.icos-cp.eu/s/7f7iNwdr53Gz4dD/download
+badm/templates/ICOSBADM_DataRec_20190620.xlsx	https://fileshare.icos-cp.eu/s/7LFEmxdnEtJCWde/download
+badm/templates/ASSICOSBADM_SiteDescr_20210429.xlsx	https://fileshare.icos-cp.eu/s/ARTJPiZEAitZRzo/download
+badm/templates/ASSICOSBADM_InstManag_20240119.xlsx	https://fileshare.icos-cp.eu/s/BDjjpLzWFyJDt3b/download
+badm/templates/ICOSBADM_Litter_20211216.xlsx	https://fileshare.icos-cp.eu/s/dNrdNG2izTzE7jd/download
+badm/templates/ICOSBADM_Tree_20240119.xlsx	https://fileshare.icos-cp.eu/s/e4zBgC4yiqQrYBc/download
+badm/templates/ICOSBADM_StationDescr_20210429.xlsx	https://fileshare.icos-cp.eu/s/gGwbMpiFAczXAcJ/download
+badm/templates/ICOSBADM_WT_SNOW_depths_20220627.xlsx	https://fileshare.icos-cp.eu/s/GNTSL3tET9m45ZW/download
+badm/templates/ASSICOSBADM_Snow_20211216.xlsx	https://fileshare.icos-cp.eu/s/i2k63WNiYmmWsf9/download
+badm/templates/ASSICOSBADM_EC_RawProcessing_20260727.xlsx	https://fileshare.icos-cp.eu/s/j84Wg2fi5FyeciN/download
+badm/templates/ASSICOSBADM_VegCover_20261028.xlsx	https://fileshare.icos-cp.eu/s/KTWkej3rFTLrsZ8/download
+badm/templates/ICOSBADM_Instruments_20240119.xlsx	https://fileshare.icos-cp.eu/s/mKxJMzS8SS5njmN/download
+badm/templates/ICOSBADM_AGB_20210104.xlsx	https://fileshare.icos-cp.eu/s/NgReE7cHf7RcgRy/download
+badm/templates/ICOSBADM_FoliarSampling_20210727.xlsx	https://fileshare.icos-cp.eu/s/PRqFSma6pFctM97/download
+badm/templates/ICOSBADM_SamplingScheme_20211223.xlsx	https://fileshare.icos-cp.eu/s/PtyWBaLRm6foDDq/download
+badm/templates/ICOSBADM_GAI_20200316.xlsx	https://fileshare.icos-cp.eu/s/qpGCCnbiapfStwR/download
+badm/templates/ASSICOSBADM_Soil_20211216.xlsx	https://fileshare.icos-cp.eu/s/rtiykYGLQNdJd83/download
+badm/templates/ICOSBADM_Storage_20240119.xlsx	https://fileshare.icos-cp.eu/s/tKcCtsLbQjWZLA3/download
+badm/templates/ICOSBADM_SoilSampling_20240119.xlsx	https://fileshare.icos-cp.eu/s/tWkyrgQ6xqLQTeB/download
+badm/templates/ICOSBADM_Camera_20260812.xlsx	https://fileshare.icos-cp.eu/s/woaenzAcTXTiXPi/download
+badm/templates/ICOSBADM_EC_20220805.xlsx	https://fileshare.icos-cp.eu/s/x4zA2kW3FqRSaPP/download
+badm/templates/ICOSBADM_Management_Disturbances_20260720.xlsx	https://fileshare.icos-cp.eu/s/xjjcJqpjWx5EjEE/download
+badm/templates/ICOSBADM_TeamDescr_20210429.xlsx	https://fileshare.icos-cp.eu/s/XZoPsjEsAmQ3eRj/download
+badm/templates/ICOSBADM_SPP_20210628.xlsx	https://fileshare.icos-cp.eu/s/YTiGw957k8PJL3T/download
+badm/templates/ICOSBADM_Soil_Info_20211216.xlsx	https://fileshare.icos-cp.eu/s/ZsiFCfbTddaBxHF/download
+etc_format_docs/Instructions_ECO_Fileformat_Meteo_20240119.pdf	https://fileshare.icos-cp.eu/s/CmAbK4dm57CRW2e/download
+etc_format_docs/Instructions_ECO_FileFormat_Storage_20211223.pdf	https://fileshare.icos-cp.eu/s/95X48ZzCr7tkJ4K/download
+l2_products/ICOSETC_Fluxes_product_description_2025-02-17.pdf	https://data.icos-cp.eu/objects/05AXmrt_a4kLVbBGFAHfGO81
+l2_products/Fluxes_Variables_2025-02-17.csv	https://data.icos-cp.eu/objects/E0KJJERYMTDbg4PfW26xazhk
+l2_products/ICOSETC_Meteo_MeteoSens_product_description_2025-04-01.pdf	https://data.icos-cp.eu/objects/mVOzK06c92a1L8DPQS1DYi5z
+instrument_manuals/1199-PS-0035_HS50_and_HS100_Manual_Issue_1_11042017.pdf	attachment on ETC email 2026-11-16 (Simone Sabbatini)
+sample_data/ICOSETC_FR-Lqu_ANCILLARY_INTERIM_L2.csv	~/Downloads (from FR-Lqu L2 archive)
+carbon_portal/api_readmes/meta_README.md	https://github.com/ICOS-Carbon-Portal/meta
+carbon_portal/api_readmes/data_README.md	https://github.com/ICOS-Carbon-Portal/data
+carbon_portal/api_readmes/icoscp_pylib_docs/	https://github.com/ICOS-Carbon-Portal/pylib/tree/master/docs/icoscp
+carbon_portal/cpmeta_ontology.ttl	https://meta.icos-cp.eu/ontologies/cpmeta/
+l2_products/ICOSETC_BIF_description.pdf	https://data.icos-cp.eu/objects/GbvksWIH5zCFUkZhJiKqmeRB
+badm/instructions/Instructions_ECO_FoliarSampling_LMA_20210614.pdf	https://fileshare.icos-cp.eu/s/HkNAggzeckXTQcM/download
+l2_products/bif_variable_descriptions/BIF_Ancillary_Variables.csv	https://data.icos-cp.eu/objects/ORTfUb0CRBGRUtFzlyv0GH1u
+l2_products/bif_variable_descriptions/BIF_ControlledVocabulary.csv	https://data.icos-cp.eu/objects/6yjgj5X0hkj_wYr7l3fyn5LP
+l2_products/bif_variable_descriptions/BIF_SiteInfo_Variables.csv	https://data.icos-cp.eu/objects/6Pl6oDDXJtHQESQcaN2PXSRJ
+l2_products/bif_variable_descriptions/BIF_VarInfo_Variables.csv	https://data.icos-cp.eu/objects/F4niR0vSsBMA1Yld_fv1a4d7
+l2_products/bif_variable_descriptions/BIF_Instruments_Variables.csv	https://data.icos-cp.eu/objects/Cb5Ru541EZlbXZN2nMqZWreT

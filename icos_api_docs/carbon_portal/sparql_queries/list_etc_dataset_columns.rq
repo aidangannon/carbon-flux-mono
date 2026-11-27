@@ -1,0 +1,14 @@
+prefix cpmeta: <http://meta.icos-cp.eu/ontologies/cpmeta/>
+prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+select ?dataset ?colTitle ?valType ?valLabel ?unit ?quantityKind ?optional ?isRegex ?comment where {
+  ?spec cpmeta:hasDataTheme <http://meta.icos-cp.eu/resources/themes/ecosystem> ; cpmeta:containsDataset ?dataset .
+  FILTER(contains(str(?spec), "etc"))
+  ?dataset cpmeta:hasColumn ?col .
+  ?col cpmeta:hasColumnTitle ?colTitle ; cpmeta:hasValueType ?valType .
+  OPTIONAL { ?valType rdfs:label ?valLabel }
+  OPTIONAL { ?valType rdfs:comment ?comment }
+  OPTIONAL { ?valType cpmeta:hasUnit ?unit }
+  OPTIONAL { ?valType cpmeta:hasQuantityKind/rdfs:label ?quantityKind }
+  OPTIONAL { ?col cpmeta:isOptionalColumn ?optional }
+  OPTIONAL { ?col cpmeta:isRegexColumn ?isRegex }
+} order by ?dataset ?colTitle

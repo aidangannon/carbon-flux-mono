@@ -1,0 +1,557 @@
+
+
+===== page 1 =====
+
+                                          ICOS Ecosystem Instructions
+                                          STATION DESCRIPTION
+
+                                          Version: 20161220
+
+
+
+
+                        INSTRUCTIONS FOR
+
+           STATION DESCRIPTION
+how to describe the station and history of
+              the monitored ecosystem
+
+
+
+
+
+
+
+
+
+Version      Release date    Summary of changes
+
+
+
+
+
+
+
+===== page 2 =====
+
+                                                                                                            ICOS Ecosystem Instructions
+                                                                                                            STATION DESCRIPTION
+
+                                                                                                            Version: 20161220
+
+
+CONTENTS
+
+SUMMARY ......................................................................................................................................................... 2
+MEASUREMENTS ............................................................................................................................................... 3
+    Location and organization ............................................................................................................................. 3
+            Geographic location and time zone ....................................................................................................... 3
+            Land ownership and tower organization ............................................................................................... 3
+    Average Climate ............................................................................................................................................ 3
+    History of disturbances and management .................................................................................................... 4
+            Historical land uses ................................................................................................................................ 4
+            Historical managements ........................................................................................................................ 4
+            Historical abiotic disturbance events .................................................................................................... 4
+            Historical biotic disturbance events ...................................................................................................... 4
+SUBMISSION ...................................................................................................................................................... 5
+PROCESSING ...................................................................................................................................................... 9
+    Data processing ............................................................................................................................................. 9
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                                                                          1
+
+
+===== page 3 =====
+
+                                                                         ICOS Ecosystem Instructions
+                                                                         STATION DESCRIPTION
+
+                                                                         Version: 20161220
+
+
+SUMMARY
+
+
+The “Station description and historical information” instruction document contains guidelines to
+acquire  and  report  all  the  descriptive  information  required  to  characterize  the  station  at  the
+beginning   of   the   ICOS   period.   Such   information   concerns             mainly   the   station     location   and
+organization, the average climate conditions (temperature, precipitation, wind direction, radiation),
+and the history of disturbances and management.                   The document is structured in three different
+sections:
+
+    -    Measurements: in this section it is described how and where collect the needed information
+
+    -    Submission: it is the section related to the data preparation and submission to the ETC. It
+         includes the list of all the parameters, the correct formatting and how to submit them to the
+         database. It is linked to the BADM system, used to submit the metadata (and not continuous
+         measurements)
+
+    -    Processing:     in  this  section  the  station  description  information  that  are  calculated  and
+         extracted by the ETC are reported.
+
+It is important to remind that the exact application of the protocol at site level is also discussed with
+ETC in order to find agreed solutions for specific cases. If a specific part is relevant only for a specific
+ecosystem  or  site  Class  this  is  also  reported  in  the  document.              Please  also  note  that      the  Site
+characterization Instructions are also part of the general description of the ecosystem but more
+focused on the actual vegetation type and related parameters.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+This Instruction document is based on the following ICOS Ecosystem protocols:
+    -    Saunders et al. “ Site characterisation, management, disturbance and lateral fluxes (CMDL)”
+
+
+
+                                                                                                                             2
+
+
+===== page 4 =====
+
+                                                                      ICOS Ecosystem Instructions
+                                                                      STATION DESCRIPTION
+
+                                                                      Version: 20161220
+
+MEASUREMENTS
+
+
+The data related to this group of information are in general not directly measured, or better, it is
+not  always  necessary  to  setup  ad  hoc  measurements  to  report  it.  Indeed,  they  include  general
+information on the station at the beginning of the ICOS period useful for the end user to gain an
+overall understanding of the ecosystem, along with a description of the ecosystem history, as long
+as  records are  available,  by  which  systematic  or  episodic  events  that  could have  determined  or
+characterized the current ecosystem state.
+
+
+Location and organization
+
+Geographic location and time zone
+The exact location of all the sensors and sampling/measurements points is a crucial information and
+it is expressed in relative  terms       with   respect to a  Main Reference  Point with known geographic
+coordinates. This reference point should be in close proximity to the eddy covariance (EC) system.
+It is suggested to use as reference point one specific corner of the tower (possibly the North corner
+but is not mandatory) or the mast/tripod where the EC is mounted.
+The geographic coordinates of the Main Reference Point must be collected with a GPS (long term
+average of the positions to reduce the random error, possibly with differential correction) and also
+evaluated using online platforms in order to control that the position is correct. The coordinates
+must be reported as latitude and longitude, using the WGS84 as datum and with at least 5 decimal
+digits as precision.
+
+Based  on  the  geographic  location  also  the  time  zone  must  be  reported.  Since  all  the  data  are
+collected and submitted using local time without daylight saving time (DST) it is needed to report
+also the difference respect to UTC.
+
+Land ownership and tower organization
+
+General  information  about  the  station  organization  includes  the  land  ownership  (owner  of  the
+ecosystem   that   is   monitored)   and   the   information   about   the   main   tower   used   for   the
+measurements, such as the structure, its accessibility, the height, the power system and the data
+connection characteristics.
+
+
+Average Climate
+
+The following information should be supplied considering an ideal time span of 30 years. Shorter
+reference periods may be accepted but must be discussed with ETC and defined in the respective
+data submission. The information should be collected from meteorological stations representative
+(in terms of long time span climate) of the area where the tower is located.
+
+        Average air temperature: climatological long-term mean annual air temperature.
+
+                                                                                                                         3
+
+
+===== page 5 =====
+
+                                                                       ICOS Ecosystem Instructions
+                                                                       STATION DESCRIPTION
+
+                                                                       Version: 20161220
+
+        Average total annual precipitation: climatological long-term mean annual total precipitation
+
+        Average  annual  incoming  shortwave  radiation:  climatological  long-term  mean  annual
+         irradiation in the shortwave range.
+
+
+History of disturbances and management
+
+The following information must be  supplied considering a time  span that is not pre-defined but
+based on the ecosystem characteristics and station PI knowledge. The information provided should
+be the one needed to correctly characterize and understand the ecosystem monitored based on the
+past history of land use, land use change, disturbances events and management practices. For this
+reason it is expected that the number of information and details for ecosystems where changes
+occur at greater frequencies (i.e. annual cropping systems and crop rotations) will be larger. The PI
+and station team can judge which is the important information about the history of the site and this
+can be discussed with the ETC. As general rule however the important pieces of information are the
+one that have still a potential effect in current ecosystem (in the fluxes but also in the composition,
+soil characteristics etc.)
+
+It is recognized that historical information is not always available, easy to access and with the level
+of detail requested. Clearly, the best possible level of details is expected both in terms of quantity
+and in terms of quality       of the  information. The uncertainty in the timing and importance of the
+events will be part of the data submitted.
+Historical land uses: historical land use of the target ecosystem. This includes the past land uses and
+time  of  changes  and,       when  available,      information  on  the  past  land  uses  such  main  species
+composition and vegetation density.
+
+Historical managements: historical management practices that have been adopted in the target
+ecosystem.  This group includes both amendments (fertilizers, soil conditioners, compost, liming,
+irrigation,  cover  crops,  herbicide/fungicide/pesticide  applications,  defoliant,  desiccants,  plant
+growth  regulators,  seeds)  and  soil/vegetation  alteration  (tillage,  rolling,  sowing,  afforestation,
+rotations, ploughing, seeding, drainage, turfing, mounding, trenching, clear-fell, harvesting, etc.).
+
+Historical  abiotic  disturbance       events:  historical  disturbances  of  abiotic  nature  (meteorological,
+climatological, hydrological, and geophysical) that affected the target ecosystem causing evident or
+potential modification to the local environment that could be still reflected in the actual ecosystem.
+Historical biotic disturbance events: historical disturbances of biotic nature (insects, nematodes,
+other  pathogens, other animals,  humans) that affected the target ecosystem  causing evident or
+potential modification to the local environment that could be still reflected in the actual ecosystem.
+
+
+
+
+
+
+
+
+                                                                                                                           4
+
+
+===== page 6 =====
+
+                                                                      ICOS Ecosystem Instructions
+                                                                      STATION DESCRIPTION
+
+                                                                      Version: 20161220
+
+SUBMISSION
+
+
+All the variables described in this document must be reported with a reference date that can be also
+specified  as  time  range  (with      the   beginning  and  the  end  of  the  respective  event)  or           with  an
+associated uncertainty. The data are reported at the beginning of the station installation and can be
+updated if new information are collected or found during the station operation. All the data are
+submitted using the BADM system. In table 1 the variables relative to the measurements described
+in this document are reported including their official code.
+
+Table 1. Variables available to report station characteristics including historical information. Variables with
+LIST  as  unit  have  multiple  choices that  are  reported  in  the  table  2.  DM  identifies  the  Disturbances  and
+Management group.
+   Variable                          Description                                          Units
+   LOCATION_LAT                      Reference point latitude                                  decimal degrees
+   LOCATION_LONG                     Reference point longitude                                 decimal degrees
+   UTC_OFFSET                        Time zone offset respect to UTC                                  hour
+   LAND_OWNERSHIP                    Land ownership type                                  LIST(LAND_OWNERSHIP)
+   LAND_OWNER                        Land owner                                                     free text
+   TOWER_TYPE                        Tower type                                               LIST(TOWER_TYPE)
+   TOWER_HEIGHT                      Tower height                                                       m
+   TOWER_ACCESS                      Tower accessibility                                    LIST(TOWER_ACCESS)
+   TOWER_POWER                       Power source at the tower                              LIST(TOWER_POWER)
+   TOWER_POWER_AVAIL                 Power availability                                                kW
+   TOWER_DATATRAN                    Data transmission system                             LIST(TOWER_DATATRAN)
+   TOWER_DATATRAN_SPEED              Data transmission speed                                         Mb s-1
+   MAT                               Average annual temperature                                    degrees C
+   MAP                               Average total annual precipitation                               Mm
+   MAR                               Average annual incoming SW radiation                            W m-2
+   DM_AGRICULTURE                    Crop management                                       LIST(DM_AGRICULTURE)
+   DM_ENCROACH                       Encroachment                                           LIST(DM_ENCROACH)
+   DM_EXT_WEATHER                    Extreme weather                                      LIST(DM_EXT_WEATHER)
+   DM_FERT_M                         Mineral fertilization                                    LIST(DM_FERT_M)
+   DM_FERT_O                         Organic fertilization                                    LIST(DM_FERT_O)
+   DM_FIRE                           Fires                                                      LIST(DM_FIRE)
+   DM_FORESTRY                       Forestry management                                     LIST(DM_FORESTRY)
+   DM_GRAZE                          Grazing                                                   LIST(DM_GRAZE)
+   DM_INS_PATH                       Insect or pathogen attack, or disease event             LIST(DM_INS_PATH)
+   DM_PESTICIDE                      Use of pesticide, insecticide, or fungicide             LIST(DM_PESTICIDE)
+   DM_PLANTING                       Planting of live plants or seeds                        LIST(DM_PLANTING)
+   DM_TILL                           Tillage, scarification and plowing                          LIST(DM_TILL)
+   DM_WATER                          Water management                                          LIST(DM_WATER)
+   DM_GENERAL                        General distu  rbance                                   LIST(DM_GENERAL)
+   DM_SURF                           Percentage of affected footprint area                              %
+
+
+                                                                                                                         5
+
+
+===== page 7 =====
+
+                                                                         ICOS Ecosystem Instructions
+                                                                         STATION DESCRIPTION
+
+                                                                         Version: 20161220
+
+
+             Table 2. Options available for the variables where a predefined pick-up list is defined.
+             LIST                         OPTIONS                                       DESCRIPTION
+  LAND_OWNERSHIP                Private                             Land ownership: private
+                                Public                              Land ownership: public
+                                Car                                 The tower is accessible by car or truck
+                                Walk easy                           The tower is accessible only by walk in up to 20
+                                                                    minutes
+                                Walk medium                         The tower is accessible only by walk in 20 to 40
+  TOWER_ACCESS                                                      minutes
+                                Walk hard                           The tower is accessible only by walk in 40 to 60
+                                                                    minutes
+                                Complex                             The tower is accessible by walk in >60 minutes
+                                                                    or by special transport (all year round)
+                                Mobile                              Mobile connection
+                                Cable                               Cable connection
+  TOWER_DATATRAN                Radio                               Radio connection including Wi-Fi
+                                Fibre                               Optical fibre connection
+                                Satellite                           Satellite connection
+                                Other                               Other connection systems
+                                Direct power                        A/C power connection
+                                Solar panels                        Solar panels and batteries
+  TOWER_POWER                   Wind generator
+                                Methanol generator
+                                Gasoline generator
+                                Other                               Other type of power source
+                                Walk-up
+                                Pole
+  TOWER_TYPE                    Triangle
+                                Tripod
+                                Other
+                                Harvest
+  DM_AGRICULTURE                Crop residue management             Management of crop residuals
+                                Other
+                                Woody encroachment
+  DM_ENCROACH                   Invasive species
+                                Urban encroachment
+                                Other
+
+
+
+
+
+
+
+
+                                                                                                                              6
+
+
+===== page 8 =====
+
+                                                                         ICOS Ecosystem Instructions
+                                                                         STATION DESCRIPTION
+
+                                                                         Version: 20161220
+
+
+
+             Table 2 (continue). Options available for the variables where a predefined pick-up list is defined.
+              LIST                         OPTIONS                                     DESCRIPTION
+                                 Drought
+                                 Flood
+                                 Freeze
+   DM_EXT_WEATHER                Heatwave
+                                 Hurricane
+                                 Storm
+                                 Tornado
+                                 Other
+                                 K
+                                 N
+   DM_FERT_M                     P
+                                 Lime
+                                 Other
+                                 Liquid manure
+                                 Solid manure
+   DM_FERT_O                     Compost
+                                 Poultry
+                                 Other
+                                 Accidental burn
+                                 Accidental underburn               burning that leave the tree canopy intact
+                                 Nature burn
+   DM_FIRE                       Nature underburn                   burning that leave the tree canopy intact
+                                 Prescribed burn
+                                 Prescribed underburn               burning that leave the tree canopy intact
+                                 Other
+                                 Clearcutting
+                                 Fallen wood removal
+   DM_FORESTRY                   Thinning
+                                 Pruning
+                                 Other
+   DM_GENERAL                    Undisturbed
+                                 Other
+                                 Cattle
+   DM_GRAZE                      Goat
+                                 Sheep
+                                 Other
+                                 Disease
+   DM_INS_PATH                   Insect
+                                 Pathogen
+                                 Other
+
+
+
+                                                                                                                             7
+
+
+===== page 9 =====
+
+                                                                            ICOS Ecosystem Instructions
+                                                                            STATION DESCRIPTION
+
+                                                                            Version: 20161220
+
+
+
+             Table 2 (continue). Options available for the variables where a predefined pick-up list is defined.
+              LIST                                      OPTIONS                                      DESCRIPTION
+                                  Bactericide
+                                  Fungicide
+   DM_PESTICIDE                   Herbicide
+                                  Insecticide
+                                  Other
+                                  Planting live trees
+                                  Planting live shrubs
+                                  Planting live crops
+                                  Planting live grasses
+                                  Planting other live plants
+   DM_PLANTING                    Sowing tree seeds
+                                  Sowing shrub seeds
+                                  Sowing crop seeds
+                                  Sowing grass seeds
+                                  Sowing other seeds
+                                  Other
+                                  Conventional
+                                  Ridge till
+   DM_TILL                        Scarification
+                                  Stripe till
+                                  Other
+                                  Drainage
+   DM_WATER                       Irrigation
+                                  Human induced flooding
+                                  Other
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                  8
+
+
+===== page 10 =====
+
+                                                                   ICOS Ecosystem Instructions
+                                                                   STATION DESCRIPTION
+
+                                                                   Version: 20161220
+
+
+PROCESSING
+
+Data processing
+
+The slope, altitude, aspect, etc. will be all extracted from the DEM in a standard way.
+
+The wind direction distribution will be extracted by the ETC from the labelling data (too location-
+specific to be measured in a closer station)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                    9

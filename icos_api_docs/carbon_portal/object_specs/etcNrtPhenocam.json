@@ -1,0 +1,40 @@
+{
+  "dataLevel": 1,
+  "documentation": [],
+  "encoding": {
+    "comments": [],
+    "label": "plain file",
+    "uri": "http://meta.icos-cp.eu/ontologies/cpmeta/plainFileEncoding"
+  },
+  "format": {
+    "self": {
+      "comments": [],
+      "label": "Generic CSV",
+      "uri": "http://meta.icos-cp.eu/ontologies/cpmeta/genericCsv"
+    },
+    "uri": "http://meta.icos-cp.eu/ontologies/cpmeta/genericCsv"
+  },
+  "project": {
+    "keywords": ["ICOS"],
+    "self": {
+      "comments": ["Official ICOS data"],
+      "label": "ICOS",
+      "uri": "http://meta.icos-cp.eu/resources/projects/icos"
+    }
+  },
+  "self": {
+    "comments": [],
+    "label": "ICOS ETC NRT Phenocam (produced daily)",
+    "uri": "http://meta.icos-cp.eu/resources/cpmeta/etcNrtPhenocam"
+  },
+  "specificDatasetType": "StationTimeSeries",
+  "theme": {
+    "icon": "https://static.icos-cp.eu/images/themes/eco.svg",
+    "markerIcon": "https://static.icos-cp.eu/share/stations/icons/es.png",
+    "self": {
+      "comments": [],
+      "label": "Ecosystem data",
+      "uri": "http://meta.icos-cp.eu/resources/themes/ecosystem"
+    }
+  }
+}

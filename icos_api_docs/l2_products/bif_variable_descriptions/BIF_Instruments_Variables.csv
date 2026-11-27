@@ -1,0 +1,51 @@
+VARIABLE NAME,VARIABLE DESCRIPTION,UNIT
+INST_ASPIRATION,"Instrument aspiration such as natural, mechanical, or none",LIST(INST_ASPIRATION)
+INST_AVERAGING_INT,Averaging interval for data from data logger,seconds
+INST_COMMENT,Instrument comments,free text
+INST_DATE,Instrument applicability date,YYYYMMDDHHMM
+INST_DATE_UNC,Uncertainty in the Instrument operations and maintenance event date,days
+INST_FIRMWARE,Instrument firmware version,free text
+INST_GA_CP_FILTERS,Describe the number and sizes of the closed path filters (closed path only),free text
+INST_GA_CP_FLOW_RATE,Nominal tube flow rate in the GA tube (closed path only),liter min-1
+INST_GA_CP_MFC,Yes if the mass flow controller (MFC) is present (closed path only),LIST(YES_NO)
+INST_GA_CP_TUBE_IN_DIAM,Tube inner diameter (closed path only),mm
+INST_GA_CP_TUBE_LENGTH,Tube length (closed path only),cm
+INST_GA_CP_TUBE_MAT,Tube material (closed path only),LIST(GA_CP_MATERIAL)
+INST_GA_CP_TUBE_THERM,Tube thermal treatment (closed path only),LIST(GA_CP_THERMAL)
+INST_GA_OP_AZIM_MOUNT,Azimuth angle from north of the gas analyzer as installed (open path only),degrees (from North)
+INST_GA_OP_VERT_MOUNT,Angle with respect to vertical (zenith angle) of gas analyzer as installed (open path only),degrees
+INST_HEAT,Instrument heating,LIST(YES_NO)
+INST_MODEL,"Manufacturer and/or model, or type of instrument",LIST(INST_MODEL)
+INST_SA_GILL_ALIGN,North alignment format for Gill brand anemometers,LIST(SA_ALIGN)
+INST_SA_OFFSET_NORTH,Orientation of the instrument from magnetic north (0-359 degrees),degrees (from North)
+INST_SA_WIND_FORMAT,Format used in reporting wind components,LIST(SA_FORMAT)
+INST_SAMPLING_INT,Measurement sampling interval,seconds
+INST_SHIELDING,"Instrument shielding such as radiation, rain, or none",LIST(INST_SHIELDING)
+INST_SN,Serial number or other unique text string used to identify this instrument,controlled text
+INSTOM_COMMENT,Instrument operations and maintenance event comments,free text
+INSTOM_DATE,Instrument operations and maintenance event date,YYYYMMDDHHMM
+INSTOM_DATE_UNC,Uncertainty in the Instrument operations and maintenance event date,days
+INSTOM_EASTWARD_DIST,Distance E-W from the site reference point. West of the reference point is negative,m
+INSTOM_GA_CAL_TA,Ambient air temperature when the gas analyzer was calibrated,deg C
+INSTOM_GA_CO2_OFFSET,The instrument CO2 reading using the reference cylinder in a calibration operation,umol mol-1
+INSTOM_GA_CO2_REF,The concentration of the CO2 in the reference cylinder,umol mol-1
+INSTOM_GA_CO2_ZERO,The zero CO2 reading for the CO2 free cylinder in a calibration operation,umol mol-1
+INSTOM_GA_H2O_OFFSET,The instrument dew point temperature reading during a calibration operation,deg C
+INSTOM_GA_H2O_REF,Dew point temperature of the dew point generator,deg C
+INSTOM_GA_H2O_ZERO,The zero H2O reading using reference dry cylinder for a calibration operation,mmol mol-1
+INSTOM_HEIGHT,Meters above/below ground level (negative values: below ground),m
+INSTOM_MODEL,"Manufacturer and/or model, or type of instrument",LIST(INST_MODEL)
+INSTOM_NORTHWARD_DIST,Distance N-S from the site reference point. South of the reference point is negative,m
+INSTOM_SN,Serial number or other unique text string used to identify this instrument,free text
+INSTOM_TYPE,Instrument operations and maintenance type,LIST(INSTOM_TYPE)
+INSTOM_VARIABLE_H_V_R,Variable code suffixed by positional indices (required for map events),FPvar
+INSTPAIR_COMMENT,Instrument pair comments,free text
+INSTPAIR_DATE,Instrument pair date,YYYYMMDDHHMM
+INSTPAIR_DATE_UNC,Uncertainty in the Instrument pair date,days
+INSTPAIR_EASTWARD_SEP,The E-W separation between the instrument pair (negative values: instrument 2 is west of instrument 1),m
+INSTPAIR_HEIGHT_SEP,The vertical separation between the instrument pair (negative values: instrument 2 is above instrument 1),m
+INSTPAIR_MODEL_1,"Manufacturer and/or model, or type of instrument",LIST(INST_MODEL)
+INSTPAIR_MODEL_2,"Manufacturer and/or model, or type of instrument",LIST(INST_MODEL)
+INSTPAIR_NORTHWARD_SEP,The N-S separation between the instrument pair (negative values: instrument 2 is south of instrument 1),m
+INSTPAIR_SN_1,Serial number or other unique text string used to identify this instrument,free text
+INSTPAIR_SN_2,Serial number or other unique text string used to identify this instrument,free text

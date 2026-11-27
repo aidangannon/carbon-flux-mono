@@ -26,3 +26,4 @@ EddyCovarianceMeasurement
 there can then be a view in the UI that shows the progress of the carbon sequestration
 
 This system is specifically for agricultural carbon offsetting like with regenerative farms etc
+The harvest data co2 will need to be calculated, that can be fetched via badm data in icos which has vegetation weight and its concentration of co2 per unit of weight

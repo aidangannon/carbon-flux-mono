@@ -1,0 +1,12 @@
+# Latest 20 "ICOS ETC Eddy Flux Raw ASCII daily archive" objects for a station.
+# Change the station URI (ES_FR-Lqu) as needed.
+prefix cpmeta: <http://meta.icos-cp.eu/ontologies/cpmeta/>
+prefix prov: <http://www.w3.org/ns/prov#>
+select ?dobj ?fileName ?size ?timeStart ?timeEnd ?submitted where {
+  ?dobj cpmeta:hasObjectSpec <http://meta.icos-cp.eu/resources/cpmeta/etcEddyFluxRawSeriesCsv> ;
+        cpmeta:wasAcquiredBy ?acq ; cpmeta:hasName ?fileName ; cpmeta:hasSizeInBytes ?size ;
+        cpmeta:wasSubmittedBy/prov:endedAtTime ?submitted .
+  ?acq prov:wasAssociatedWith <http://meta.icos-cp.eu/resources/stations/ES_FR-Lqu> ;
+       prov:startedAtTime ?timeStart ; prov:endedAtTime ?timeEnd .
+  FILTER NOT EXISTS { [] cpmeta:isNextVersionOf ?dobj }
+} order by desc(?timeStart) limit 20

@@ -1,0 +1,6 @@
+GbvksWIH5zCFUkZhJiKqmeRB ICOSETC_BIF_description.pdf https://meta.icos-cp.eu/objects/GbvksWIH5zCFUkZhJiKqmeRB
+ORTfUb0CRBGRUtFzlyv0GH1u BIF_Ancillary_Variables.csv https://meta.icos-cp.eu/objects/ORTfUb0CRBGRUtFzlyv0GH1u
+6yjgj5X0hkj_wYr7l3fyn5LP BIF_ControlledVocabulary.csv https://meta.icos-cp.eu/objects/6yjgj5X0hkj_wYr7l3fyn5LP
+6Pl6oDDXJtHQESQcaN2PXSRJ BIF_SiteInfo_Variables.csv https://meta.icos-cp.eu/objects/6Pl6oDDXJtHQESQcaN2PXSRJ
+F4niR0vSsBMA1Yld_fv1a4d7 BIF_VarInfo_Variables.csv https://meta.icos-cp.eu/objects/F4niR0vSsBMA1Yld_fv1a4d7
+Cb5Ru541EZlbXZN2nMqZWreT BIF_Instruments_Variables.csv https://meta.icos-cp.eu/objects/Cb5Ru541EZlbXZN2nMqZWreT

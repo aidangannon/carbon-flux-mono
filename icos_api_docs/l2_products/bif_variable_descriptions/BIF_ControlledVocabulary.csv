@@ -1,0 +1,512 @@
+LIST GROUP,LIST VARIABLE,DESCRIPTION
+LIST(AGG_METHOD),Mean
+LIST(AGG_METHOD),Median
+LIST(AGG_METHOD),Max
+LIST(AGG_METHOD),Min
+LIST(AGG_METHOD),Sum
+LIST(AGG_METHOD),Individual,"Single sensor/variable, no operation"
+LIST(AGG_METHOD),Primary Mix,Primary variable (sensor) is preferred and used for the majority of the time period and secondary variable (sensor) is used when primary is not available or of poor quality.
+LIST(ASPECT),FLAT,The site is flat and the footprint/exposure is not in any specific direction
+LIST(ASPECT),N,North
+LIST(ASPECT),NNE,North-northeast
+LIST(ASPECT),NE,Northeast
+LIST(ASPECT),ENE,East-northeast
+LIST(ASPECT),E,East
+LIST(ASPECT),ESE,East-southeast
+LIST(ASPECT),SE,Southeast
+LIST(ASPECT),SSE,South-southeast
+LIST(ASPECT),S,South
+LIST(ASPECT),SSW,South-southwest
+LIST(ASPECT),SW,Southwest
+LIST(ASPECT),WSW,West-southwest
+LIST(ASPECT),W,West
+LIST(ASPECT),WNW,West-northwest
+LIST(ASPECT),NW,Northwest
+LIST(ASPECT),NNW,North-northwest
+LIST(BIOM_ORGAN),Total,Total including above and below ground (all components)
+LIST(BIOM_ORGAN),Total AG,Total above ground (all components)
+LIST(BIOM_ORGAN),Total BG,Total below ground (all components)
+LIST(BIOM_ORGAN),Branches
+LIST(BIOM_ORGAN),Trunks
+LIST(BIOM_ORGAN),Wood,Wood including above and below ground
+LIST(BIOM_ORGAN),Wood AG,Wood Above Ground (includes trunks and branches)
+LIST(BIOM_ORGAN),Roots,Total of roots
+LIST(BIOM_ORGAN),Coarse Roots
+LIST(BIOM_ORGAN),Fine Roots
+LIST(BIOM_ORGAN),Tubers
+LIST(BIOM_ORGAN),Flowers
+LIST(BIOM_ORGAN),Foliage
+LIST(BIOM_ORGAN),Fruits,Includes seeds if in the fruits
+LIST(BIOM_ORGAN),Seeds
+LIST(BIOM_ORGAN),Stems,Only for herbaceous
+LIST(BIOM_ORGAN),Other,Use only if none of the other options can be used and clarify in the comments
+LIST(BIOM_ORGAN_PHEN),Green
+LIST(BIOM_ORGAN_PHEN),Senescent
+LIST(BIOM_ORGAN_PHEN),Mixed/Unknown
+LIST(CLIMATE_KOEPPEN),Af,Tropical rain forest
+LIST(CLIMATE_KOEPPEN),Am,Tropical monsoon
+LIST(CLIMATE_KOEPPEN),Aw,Tropical savanna
+LIST(CLIMATE_KOEPPEN),Bsh,Steppe: very cold winter
+LIST(CLIMATE_KOEPPEN),Bsk,Steppe: warm winter
+LIST(CLIMATE_KOEPPEN),Bwh,Desert: warm winter
+LIST(CLIMATE_KOEPPEN),Bwk,Desert: very cold winter
+LIST(CLIMATE_KOEPPEN),Cfa,"Humid Subtropical: mild with no dry season, hot summer"
+LIST(CLIMATE_KOEPPEN),Cfb,"Marine West Coast: mild with no dry season, warm summer"
+LIST(CLIMATE_KOEPPEN),Cfc,"Marine West Coast: mild with no dry season, cool summer"
+LIST(CLIMATE_KOEPPEN),Csa,"Mediterranean: mild with dry, hot summer"
+LIST(CLIMATE_KOEPPEN),Csb,"Mediterranean: mild with dry, warm summer"
+LIST(CLIMATE_KOEPPEN),Cwa,"Humid Subtropical: dry winter, hot summer"
+LIST(CLIMATE_KOEPPEN),Cwb,"Temperate Highland: dry winter, warm summer"
+LIST(CLIMATE_KOEPPEN),Cwc,"Temperate Highland: dry winter, cool summer"
+LIST(CLIMATE_KOEPPEN),Dfa,"Humid Continental: humid with severe winter, no dry season, hot summer"
+LIST(CLIMATE_KOEPPEN),Dfb,Warm Summer Continental: significant precipitation in all seasons
+LIST(CLIMATE_KOEPPEN),Dfc,"Subarctic: severe winter, no dry season, cool summer"
+LIST(CLIMATE_KOEPPEN),Dfd,"Subarctic: severe, very cold winter, no dry season, cool summer"
+LIST(CLIMATE_KOEPPEN),Dsa,Dry Continental: hot summer
+LIST(CLIMATE_KOEPPEN),Dsb,Warm Summer Continental: warm summer
+LIST(CLIMATE_KOEPPEN),Dsc,Dry Continental: cool summer
+LIST(CLIMATE_KOEPPEN),Dsd,"Subarctic: severe, very cold winter, dry cool summer"
+LIST(CLIMATE_KOEPPEN),Dwa,"Humid Continental: humid with severe winter, no dry season, warm summer"
+LIST(CLIMATE_KOEPPEN),Dwb,Warm Summer Continental: dry winters
+LIST(CLIMATE_KOEPPEN),Dwc,"Subarctic: severe, dry winter, cool summer"
+LIST(CLIMATE_KOEPPEN),Dwd,"Subarctic: severe, very cold and dry winter, cool summer"
+LIST(CLIMATE_KOEPPEN),EF,Ice Cap
+LIST(CLIMATE_KOEPPEN),ET,Tundra
+LIST(DIR),N,North
+LIST(DIR),NNE,North-northeast
+LIST(DIR),NE,Northeast
+LIST(DIR),ENE,East-northeast
+LIST(DIR),E,East
+LIST(DIR),ESE,East-southeast
+LIST(DIR),SE,Southeast
+LIST(DIR),SSE,South-southeast
+LIST(DIR),S,South
+LIST(DIR),SSW,South-southwest
+LIST(DIR),SW,Southwest
+LIST(DIR),WSW,West-southwest
+LIST(DIR),W,West
+LIST(DIR),WNW,West-northwest
+LIST(DIR),NW,Northwest
+LIST(DIR),NNW,North-northwest
+LIST(FLUX_METHOD),Chambers
+LIST(FLUX_METHOD),Eddy Covariance
+LIST(FLUX_METHOD),Gradients
+LIST(FLUX_METHOD),Scintillometer
+LIST(FLUX_METHOD),Other
+LIST(FLUX_OPERATIONS),Continuous operation,Variable collected continuously with the reported method.
+LIST(FLUX_OPERATIONS),Growing season operation only,Variable collected only during the growing season with the reported method
+LIST(FLUX_OPERATIONS),Intermittent,Variable collected intermittently with the reported method
+LIST(FLUX_OPERATIONS),Periodic operation,Variable collected part of the year with the reported method
+LIST(FLUX_OPERATIONS),Planned,The site or equipment to collect the specific variable is not yet operational
+LIST(FLUX_VARIABLE),CO2
+LIST(FLUX_VARIABLE),CH4
+LIST(FLUX_VARIABLE),H
+LIST(FLUX_VARIABLE),H2O
+LIST(FLUX_VARIABLE),N2O
+LIST(FLUX_VARIABLE),O3
+LIST(FLUX_VARIABLE),Aerosols
+LIST(FLUX_VARIABLE),BVOCs
+LIST(FLUX_VARIABLE),Isotopes
+LIST(FLUX_VARIABLE),Other
+LIST(GA_CP_MATERIAL),Glass,Glass tube
+LIST(GA_CP_MATERIAL),Metal,"Metal, for example Stainless Steel"
+LIST(GA_CP_MATERIAL),Other,Other tubing material (that is in contact with the gas). Report additional details in INST_COMMENT
+LIST(GA_CP_MATERIAL),Synthetic,"Minimally absorptive synthetic or polymer material, for example Teflon, Silicon-based composite materials, and Synflex"
+LIST(GA_CP_THERMAL),Heated,Heating installed
+LIST(GA_CP_THERMAL),Insulated,Insulation only
+LIST(GA_CP_THERMAL),None,No thermal treatment
+LIST(IGBP),BSV,"Barren Sparse Vegetation: Lands exposed soil, sand, or rocks and has less than 10% vegetative cover during any time of the year."
+LIST(IGBP),CRO,"Croplands: Lands covered with temporary crops followed by harvest and a bare soil period (e.g., single and multiple cropping systems). Note that perennial woody crops will be classified as the appropriate forest or shrub land cover type."
+LIST(IGBP),CSH,Closed Shrublands: Lands with woody vegetation less than 2 meters tall and with shrub canopy cover >60%. The shrub foliage can be either evergreen or deciduous.
+LIST(IGBP),CVM,"Cropland/Natural Vegetation Mosaics: Lands with a mosaic of croplands, forest, shrublands, and grasslands in which no one component comprises more than 60% of the landscape"
+LIST(IGBP),DBF,Deciduous Broadleaf Forests: Lands dominated by woody vegetation with a percent cover >60% and height exceeding 2 meters. Consists of broadleaf tree communities with an annual cycle of leaf-on and leaf-off periods.
+LIST(IGBP),DNF,Deciduous Needleleaf Forests: Lands dominated by woody vegetation with a percent cover >60% and height exceeding 2 meters. Consists of seasonal needleleaf tree communities with an annual cycle of leaf-on and leaf-off periods.
+LIST(IGBP),EBF,Evergreen Broadleaf Forests: Lands dominated by woody vegetation with a percent cover >60% and height exceeding 2 meters. Almost all trees and shrubs remain green year round. Canopy is never without green foliage.
+LIST(IGBP),ENF,Evergreen Needleleaf Forests: Lands dominated by woody vegetation with a percent cover >60% and height exceeding 2 meters. Almost all trees remain green all year. Canopy is never without green foliage.
+LIST(IGBP),GRA,"Grasslands: Lands with herbaceous types of cover. Tree and shrub cover is less than 10%. Permanent wetlands lands with a permanent mixture of water and herbaceous or woody vegetation. The vegetation can be present in either salt, brackish, or fresh water."
+LIST(IGBP),MF,Mixed Forests: Lands dominated by trees with a percent cover >60% and height exceeding 2 meters. Consists of tree communities with interspersed mixtures or mosaics of the other four forest types. None of the forest types exceeds 60% of landscape.
+LIST(IGBP),OSH,Open Shrublands: Lands with woody vegetation less than 2 meters tall and with shrub canopy cover between 10-60%. The shrub foliage can be either evergreen or deciduous.
+LIST(IGBP),SAV,"Savannas: Lands with herbaceous and other understory systems, and with forest canopy cover between 10-30%. The forest cover height exceeds 2 meters."
+LIST(IGBP),SNO,Snow and Ice: Lands under snow/ice cover most of the year.
+LIST(IGBP),URB,Urban and Built-Up Lands: Land covered by buildings and other man-made structures.
+LIST(IGBP),WAT,"Water Bodies : Oceans, seas, lakes, reservoirs, and rivers. Can be either fresh or salt- water bodies."
+LIST(IGBP),WET,"Permanent Wetlands: Lands with a permanent mixture of water and herbaceous or woody vegetation that cover extensive areas. The vegetation can be present in either salt, brackish, or fresh water"
+LIST(IGBP),WSA,"Woody Savannas: Lands with herbaceous and other understory systems, and with forest canopy cover between 30-60%. The forest cover height exceeds 2 meters."
+LIST(INST_ASPIRATION),Mechanical
+LIST(INST_ASPIRATION),Ventilation
+LIST(INST_MODEL),GA_CP-Aerodyne,"Gas Analyzer, Closed Path Fast Response, Aerodyne"
+LIST(INST_MODEL),GA_CP-Campbell TGA100,"Gas Analyzer, Closed Path, Campbell TGA100"
+LIST(INST_MODEL),GA_CP-Campbell TGA200A,"Gas Analyzer, Closed Path, Campbell TGA200A"
+LIST(INST_MODEL),GA_CP-Campbell EC155,"Gas Analyzer, Closed Path, Campbell EC155"
+LIST(INST_MODEL),GA_CP-LGR RMT-200,"Gas Analyzer, Closed Path, Los Gatos Research RMT-200"
+LIST(INST_MODEL),GA_CP-LGR 911-0001,"Gas Analyzer, Closed Path, Los Gatos Research 911-0001 for CH4/H2O"
+LIST(INST_MODEL),GA_CP-LGR 911-0010,"Gas Analyzer, Closed Path, Los Gatos Research 911-0010 for CH4/CO2/H2O"
+LIST(INST_MODEL),GA_CP-LGR 911-0020,"Gas Analyzer, Closed Path, Los Gatos Research 911-0020 for CO2/H2O"
+LIST(INST_MODEL),GA_CP-LGR 913-0014,"Gas Analyzer, Closed Path, Los Gatos Research 913-0014 for N2O/CO/H2O"
+LIST(INST_MODEL),GA_CP-LGR 913-0029,"Gas Analyzer, Closed Path, Los Gatos Research 913-0029 and 907-0029 for CO/CO2/H2O"
+LIST(INST_MODEL),GA_CP-LGR 913-1054,"Gas Analyzer, Closed Path, Los Gatos Research 913-1054 for N2O/CH4/H2O"
+LIST(INST_MODEL),GA_CP-LGR 914-0028,"Gas Analyzer, Closed Path, Los Gatos Research 914-0028 and 907-0028 for OCS/CO2/CO/H2O"
+LIST(INST_MODEL),GA_CP-LGR 914-1012,"Gas Analyzer, Closed Path, Los Gatos Research 914-1012 and 914-0012 for NH3/H2O"
+LIST(INST_MODEL),GA_CP-LGR Other,"Gas Analyzer, Closed Path, Los Gatos Research Other Model"
+LIST(INST_MODEL),GA_CP-LI-COR LI-6252,"Gas Analyzer, Closed Path, LI-COR LI-6252"
+LIST(INST_MODEL),GA_CP-LI-COR LI-6262,"Gas Analyzer, Closed Path, LI-COR LI-6262"
+LIST(INST_MODEL),GA_CP-LI-COR LI-7000,"Gas Analyzer, Closed Path, LI-COR LI-7000"
+LIST(INST_MODEL),GA_CP-LI-COR LI-7200,"Gas Analyzer, Closed Path, LI-COR LI-7200"
+LIST(INST_MODEL),GA_CP-LI-COR LI-7200RS,"Gas Analyzer, Closed Path, LI-COR LI-7200RS"
+LIST(INST_MODEL),GA_CP-Picarro G1301-f,"Gas Analyzer, Closed Path, Picarro G1301-f"
+LIST(INST_MODEL),GA_CP-Picarro G2301-f,"Gas Analyzer, Closed Path, Picarro G2301-f"
+LIST(INST_MODEL),GA_CP-Picarro G2311-f,"Gas Analyzer, Closed Path, Picarro G2311-f"
+LIST(INST_MODEL),GA_CP-Picarro Other,"Gas Analyzer, Closed Path, Picarro Other Model"
+LIST(INST_MODEL),GA_CP-Other,"Gas Analyzer, Closed Path Fast Response - Other"
+LIST(INST_MODEL),GA_OP-Campbell EC150,"Gas Analyzer, Open Path, Campbell EC150"
+LIST(INST_MODEL),GA_OP-LI-COR LI-7500,"Gas Analyzer, Open Path, LI-COR LI-7500"
+LIST(INST_MODEL),GA_OP-LI-COR LI-7500A,"Gas Analyzer, Open Path, LI-COR LI-7500A"
+LIST(INST_MODEL),GA_OP-LI-COR LI-7500DS,"Gas Analyzer, Open Path, LI-COR LI-7500DS"
+LIST(INST_MODEL),GA_OP-LI-COR LI-7500RS,"Gas Analyzer, Open Path, LI-COR LI-7500RS"
+LIST(INST_MODEL),GA_OP-LI-COR LI-7700,"Gas Analyzer, Open Path,  LI-COR LI-7700"
+LIST(INST_MODEL),GA_OP-Krypton Hygrometer,"Gas Analyzer, Open Path, Krypton Hygrometer"
+LIST(INST_MODEL),GA_OP-Lyman-alpha Hygrometer,"Gas Analyzer, Open Path, Lyman-alpha Hygrometer"
+LIST(INST_MODEL),GA_OP-Other,"Gas Analyzer, Open Path Fast Response - Other"
+LIST(INST_MODEL),GA_SR-LI-COR LI-800,"Gas Analyzer, Slow Response, LI-COR LI-800"
+LIST(INST_MODEL),GA_SR-LI-COR LI-820,"Gas Analyzer, Slow Response, LI-COR LI-820"
+LIST(INST_MODEL),GA_SR-LI-COR LI-840,"Gas Analyzer, Slow Response, LI-COR LI-840"
+LIST(INST_MODEL),GA_SR-LI-COR LI-840A,"Gas Analyzer, Slow Response, LI-COR LI-840A"
+LIST(INST_MODEL),GA_SR-LI-COR LI-8100,"Gas Analyzer, Slow Response, LI-COR LI-8100"
+LIST(INST_MODEL),GA_SR-LI-COR LI-8100A,"Gas Analyzer, Slow Response, LI-COR LI-8100A"
+LIST(INST_MODEL),GA_SR-Picarro G2401,"Gas Analyzer, Slow Response, Picarro G2401"
+LIST(INST_MODEL),GA_SR-Other,"Gas Analyzer, Slow Response - Other"
+LIST(INST_MODEL),GA_OP_SA-Campbell IRGASON,"Gas Analyzer, Open Path with Sonic Anemometer, Campbell IRGASON"
+LIST(INST_MODEL),GA_OP_SA-Other,"Gas Analyzer, Open Path with Sonic Anemometer - Other"
+LIST(INST_MODEL),GA_CP_SA-Other,"Gas Analyzer, Closed Path with Sonic Anemometer - Other"
+LIST(INST_MODEL),GA-Other,Gas Analyzer - Other
+LIST(INST_MODEL),SA-ATI,Sonic Anemometer - ATI
+LIST(INST_MODEL),SA-ATI SATI A Style,Sonic Anemometer - ATI SATI A Style
+LIST(INST_MODEL),SA-ATI SATI K Style,Sonic Anemometer - ATI SATI K Style including SWS-211/3K
+LIST(INST_MODEL),SA-ATI Sx Style,Sonic Anemometer - ATI Sx Style
+LIST(INST_MODEL),SA-ATI V Style,Sonic Anemometer - ATI V Style
+LIST(INST_MODEL),SA-ATI Vx Style,Sonic Anemometer - ATI Vx Style
+LIST(INST_MODEL),SA-ATI CATI/2,Sonic Anemometer - ATI CATI/2
+LIST(INST_MODEL),SA-ATI SPAS,Sonic Anemometer - ATI SPAS
+LIST(INST_MODEL),SA-Campbell CSAT-3,Sonic Anemometer - Campbell CSAT-3
+LIST(INST_MODEL),SA-Campbell CSAT-3A,Sonic Anemometer - Campbell CSAT-3A
+LIST(INST_MODEL),SA-Campbell CSAT-3B,Sonic Anemometer - Campbell CSAT-3B
+LIST(INST_MODEL),SA-Gill HS-50,Sonic Anemometer - Gill HS-50
+LIST(INST_MODEL),SA-Gill HS-100,Sonic Anemometer - Gill HS-100
+LIST(INST_MODEL),SA-Gill R2,Sonic Anemometer - Gill R2
+LIST(INST_MODEL),SA-Gill R3-50,Sonic Anemometer - Gill R3-50
+LIST(INST_MODEL),SA-Gill R3-100,Sonic Anemometer - Gill R3-100
+LIST(INST_MODEL),SA-Gill R3A-100,Sonic Anemometer - Gill R3A-100
+LIST(INST_MODEL),SA-Gill Windmaster,Sonic Anemometer - Gill Windmaster
+LIST(INST_MODEL),SA-Gill Windmaster HS,Sonic Anemometer - Gill Windmaster HS
+LIST(INST_MODEL),SA-Gill Windmaster Pro,Sonic Anemometer - Gill Windmaster Pro2
+LIST(INST_MODEL),SA-Metek uSonic-3 Class A,Sonic Anemometer - Metek uSonic-3 Class A
+LIST(INST_MODEL),SA-Metek uSonic-3 Scientific,Sonic Anemometer - Metek uSonic-3 Scientific (formerly USA-1)
+LIST(INST_MODEL),SA-Metek uSonic-3 Omni,Sonic Anemometer - Metek uSonic-3 Omni
+LIST(INST_MODEL),SA-Metek USA-1 Fast,Sonic Anemometer - Metek USA-1 Fast
+LIST(INST_MODEL),SA-Young 81000,Sonic Anemometer - Young 81000
+LIST(INST_MODEL),SA-Young 81000V,Sonic Anemometer - Young 81000V
+LIST(INST_MODEL),SA-Young 81000RE,Sonic Anemometer - Young 81000RE
+LIST(INST_MODEL),SA-Young 81000VRE,Sonic Anemometer - Young 81000VRE
+LIST(INST_MODEL),SA-Other,Sonic Anemometer - Other
+LIST(INST_MODEL),WIND-CupAn,Cup anemometer
+LIST(INST_MODEL),WIND-HotWi,Hot-wire anemometer
+LIST(INST_MODEL),WIND-2DSA,2d sonic anemometer
+LIST(INST_MODEL),WIND-3DSA,3d sonic anemometer
+LIST(INST_MODEL),WIND-VaneAn,"Wind speed and direction, vane anemometer"
+LIST(INST_MODEL),WIND-Other,Wind sensor - Other
+LIST(INST_MODEL),PRES-MgBar,Mercury barometer
+LIST(INST_MODEL),PRES-ElectBar,Electronic barometer
+LIST(INST_MODEL),PRES-AnerBar,Aneroid barometer
+LIST(INST_MODEL),PRES-Other,Atmospheric Pressure - Other
+LIST(INST_MODEL),RH-Psychr,Psychrometer
+LIST(INST_MODEL),RH-HairHy,Hair hygrometer
+LIST(INST_MODEL),RH-DewP,Dew point hygrometer
+LIST(INST_MODEL),RH-LithChl,Lithium chloride heated condensation hygrometer
+LIST(INST_MODEL),RH-Grav,Gravimetric hygrometer
+LIST(INST_MODEL),RH-ElecRes,Electrical resistive hygrometer
+LIST(INST_MODEL),RH-EM_abs,Electromagnetic radiation absorption hygrometer
+LIST(INST_MODEL),RH-Capac,Capacitive sensor
+LIST(INST_MODEL),RH-Other,Air Relative Humidity - Other
+LIST(INST_MODEL),TEMP-ElectResis,Electrical resistance thermometer 
+LIST(INST_MODEL),TEMP-TCouple,Thermocouple
+LIST(INST_MODEL),TEMP-Thermis,Thermistor
+LIST(INST_MODEL),TEMP-IntegratedCircuit,"Temperature, Integrated Circuit sensor"
+LIST(INST_MODEL),TEMP-Other,Temperature - Other
+LIST(INST_MODEL),RAD-Pyrrad-SW+LW,Pyrradiometer (measure both SW and LW)
+LIST(INST_MODEL),RAD-Net radiometer,Net radiometer (measures only net radiation)
+LIST(INST_MODEL),RAD-PAR Quantum,"Quantum sensor (measures incoming PAR, use this also if shaded for diffuse PAR)"
+LIST(INST_MODEL),RAD-SW Pyran SecSt,"Pyranometer (measures only SW, use this also if shaded for diffuse incoming SW) - Secondary standard WMO"
+LIST(INST_MODEL),RAD-SW Pyran Class1,"Pyranometer (measures only SW, use this also if shaded for diffuse incoming SW) - Class1 WMO"
+LIST(INST_MODEL),RAD-SW Pyran Class2,"Pyranometer (measures only SW, use this also if shaded for diffuse incoming SW) - Class2 WMO"
+LIST(INST_MODEL),RAD-LW Pyrgeom,Pyrgeometer (measure only LW)
+LIST(INST_MODEL),RAD-Direct SW Pyrheliom,Pyreheliometer (measure direct SW)
+LIST(INST_MODEL),RAD-Other,Radiation - Other
+LIST(INST_MODEL),SPECT-LED,LED sensor
+LIST(INST_MODEL),SPECT-SpectRad,"Spectro-radiometer (also hyperspectral), including specific spectral bands and/or accessories (e.g., cosine diffuser) for specific radiation-based measurements (e.g., SW, NDVI, PRI)"
+LIST(INST_MODEL),SPECT-InterfFilt,Radiation sensor with interferential filter
+LIST(INST_MODEL),SPECT-Other,Spectral/Optical - Other
+LIST(INST_MODEL),RAIN-TipBucGauge,Tipping bucket rain gauge (measuring only rain)
+LIST(INST_MODEL),RAIN-WeightGauge,Weighing rain gauge (measuring only rain)
+LIST(INST_MODEL),RAIN-Other,Rain - Other
+LIST(INST_MODEL),PREC-OpticGauge,Optical precipitation gauge (measuring rain and snow)
+LIST(INST_MODEL),PREC-TipBucGauge,Tipping bucket precipitation gauge (measuring rain and snow)
+LIST(INST_MODEL),PREC-WeightGauge,Weighing precipitation gauge (measuring rain and snow)
+LIST(INST_MODEL),PREC-Other,Precipitation - Other
+LIST(INST_MODEL),SNOW-Acoustic,"Snow depth, Acoustic distance sensor"
+LIST(INST_MODEL),SNOW-Optical,"Snow depth, Opto-electronic distance sensor"
+LIST(INST_MODEL),SNOW-AutoGradScale,"Snow depth, Graduated scale (automatically read, including camera)"
+LIST(INST_MODEL),SNOW-ManualGradScale,"Snow depth, Graduated scale (manually read)"
+LIST(INST_MODEL),SNOW-SnowTube,Snow tube (snowfall)
+LIST(INST_MODEL),SNOW-SnowPillow,Snow pillow (snowfall)
+LIST(INST_MODEL),SNOW-Radio_isotop,Radioisotope snowgauges (snowfall)
+LIST(INST_MODEL),SNOW-Other,Snowfall - Other
+LIST(INST_MODEL),SOIL_H-Plate,Soil heat flux plate
+LIST(INST_MODEL),SOIL_H-Plate_AUTO,"Soil Heat Flux plate, Autocalibrated"
+LIST(INST_MODEL),SOIL_H-Other,Soil Heat Flux - Other
+LIST(INST_MODEL),SWC-Radio,Radiological method
+LIST(INST_MODEL),SWC-FDR,Frequency domain reflectometry
+LIST(INST_MODEL),SWC-TDR,Time domain reflectometry
+LIST(INST_MODEL),SWC-Other,Soil Water Content - Other
+LIST(INST_MODEL),WTD-Press,"Water table depth, pressure sensor"
+LIST(INST_MODEL),WTD-Float,"Water table depth, floating sensor"
+LIST(INST_MODEL),WTD-Manual,"Water table depth, manual system"
+LIST(INST_MODEL),WTD-Other,Water table depth - Other
+LIST(INST_MODEL),MULTI-Meteo,Multi-measurement meteorological
+LIST(INST_MODEL),MULTI-Other,Multiple measurement - Other
+LIST(INST_MODEL),PBLH-Ceilometer,Planetary boundary layer height - Ceilometer
+LIST(INST_MODEL),PBLH-Other,Planetary boundary layer height - Other
+LIST(INST_MODEL),DEN-Other,Dendrometer - Other
+LIST(INST_MODEL),LEAF_WET-ElectResis,"Leaf Wetness, Electrical Resistance"
+LIST(INST_MODEL),LEAF_WET-FrequencyDomain,"Leaf Wetness, Frequency Domain (Dielectric constant)"
+LIST(INST_MODEL),LEAF_WET-Other,Leaf Wetness - Other
+LIST(INST_MODEL),SAP-HeatDiss_Granier,Sap Flow - Heat Dissapation Method (Granier)
+LIST(INST_MODEL),SAP-HeatRatio,Sap Flow - Heat Ratio Method
+LIST(INST_MODEL),SAP-Other,Sap Flow - Other
+LIST(INST_SHIELDING),Insulation
+LIST(INST_SHIELDING),Radiation
+LIST(INST_SHIELDING),Rain
+LIST(INST_SHIELDING),Wind Deflector
+LIST(INSTOM_TYPE),Disturbance,Disturbance to the instrument
+LIST(INSTOM_TYPE),Field calibration,Calibration of an instrument in the field that changed the instrument calibration
+LIST(INSTOM_TYPE),Field calibration check,Calibration of an instrument in the field that did not change the instrument calibration
+LIST(INSTOM_TYPE),Field cleaning,Cleaning an instrument or its parts
+LIST(INSTOM_TYPE),Filter change,Change filter of gas analyser
+LIST(INSTOM_TYPE),Firmware update,Firmware update
+LIST(INSTOM_TYPE),General comment,Use this to report a general comment not fitting with the other options
+LIST(INSTOM_TYPE),Installation,Installation of an instrument in the field
+LIST(INSTOM_TYPE),Maintenance,General maintenance of instrument
+LIST(INSTOM_TYPE),Parts substitution,Replacement of parts of instruments
+LIST(INSTOM_TYPE),Removal,Removal of an instrument from the station
+LIST(INSTOM_TYPE),Tube change,Change tube of gas analyser
+LIST(INSTOM_TYPE),Variable map,Mapping of the instrument to one variable
+LIST(LAI_CANOPY_TYPE),Total,Total canopy. Use for non-forest ecosystems or for forest ecosystem if not reporting Overstory and Understory measurement.
+LIST(LAI_CANOPY_TYPE),Overstory,Overstory canopy
+LIST(LAI_CANOPY_TYPE),Understory,Understory canopy
+LIST(LAI_METHOD),ACCUPAR,AccUPAR from Decagon Devices
+LIST(LAI_METHOD),Litterfall,Collection of leaves in litterfall traps
+LIST(LAI_METHOD),SUNSCAN,SunScan from Delta-T Devices
+LIST(LAI_METHOD),SPECTRAL,Relation between spectral reflectance and direct measurements
+LIST(LAI_METHOD),Direct
+LIST(LAI_METHOD),Hemispherical photo,Analog or digital hemispherical photography (DHP)
+LIST(LAI_METHOD),LAI_2000,LI-COR LI-2000
+LIST(LAI_METHOD),LAI_2200,LI-COR LI-2200
+LIST(LAI_METHOD),Lidar,Use LAI_APPROACH to describe details of Lidar method used
+LIST(LAI_METHOD),Other,Use LAI_APPROACH to describe the method used
+LIST(LAI_TYPE),LAI,Leaf Area Index (includes all the leaves)
+LIST(LAI_TYPE),PAI,"Plant Area Index (includes leaves, stems and other parts of the plants)"
+LIST(LAI_TYPE),GAI,Green Area Index (includes only green leaves)
+LIST(LAND_OWNERSHIP),private,Land ownership: private
+LIST(LAND_OWNERSHIP),public,Land ownership: public
+LIST(LIFESTAGE),Germinant,Trees less than 1 year old.
+LIST(LIFESTAGE),Seedling,Young tree with diameter at breast height (1.375m) less than 1cm or with height less than breast height (1.375m).
+LIST(LIFESTAGE),Sapling,"Young tree with diameter at breast height (1.375m) between 1cm and 5cm. When used with the TREE_NUM variable, if the minimum DBH is different than 1cm, use TREES_NUM_DBH_MIN to specify the minimum DBH used to determine this lifestage."
+LIST(LIFESTAGE),Mature,"Adult individuals. For trees, diameter at breast height (1.375m) greater than 5cm. When used with the TREE_NUM variable, if the minimum DBH is different than 5cm, use TREES_NUM_DBH_MIN to specify the minimum DBH used to determine this lifestage."
+LIST(LITTER_ORGAN),Total
+LIST(LITTER_ORGAN),Branches
+LIST(LITTER_ORGAN),Trunks
+LIST(LITTER_ORGAN),Wood,Only woody organs
+LIST(LITTER_ORGAN),Flowers
+LIST(LITTER_ORGAN),Foliage
+LIST(LITTER_ORGAN),Fruits,Includes seeds if in the fruits
+LIST(LITTER_ORGAN),Seeds
+LIST(LITTER_ORGAN),Stems,Only for herbaceous
+LIST(LITTER_ORGAN),Other,Use only if none of the other options can be used and clarify in the comments
+LIST(LITTER_UNIT),kgDM m-2
+LIST(LITTER_UNIT),gC m-2
+LIST(PHEN_EVENT),BudBreak
+LIST(PHEN_EVENT),Cotyledons
+LIST(PHEN_EVENT),Flowering
+LIST(PHEN_EVENT),Leaf senescence
+LIST(PHEN_EVENT),Maximum leaf expansion
+LIST(PHEN_EVENT),Total leaf-off
+LIST(PHEN_STATUS),Start,"The event has occurred in 5% of the expected cases (5% of plants, leaves, etc)."
+LIST(PHEN_STATUS),Peak,The event reached the maximum level and it has occurred in 90% of the expected cases.
+LIST(PHEN_STATUS),End,The event is no longer occurring (except natural outliers).
+LIST(PHEN_STATUS),Other
+LIST(PROFILE_ZERO_REF),Top of mineral soil,Top of mineral soil not including organic layers
+LIST(PROFILE_ZERO_REF),Top of surface,On top of all organic layers
+LIST(PROFILE_ZERO_REF),Other,See additional information in Approach / Comments
+LIST(SA_ALIGN),Axis,Axis is oriented North
+LIST(SA_ALIGN),Spar,Spar is oriented North
+LIST(SA_FORMAT),Axis,Axis velocities
+LIST(SA_FORMAT),Polar and W,Horizontal angle and vertical
+LIST(SA_FORMAT),"U, V, W","2D horizontal, 1D vertical"
+LIST(SOIL_CLASS_TAXON),WRB,Previously FAO
+LIST(SOIL_CLASS_TAXON),NRCS
+LIST(SOIL_CLASS_TAXON),Other,See additional information in Approach / Comments
+LIST(SOIL_GROUP),Acrisol
+LIST(SOIL_GROUP),Albeluvisol
+LIST(SOIL_GROUP),Alisol
+LIST(SOIL_GROUP),Andosol
+LIST(SOIL_GROUP),Anthrosol
+LIST(SOIL_GROUP),Arenosol
+LIST(SOIL_GROUP),Calcisol
+LIST(SOIL_GROUP),Cambisol
+LIST(SOIL_GROUP),Chernozem
+LIST(SOIL_GROUP),Cryosol
+LIST(SOIL_GROUP),Durisol
+LIST(SOIL_GROUP),Ferralsol
+LIST(SOIL_GROUP),Fluvisol
+LIST(SOIL_GROUP),Gleysol
+LIST(SOIL_GROUP),Gypsisol
+LIST(SOIL_GROUP),Histosol
+LIST(SOIL_GROUP),Kastanozem
+LIST(SOIL_GROUP),Leptosol
+LIST(SOIL_GROUP),Lixisol
+LIST(SOIL_GROUP),Luvisol
+LIST(SOIL_GROUP),Nitisol
+LIST(SOIL_GROUP),Phaeozem
+LIST(SOIL_GROUP),Planosol
+LIST(SOIL_GROUP),Plinthosol
+LIST(SOIL_GROUP),Podzol
+LIST(SOIL_GROUP),Regosol
+LIST(SOIL_GROUP),Solonchak
+LIST(SOIL_GROUP),Solonetz
+LIST(SOIL_GROUP),Technosol
+LIST(SOIL_GROUP),Umbrisol
+LIST(SOIL_GROUP),Vertisol
+LIST(SOIL_ORDER),Alfisols
+LIST(SOIL_ORDER),Andisols
+LIST(SOIL_ORDER),Aridisols
+LIST(SOIL_ORDER),Entisols
+LIST(SOIL_ORDER),Gelisols
+LIST(SOIL_ORDER),Histosols
+LIST(SOIL_ORDER),Inceptisols
+LIST(SOIL_ORDER),Mollisols
+LIST(SOIL_ORDER),Oxisols
+LIST(SOIL_ORDER),Spodosols
+LIST(SOIL_ORDER),Ultisols
+LIST(SOIL_ORDER),Vertisols
+LIST(STATISTIC),Minimum,Minimum value
+LIST(STATISTIC),1st Percentile,Quantile at 1% of distribution
+LIST(STATISTIC),5th Percentile,Quantile at 5% of distribution
+LIST(STATISTIC),10th Percentile,Quantile at 10% of distribution
+LIST(STATISTIC),25th Percentile,Quantile at 25% of distribution
+LIST(STATISTIC),Median - 50th Percentile,Median - Quantile at 50% of distribution
+LIST(STATISTIC),75th Percentile,Quantile at 75% of distribution
+LIST(STATISTIC),90th Percentile,Quantile at 90% of distribution
+LIST(STATISTIC),95th Percentile,Quantile at 95% of distribution
+LIST(STATISTIC),99th Percentile,Quantile at 99% of distribution
+LIST(STATISTIC),Maximum,Maximum value
+LIST(STATISTIC),Mean,Average (mean) value of sample population
+LIST(STATISTIC),Standard Deviation,"Standard deviation may be reported from a sample population that consists of individual or aggregated samples (observations). If the distinction is important, specify in Comments."
+LIST(STATISTIC),Measurement Uncertainty,"Report uncertainty as a plus or minus value in the measurement units. For example, enter 1.5 for +/- 1.5 units. Uncertainty may be reported from the instrument's specifications, determined empirically, or estimated by the tower team. Please describe such details in Approach. For uncertainty values that are better described by a range, a percent, or other, please enter information in Comments."
+LIST(STATISTIC),Single observation,Single observation
+LIST(STATISTIC_METHOD),Aggregate of individual observations,"The statistic is aggregated from individual observations located within the site. Observations may be grouped into sample areas (e.g., plots) within the site but those groupings are ignored. Statistics generated from individual observations directly yield information on the site generally. The statistic may represent spatial characteristics of the measurement within the site (e.g., spatial heterogeneity) and/or characteristics due to other factors (e.g., population variability)."
+LIST(STATISTIC_METHOD),Aggregate of sample aggregates,"The statistic is aggregated from aggregated individual observations located in sample areas within the site. For example, individual observations are made in 5 sample plots within a site. ""Aggregate of sample aggregates"" is used if a plot statistic (e.g., Mean) is first calculated, and then the plot values are aggregated to calculate the site statistic. Statistics generated by this approach are often used to highlight the spatial characteristics within the site (i.e., the spatial heterogeneity of measurement within the site)."
+LIST(STATISTIC_METHOD),Expert estimate,Estimate made by expert familiar with site
+LIST(TEAM_ROLE),PI,PI
+LIST(TEAM_ROLE),CO-PI,co-PI
+LIST(TEAM_ROLE),MANAGER,Site Manager
+LIST(TEAM_ROLE),SCI,Scientific staff (general)
+LIST(TEAM_ROLE),SCI-FLX,Scientific staff expert on fluxes and meteo
+LIST(TEAM_ROLE),SCI-ANC,Scientific staff expert on ancillary data
+LIST(TEAM_ROLE),TEC,Technician (general)
+LIST(TEAM_ROLE),TEC-FLX,Technician expert on fluxes and meteo
+LIST(TEAM_ROLE),TEC-ANC,Technician expert on ancillary data
+LIST(TEAM_ROLE),DATA,Data manager
+LIST(TEAM_ROLE),ADMIN,Administrative
+LIST(TEAM_ROLE),AFFILIATED,Other affiliated
+LIST(TERRAIN),Flat,Site is flat with no significant land surface changes
+LIST(TERRAIN),Undulated/Variable
+LIST(TERRAIN),Valley,"Site is in a valley, with slopes all around"
+LIST(TERRAIN),Gentle slope (<2 %)
+LIST(TERRAIN),"Medium Slope (>2 %, <5%)"
+LIST(TERRAIN),"Significant Slope (>5%, <10%)"
+LIST(TERRAIN),Strong Slope (>10%)
+LIST(TERRAIN),Hilltop,Site is on the top of a hill
+LIST(TOWER_POWER),Direct power,A/C power connection
+LIST(TOWER_POWER),Solar panels,Solar panels and batteries
+LIST(TOWER_POWER),Wind generator
+LIST(TOWER_POWER),Methanol generator
+LIST(TOWER_POWER),Gasoline generator
+LIST(TOWER_POWER),Other,Other type of power source
+LIST(TOWER_TYPE),Walk-up
+LIST(TOWER_TYPE),Pole
+LIST(TOWER_TYPE),Triangle
+LIST(TOWER_TYPE),Tripod
+LIST(TOWER_TYPE),Other
+LIST(UNIT_BIOMASS),kgDM m-2
+LIST(UNIT_BIOMASS),gC m-2
+LIST(UNIT_SPP),% Number,Percent cover reported as number of individuals of the species or vegetation type per total number of individuals
+LIST(UNIT_SPP),% Mass,Percent cover reported as dry matter mass of the species or vegetation type per total dry mass
+LIST(UNIT_SPP),% Area,"Percent cover reported as land surface covered by the species or vegetation type per total land surface (i.e., from a top down or bird's eye view). Area totalled across species or vegetation types must sum to less than 100%. Unspecified area, or the difference between the total vegetation area and 100%, will be considered no vegetation (bare ground, water, rock). For forest ecosystems, calculate the area of trees with the area of the tree crown."
+LIST(UNIT_SPP),% Estimated Abundance,Percent cover reported by pindrop or other abundance estimation techniques
+LIST(UNIT_SWC),Gravimetric
+LIST(UNIT_SWC),Volumetric
+LIST(VAR_UNIT),%
+LIST(VAR_UNIT),permil
+LIST(VAR_UNIT),adimensional
+LIST(VAR_UNIT),cm
+LIST(VAR_UNIT),Decimal degrees
+LIST(VAR_UNIT),deg C
+LIST(VAR_UNIT),hPa
+LIST(VAR_UNIT),kg m-1 s-2
+LIST(VAR_UNIT),kPa
+LIST(VAR_UNIT),m
+LIST(VAR_UNIT),m s-1
+LIST(VAR_UNIT),mm
+LIST(VAR_UNIT),mmolH2O m-2 s-1
+LIST(VAR_UNIT),mmolH2O mol-1
+LIST(VAR_UNIT),nmolCH4 m-2 s-1
+LIST(VAR_UNIT),nmolCH4 mol-1
+LIST(VAR_UNIT),nmolCO mol-1
+LIST(VAR_UNIT),nmolN2O m-2 s-1
+LIST(VAR_UNIT),nmolN2O mol-1
+LIST(VAR_UNIT),nmolNO m-2 s-1
+LIST(VAR_UNIT),nmolNO mol-1
+LIST(VAR_UNIT),nmolNO2 m-2 s-1
+LIST(VAR_UNIT),nmolNO2 mol-1
+LIST(VAR_UNIT),nmolO3 m-2 s-1
+LIST(VAR_UNIT),nmolO3 mol-1
+LIST(VAR_UNIT),nmolSO2 mol-1
+LIST(VAR_UNIT),W m-2
+LIST(VAR_UNIT),YYYYMMDDHHMM
+LIST(VAR_UNIT),µmolCO2 m-2 s-1
+LIST(VAR_UNIT),µmolCO2 mol-1
+LIST(VAR_UNIT),µmolPhoton m-2 s-1
+LIST(VEG_STATUS),Alive,"Vegetation that is living, including vegetation in a dormant or senescent state."
+LIST(VEG_STATUS),Dead,Vegetation that is dead but still standing.
+LIST(VEGTYPE),Grass
+LIST(VEGTYPE),C3 Grass
+LIST(VEGTYPE),C4 Grass
+LIST(VEGTYPE),Grass / Graminoid,"Grasses, Sedges, Rushes, and other grass-like monocots (member of order Poales)"
+LIST(VEGTYPE),Crop
+LIST(VEGTYPE),Herbaceous Crop
+LIST(VEGTYPE),Woody Crop
+LIST(VEGTYPE),Tree
+LIST(VEGTYPE),Deciduous Tree,Trees that shed their entire canopy seasonally. Drought or cold avoidance are common reasons for deciduousness.
+LIST(VEGTYPE),Evergreen Tree,Trees that do not seasonally shed their full canopies.
+LIST(VEGTYPE),Shrub
+LIST(VEGTYPE),Herb / Forb
+LIST(VEGTYPE),Annual Herb / Forb
+LIST(VEGTYPE),Perennial Herb / Forb
+LIST(VEGTYPE),Aerenchymatous Plants
+LIST(VEGTYPE),Liana / vine
+LIST(VEGTYPE),Succulant,"Cactus, Euphorbs, including CAM"
+LIST(VEGTYPE),Non-vascular,"Moss, lichen"
+LIST(VEGTYPE),Other/Not in list,"Only use this option if a major vegetation group is not included already included in the predefined list. If an existing vegetation group is not specific enough, use the existing vegetation option and add details in Approach (rather than using the ""Other/Not in list"" option)."
+LIST(VEGTYPE),No vegetation,"Bare ground, water, or rock. Use only with SPP_PERC_O and SPP_PERC_U"
+LIST(VEGTYPE),Water,Water (perennially submerged ground)
+LIST(YES_NO),Yes
+LIST(YES_NO),No

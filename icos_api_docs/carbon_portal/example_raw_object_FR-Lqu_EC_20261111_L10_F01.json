@@ -1,0 +1,278 @@
+{
+  "accessUrl": "https://data.icos-cp.eu/objects/5cVpkbwPH8TsfIoeTVD-ann2",
+  "coverageGeo": {
+    "features": [{
+      "geometry": {
+        "coordinates": [2.7349, 45.6444, 1040.0],
+        "type": "Point"
+      },
+      "properties": {
+        "label": "FR-Lqu"
+      },
+      "type": "Feature"
+    }, {
+      "geometry": {
+        "coordinates": [[[2.732832, 45.644102], [2.73523, 45.642839], [2.73616, 45.643692], [2.737074, 45.644547], [2.734693, 45.645805], [2.733763, 45.644955], [2.732832, 45.644102]]],
+        "type": "Polygon"
+      },
+      "properties": {
+        "label": "Laqueuille"
+      },
+      "type": "Feature"
+    }],
+    "type": "FeatureCollection"
+  },
+  "fileName": "FR-Lqu_EC_20261111_L10_F01.zip",
+  "hash": "5cVpkbwPH8TsfIoeTVD-ann2XW11yrI6YAbSDUr89C4",
+  "latestVersion": "https://meta.icos-cp.eu/objects/5cVpkbwPH8TsfIoeTVD-ann2",
+  "parentCollections": [],
+  "pid": "11676/5cVpkbwPH8TsfIoeTVD-ann2",
+  "references": {
+    "authors": [{
+      "email": "katja.klumpp@inrae.fr",
+      "firstName": "Katja",
+      "lastName": "Klumpp",
+      "orcid": "0000-0002-4799-5231",
+      "self": {
+        "comments": [],
+        "uri": "http://meta.icos-cp.eu/resources/people/Katja_Klumpp"
+      }
+    }, {
+      "email": "olivier.darsonville@inrae.fr",
+      "firstName": "Olivier",
+      "lastName": "Darsonville",
+      "orcid": "0009-0003-5568-6660",
+      "self": {
+        "comments": [],
+        "uri": "http://meta.icos-cp.eu/resources/people/Olivier_Darsonville"
+      }
+    }, {
+      "email": "louis.campiglia@inrae.fr",
+      "firstName": "Louis",
+      "lastName": "Campiglia",
+      "self": {
+        "comments": [],
+        "uri": "http://meta.icos-cp.eu/resources/people/Louis_Campiglia"
+      }
+    }, {
+      "email": "david.colosse@inrae.fr",
+      "firstName": "David",
+      "lastName": "Colosse",
+      "self": {
+        "comments": [],
+        "uri": "http://meta.icos-cp.eu/resources/people/David_Colosse"
+      }
+    }, {
+      "email": "jean-noel.galliot@inrae.fr",
+      "firstName": "Jean-Noel",
+      "lastName": "Galliot",
+      "orcid": "0000-0003-2862-6286",
+      "self": {
+        "comments": [],
+        "uri": "http://meta.icos-cp.eu/resources/people/Jean-Noel_Galliot"
+      }
+    }, {
+      "email": "raphael.martin@inrae.fr",
+      "firstName": "Raphael",
+      "lastName": "Martin",
+      "orcid": "0000-0001-8778-7915",
+      "self": {
+        "comments": [],
+        "uri": "http://meta.icos-cp.eu/resources/people/Raphael_Martin"
+      }
+    }, {
+      "email": "luc.michaud@inrae.fr",
+      "firstName": "Luc",
+      "lastName": "Michaud",
+      "self": {
+        "comments": [],
+        "uri": "http://meta.icos-cp.eu/resources/people/Luc_Michaud"
+      }
+    }, {
+      "email": "jacques.tyssandier@inrae.fr",
+      "firstName": "Jacques",
+      "lastName": "Tyssandier",
+      "self": {
+        "comments": [],
+        "uri": "http://meta.icos-cp.eu/resources/people/Jacques_Tyssandier"
+      }
+    }],
+    "citationBibTex": "@misc{https://hdl.handle.net/11676/5cVpkbwPH8TsfIoeTVD-ann2,\r\n  author={Klumpp, Katja and Darsonville, Olivier and Campiglia, Louis and Colosse, David and Galliot, Jean-Noel and Martin, Raphael and Michaud, Luc and Tyssandier, Jacques},\r\n  title={ICOS ETC Eddy Flux Raw ASCII daily archive from Laqueuille, 2026-11-11},\r\n  year={2026},\r\n  url={https://hdl.handle.net/11676/5cVpkbwPH8TsfIoeTVD-ann2},\r\n  publisher={Laqueuille},\r\n  copyright={http://meta.icos-cp.eu/ontologies/cpmeta/icosLicence},\r\n  pid={11676/5cVpkbwPH8TsfIoeTVD-ann2}\r\n}",
+    "citationRis": "TY - DATA\r\nT1 - ICOS ETC Eddy Flux Raw ASCII daily archive from Laqueuille, 2026-11-11\r\nID - 11676/5cVpkbwPH8TsfIoeTVD-ann2\r\nPY - 2026\r\nUR - https://hdl.handle.net/11676/5cVpkbwPH8TsfIoeTVD-ann2\r\nPB - Laqueuille\r\nAU - Klumpp, Katja\r\nAU - Darsonville, Olivier\r\nAU - Campiglia, Louis\r\nAU - Colosse, David\r\nAU - Galliot, Jean-Noel\r\nAU - Martin, Raphael\r\nAU - Michaud, Luc\r\nAU - Tyssandier, Jacques\r\nER - ",
+    "citationString": "Klumpp, K., Darsonville, O., Campiglia, L., Colosse, D., Galliot, J.-N., Martin, R., Michaud, L., Tyssandier, J. (2026). ICOS ETC Eddy Flux Raw ASCII daily archive from Laqueuille, 2026-11-11, ICOS RI, https://hdl.handle.net/11676/5cVpkbwPH8TsfIoeTVD-ann2",
+    "licence": {
+      "baseLicence": "https://creativecommons.org/licenses/by/4.0",
+      "name": "ICOS CCBY4 Data Licence",
+      "url": "http://meta.icos-cp.eu/ontologies/cpmeta/icosLicence",
+      "webpage": "https://data.icos-cp.eu/licence"
+    },
+    "temporalCoverageDisplay": "2026-11-11",
+    "title": "ICOS ETC Eddy Flux Raw ASCII daily archive from Laqueuille"
+  },
+  "size": 131664177,
+  "specificInfo": {
+    "acquisition": {
+      "instrument": {
+        "comments": ["Datalogger, LI-COR, SmartFlux2"],
+        "label": "DL-LI-COR SFlux2 (smart2-00562)",
+        "uri": "http://meta.icos-cp.eu/resources/instruments/ETC_77_10"
+      },
+      "interval": {
+        "start": "2026-11-10T23:00:00Z",
+        "stop": "2026-11-11T23:00:00Z"
+      },
+      "station": {
+        "countryCode": "FR",
+        "coverage": {
+          "_type": "Polygon",
+          "geo": {
+            "geometry": {
+              "coordinates": [[[2.732832, 45.644102], [2.73523, 45.642839], [2.73616, 45.643692], [2.737074, 45.644547], [2.734693, 45.645805], [2.733763, 45.644955], [2.732832, 45.644102]]],
+              "type": "Polygon"
+            },
+            "properties": {
+              "label": "Laqueuille"
+            },
+            "type": "Feature"
+          },
+          "label": "Laqueuille",
+          "uri": "http://meta.icos-cp.eu/resources/spcov_FR-Lqu",
+          "vertices": [{
+            "lat": 45.644102,
+            "lon": 2.732832
+          }, {
+            "lat": 45.642839,
+            "lon": 2.73523
+          }, {
+            "lat": 45.643692,
+            "lon": 2.73616
+          }, {
+            "lat": 45.644547,
+            "lon": 2.737074
+          }, {
+            "lat": 45.645805,
+            "lon": 2.734693
+          }, {
+            "lat": 45.644955,
+            "lon": 2.733763
+          }]
+        },
+        "id": "FR-Lqu",
+        "location": {
+          "alt": 1040.0,
+          "label": "FR-Lqu",
+          "lat": 45.6444,
+          "lon": 2.7349
+        },
+        "networks": [{
+          "self": {
+            "comments": ["European and Unaffiliated sites reference network."],
+            "label": "European Fluxes Database",
+            "uri": "http://meta.icos-cp.eu/resources/networks/ETC/EUDB"
+          },
+          "website": "https://www.europe-fluxdata.eu"
+        }, {
+          "self": {
+            "comments": ["Integrated Carbon Observation System European Research Infrastructure."],
+            "label": "ICOS",
+            "uri": "http://meta.icos-cp.eu/resources/networks/ETC/ICOS"
+          },
+          "website": "https://www.icos-ri.eu/"
+        }],
+        "org": {
+          "name": "Laqueuille",
+          "self": {
+            "comments": ["The French Laqueuille site (ICOS code FR-Lqu) is part of the long-term national research platform on biodiversity and biogeochemical cycles (SOERE-ACBB) and is located on permanent semi-natural upland grassland in the Massif Centrale, France. Historically, the area was converted (from crop) into grassland more than sixty years ago, so the station is surrounded by mown and grazed grasslands. The climate is semi-continental and the soil is an Andosol (16% clay, 56% silt, 28% sand) with 11% carbon and 18% organic matter in the top 10 cm, resulting a mean soil organic soil C stock of 23 kgC m-2 in 0-60cm layer."],
+            "label": "FR-Lqu",
+            "uri": "http://meta.icos-cp.eu/resources/stations/ES_FR-Lqu"
+          }
+        },
+        "pictures": ["https://fileshare.icos-cp.eu/s/Mt7zs5oaqNRaFr9/preview"],
+        "specificInfo": {
+          "_type": "etc",
+          "climateZone": {
+            "comments": ["A climate where the coldest month is warmer than -3°C but colder than +18°C and precipitation is generally the same throughout the year. This climate is usually found inland in the interior of continents or on their east coast, usually between 35° and 45° latitude."],
+            "label": "Temperate;  warm summer, without dry season (Cfb)",
+            "uri": "http://meta.icos-cp.eu/ontologies/cpmeta/koppen_Cfb"
+          },
+          "discontinued": false,
+          "documentation": [],
+          "ecosystemType": {
+            "comments": ["Lands with herbaceous types of cover. Tree and shrub cover is less than 10%. Permanent wetlands lands with a permanent mixture of water and herbaceous or woody vegetation. The vegetation can be present in either salt, brackish, or fresh water."],
+            "label": "Grasslands",
+            "uri": "http://meta.icos-cp.eu/ontologies/cpmeta/igbp_GRA"
+          },
+          "labelingDate": "2022-11-23",
+          "meanAnnualPrecip": 1081.6,
+          "meanAnnualRad": 145.1,
+          "meanAnnualTemp": 7.8,
+          "stationClass": "2",
+          "stationDocs": [],
+          "stationPubs": ["https://doi.org/10.1016/j.agee.2006.12.004", "https://doi.org/10.1111/j.1365-2486.2011.02490.x"],
+          "theme": {
+            "icon": "https://static.icos-cp.eu/images/themes/eco.svg",
+            "markerIcon": "https://static.icos-cp.eu/share/stations/icons/es.png",
+            "self": {
+              "comments": [],
+              "label": "Ecosystem data",
+              "uri": "http://meta.icos-cp.eu/resources/themes/ecosystem"
+            }
+          },
+          "timeZoneOffset": 1
+        }
+      }
+    }
+  },
+  "specification": {
+    "dataLevel": 0,
+    "documentation": [],
+    "encoding": {
+      "comments": [],
+      "label": "plain file",
+      "uri": "http://meta.icos-cp.eu/ontologies/cpmeta/plainFileEncoding"
+    },
+    "format": {
+      "self": {
+        "comments": [],
+        "label": "Multi-file zip archive with ETC raw time series",
+        "uri": "http://meta.icos-cp.eu/ontologies/cpmeta/etcRawTimeSerMultiZip"
+      },
+      "uri": "http://meta.icos-cp.eu/ontologies/cpmeta/etcRawTimeSerMultiZip"
+    },
+    "project": {
+      "keywords": ["ICOS"],
+      "self": {
+        "comments": ["Official ICOS data"],
+        "label": "ICOS",
+        "uri": "http://meta.icos-cp.eu/resources/projects/icos"
+      }
+    },
+    "self": {
+      "comments": ["Eddy covariance raw data archive (10 or 20Hz) from gas analyser and sonic anemometer, please consult ICOS ETC and station PI before using this data"],
+      "label": "ICOS ETC Eddy Flux Raw ASCII daily archive",
+      "uri": "http://meta.icos-cp.eu/resources/cpmeta/etcEddyFluxRawSeriesCsv"
+    },
+    "specificDatasetType": "StationTimeSeries",
+    "theme": {
+      "icon": "https://static.icos-cp.eu/images/themes/eco.svg",
+      "markerIcon": "https://static.icos-cp.eu/share/stations/icons/es.png",
+      "self": {
+        "comments": [],
+        "label": "Ecosystem data",
+        "uri": "http://meta.icos-cp.eu/resources/themes/ecosystem"
+      }
+    }
+  },
+  "submission": {
+    "start": "2026-11-11T23:56:34.882983202Z",
+    "stop": "2026-11-11T23:56:39.738175597Z",
+    "submitter": {
+      "name": "Laqueuille",
+      "self": {
+        "comments": ["The French Laqueuille site (ICOS code FR-Lqu) is part of the long-term national research platform on biodiversity and biogeochemical cycles (SOERE-ACBB) and is located on permanent semi-natural upland grassland in the Massif Centrale, France. Historically, the area was converted (from crop) into grassland more than sixty years ago, so the station is surrounded by mown and grazed grasslands. The climate is semi-continental and the soil is an Andosol (16% clay, 56% silt, 28% sand) with 11% carbon and 18% organic matter in the top 10 cm, resulting a mean soil organic soil C stock of 23 kgC m-2 in 0-60cm layer."],
+        "label": "FR-Lqu",
+        "uri": "http://meta.icos-cp.eu/resources/stations/ES_FR-Lqu"
+      }
+    }
+  }
+}

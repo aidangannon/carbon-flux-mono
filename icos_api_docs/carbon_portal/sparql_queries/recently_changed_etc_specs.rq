@@ -1,0 +1,7 @@
+# All ETC-related ontology/spec triples (labels, comments, formats, datasets, columns).
+# Diff the output against etc_data_object_specs.csv / etc_dataset_columns.csv to detect schema changes.
+prefix cpmeta: <http://meta.icos-cp.eu/ontologies/cpmeta/>
+select ?spec ?p ?o where {
+  ?spec cpmeta:hasDataTheme <http://meta.icos-cp.eu/resources/themes/ecosystem> ; ?p ?o .
+  FILTER(contains(str(?spec), "etc"))
+} order by ?spec ?p

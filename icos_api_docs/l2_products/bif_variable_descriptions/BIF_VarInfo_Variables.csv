@@ -1,0 +1,13 @@
+VARIABLE NAME,VARIABLE DESCRIPTION,UNIT
+VAR_INFO_VARNAME,Variable name that includes variable qualifiers as needed,Variable code
+VAR_INFO_HEIGHT,Distance above or below (negative values) the ground surface at which the variable was observed,m
+VAR_INFO_INST_MODEL,Instrument model(s) used for the observations reported by the variable,List separated by semicolons
+VAR_INFO_UNIT,Variable units,LIST(VAR_UNIT)
+VAR_INFO_AGG_NUMLOC,Maximum number of spatial locations used to calculate an aggregated variable,Integer
+VAR_INFO_DATE,Variable information start date,YYYYMMDDHHMM
+VAR_INFO_COMMENT,Additional comments,free text
+VAR_AGG_VARNAME,Variable name of aggregated variable that includes qualifers,Variable code
+VAR_AGG_MEMBERS,Variables that are combined using the method reported in VAR_AGG_METHOD to calculate the aggregated variable reported in VAR_AGG_VARNAME,List separated by semicolons
+VAR_AGG_METHOD,Method used to calculate the aggregated variable (VAR_AGG_VARNAME) from the individual variable members listed in VAR_AGG_MEMBERS,LIST(AGG_METHOD)
+VAR_AGG_DATE,Variable information start date,YYYYMMDDHHMM
+VAR_AGG_COMMENT,Additional comments,free text

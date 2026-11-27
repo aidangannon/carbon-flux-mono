@@ -1,0 +1,181 @@
+VARIABLE NAME,VARIABLE DESCRIPTION,UNIT
+TIMESTAMP_START,ISO timestamp start of averaging period (up to a 12-digit integer as specified by the data's temporal resolution),yyyymmddHHMM
+TIMESTAMP_END,ISO timestamp end of averaging period (up to a 12-digit integer as specified by the data's temporal resolution),yyyymmddHHMM
+CO2,Carbon Dioxide (CO2) in mole fraction of wet air,µmolCO2 mol-1
+CO2_AL1_FLAG,Flag for the autocorrelation at lag 1 for the X variable (0: negligible evidences of error, IF X_AL1_STAT>0.75; 1: moderate evidences of error, IF 0.5<X_AL1_STAT<0.75; 2: severe evidences of error, IF X_AL1_STAT<0.5). Formerly (Rflux version < 3.2.0) named *_ACF_*,nondimensional
+CO2_AL1_STAT,Autocorrelation at lag 1 for the X variable. Formerly (Rflux version < 3.2.0) named *_ACF_*,nondimensional
+CO2_DDI_FLAG,Flag for the X_DDI_STAT (0: negligible evidences of error, IF X_DDI_STAT < hz*60*2.5; 1: moderate evidences of error, IF hz*60*2.5 < X_DDI_STAT < hz*60*5; 2: severe evidences of error, IF X_DDI_STAT > hz*60*5, where hz denoting the acquisition frequency),nondimensional
+CO2_DDI_STAT,Maximum number of binned data points for the X variable (number of bins proportional to the sample size),integer
+CO2_DIP_FLAG,Flag for the X_DIP_STAT (0: negligible evidences of error, IF X_DIP_STAT>0.1; 1: moderate evidences of error, IF 0.05 <X_DDI_STAT<0.1; 2: severe evidences of error, IF X_DIP_STAT > 0.05),nondimensional
+CO2_DIP_STAT,P-value of the Hartigans’ Dip Test for Unimodality,nondimensional
+CO2_DRY,Carbon Dioxide (CO2) in mole fraction of dry air,µmolCO2 mol-1
+CO2_HD10_FLAG,Flag for the homogeneity test applied on differenced X variable (0: negligible evidences of error, IF HD10_STAT<0.5; 1: moderate evidences of error, IF 0.5≤HD10_STAT≤1; 2: severe evidences of error, IF HD10_STAT>1),nondimensional
+CO2_HD10_STAT,Statistic of the homogeneity test applied on differenced X variable (percentage of data exceeding µ±10σ),%
+CO2_HD5_FLAG,Flag for the homogeneity test applied on differenced X variable (0: negligible evidences of error, IF HD5_STAT<2; 1: moderate evidences of error, IF 2≤HD5_STAT≤4; 2: severe evidences of error, IF HD5_STAT>4),nondimensional
+CO2_HD5_STAT,Statistic of the homogeneity test applied on differenced X variable (percentage of data exceeding µ±5σ),%
+CO2_HF10_FLAG,Flag for the homogeneity test (0: negligible evidences of error, IF HF10_STAT<0.5; 1: moderate evidences of error, IF 0.5≤HF10_STAT≤1; 2: severe evidences of error, IF HF10_STAT>1),nondimensional
+CO2_HF10_STAT,Statistic of the homogeneity test applied on the X variable (percentage of data exceeding µ±10σ),%
+CO2_HF5_FLAG,Flag for the homogeneity test (0: negligible evidences of error, IF HF5_STAT<2; 1: moderate evidences of error, IF 2≤HF5_STAT≤4; 2: severe evidences of error, IF HF5_STAT>4),nondimensional
+CO2_HF5_STAT,Statistic of the homogeneity test applied on the X variable (percentage of data exceeding µ±5σ),%
+CO2_KID_FLAG,Flag for the W_KID_STAT (0: negligible evidences of error, IF KID_STAT<30; 1: moderate evidences of error, IF 30≤KID_STAT≤50; 2: severe evidences of error, IF KID_STAT>50),nondimensional
+CO2_KID_STAT,Kurtosis Index of differenced X variable,nondimensional
+CO2_SIGMA,Standard deviation of carbon dioxide in mole fraction of wet air,µmolCO2 mol-1
+FC,Carbon Dioxide (CO2) turbulent flux (no storage correction),µmolCO2 m-2 s-1
+FC_FMR_FLAG,Flag for the FMR test (0: negligible evidences of error, IF FMR<5; 1: moderate evidences of error, 1 IF 5≤FMR≤15; 2: severe evidences of error, 2 IF FMR>15),nondimensional
+FC_FMR_STAT,Fraction of Missing Records in raw, high-frequency, data used for H flux estimation,%
+FC_LGD_FLAG,Flag for the LGD test (0: negligible evidences of error, IF LGD<90; 1: moderate evidences of error, IF 90≤LGD≤180; 2: severe evidences of error, IF LGD>180),nondimensional
+FC_LGD_STAT,Longest Gap Duration in raw, high-frequency, data used for H flux estimation,seconds
+FC_LSR_FLAG,Flag for the LSR test (0: negligible evidences of error, IF LSR_STAT>0.995; 1: moderate evidences of error, IF 0.99≤LSR_STAT≤0.995; 2: severe evidences of error, IF LSR_STAT<0.99),nondimensional
+FC_LSR_STAT,Statistic of the Low Signal Resolution test,nondimensional
+FC_M98_FLAG,Flag of the X_M98_STAT (0: negligible evidences of error, IF M_98_STAT<2; 1: moderate evidences of error, IF 2≤M98_STAT≤3; 2: severe evidences of error, IF M98_STAT>3),nondimensional
+FC_M98_STAT,Statistic of the nonstationarity ratio test by Mahrt (1998),nondimensional
+FC_SCF_STAT,Spectral correction factor for the X variable,nondimensional
+FC_SSITC_TEST,Quality flag according to the classification scheme by Foken et al (2004), from EddyPro, based on the combination of the results of Steady State and Integral Turbulence Characteristics tests by Foken and Wichura (1996) (0: high quality; 1:intermediate quality; 2: low quality). Currently not used in the data cleaning procedure,nondimensional
+FETCH_50,Distance at which cross-wind integrated footprint cumulative probability is 50%,m
+FETCH_70,Distance at which cross-wind integrated footprint cumulative probability is 70%,m
+FETCH_80,Distance at which cross-wind integrated footprint cumulative probability is 80%,m
+FETCH_90,Distance at which cross-wind integrated footprint cumulative probability is 90%,m
+FETCH_MAX,Distance at which cross-wind integrated footprint contribution is maximum,m
+FETCH_OFFSET,Offset distance: distance at which cross-wind integrated footprint contribution is 1%,m
+FOOTPRINT_80_SURF,2D footprint 80% isoplethe area,m2
+FOOTPRINT_FLAG,Footprint flag (0: data used; 1: footprint model error; 2: invalid conditions for footprint model; 3: missing concurrent NEE data (after QC)),nondimensional
+FOOTPRINT_TA_CONTR,Cumulative footprint contribution of the footprint/target area intersection,m2 m-2, %
+FOOTPRINT_TA_SURF,Area of footprint/target area intersection,m2
+GA_DIAG_FLAG,Gas analyzer (GA) Flag for instrumental diagnostics (0: negligible evidences of error; 2: severe evidences of error),nondimensional
+H,Sensible heat turbulent flux (no storage correction, cleaned),W m-2
+H_DATA_FLAG,Flag for H (0: observed flux for which any quality control (QC) tests provided negligible evidences of error; 1: outlying flux rejected because at least one of the QC tests provided a moderate evidence of error; 2: flux removed because at least one of the QC test provided a severe evidence of error),nondimensional
+H_FMR_FLAG,Flag for the FMR test (0: negligible evidences of error, IF FMR<5; 1: moderate evidences of error, 1 IF 5≤FMR≤15; 2: severe evidences of error, 2 IF FMR>15),nondimensional
+H_FMR_STAT,Fraction of Missing Records in raw, high-frequency, data used for H flux estimation,%
+H_LGD_FLAG,Flag for the LGD test (0: negligible evidences of error, IF LGD<90; 1: moderate evidences of error, IF 90≤LGD≤180; 2: severe evidences of error, IF LGD>180),nondimensional
+H_LGD_STAT,Longest Gap Duration in raw, high-frequency, data used for H flux estimation,seconds
+H_LSR_FLAG,Flag for the LSR test (0: negligible evidences of error, IF LSR_STAT>0.995; 1: moderate evidences of error, IF 0.99≤LSR_STAT≤0.995; 2: severe evidences of error, IF LSR_STAT<0.99),nondimensional
+H_LSR_STAT,Statistic of the Low Signal Resolution test,nondimensional
+H_M98_FLAG,Flag of the X_M98_STAT (0: negligible evidences of error, IF M_98_STAT<2; 1: moderate evidences of error, IF 2≤M98_STAT≤3; 2: severe evidences of error, IF M98_STAT>3),nondimensional
+H_M98_STAT,Statistic of the nonstationarity ratio test by Mahrt (1998),nondimensional
+H_OOR_FLAG,Flag for values out of the physically plausible range (0: within range; 1: out of range),nondimensional 
+H_OUTLYING_FLAG,Flag for outliers (0: no outlying flux; 1: outlying flux),nondimensional
+H_SCF_STAT,Spectral correction factor for the X variable,nondimensional
+H_SSITC_TEST,Quality flag according to the classification scheme by Foken et al (2004), from EddyPro, based on the combination of the results of Steady State and Integral Turbulence Characteristics tests by Foken and Wichura (1996) (0: high quality; 1:intermediate quality; 2: low quality). Currently not used in the data cleaning procedure,nondimensional
+H_UNCLEANED,Sensible heat turbulent flux (no storage correction, uncleaned),W m-2
+H2O,Water (H2O) vapor in mole fraction of wet air,mmolH2O mol-1
+H2O_AL1_FLAG,Flag for the autocorrelation at lag 1 for the X variable (0: negligible evidences of error, IF X_AL1_STAT>0.75; 1: moderate evidences of error, IF 0.5<X_AL1_STAT<0.75; 2: severe evidences of error, IF X_AL1_STAT<0.5). Formerly (Rflux version < 3.2.0) named *_ACF_*,nondimensional
+H2O_AL1_STAT,Autocorrelation at lag 1 for the X variable. Formerly (Rflux version < 3.2.0) named *_ACF_*,nondimensional
+H2O_DDI_FLAG,Flag for the X_DDI_STAT (0: negligible evidences of error, IF X_DDI_STAT < hz*60*2.5; 1: moderate evidences of error, IF hz*60*2.5 < X_DDI_STAT < hz*60*5; 2: severe evidences of error, IF X_DDI_STAT > hz*60*5, where hz denoting the acquisition frequency),nondimensional
+H2O_DDI_STAT,Maximum number of binned data points for the X variable (number of bins proportional to the sample size),integer
+H2O_DIP_FLAG,Flag for the X_DIP_STAT (0: negligible evidences of error, IF X_DIP_STAT>0.1; 1: moderate evidences of error, IF 0.05 <X_DDI_STAT<0.1; 2: severe evidences of error, IF X_DIP_STAT > 0.05),nondimensional
+H2O_DIP_STAT,P-value of the Hartigans’ Dip Test for Unimodality,nondimensional
+H2O_DRY,Water (H2O) vapor in mole fraction of dry air,mmolH2O mol-1
+H2O_HD10_FLAG,Flag for the homogeneity test applied on differenced X variable (0: negligible evidences of error, IF HD10_STAT<0.5; 1: moderate evidences of error, IF 0.5≤HD10_STAT≤1; 2: severe evidences of error, IF HD10_STAT>1),nondimensional
+H2O_HD10_STAT,Statistic of the homogeneity test applied on differenced X variable (percentage of data exceeding µ±10σ),%
+H2O_HD5_FLAG,Flag for the homogeneity test applied on differenced X variable (0: negligible evidences of error, IF HD5_STAT<2; 1: moderate evidences of error, IF 2≤HD5_STAT≤4; 2: severe evidences of error, IF HD5_STAT>4),nondimensional
+H2O_HD5_STAT,Statistic of the homogeneity test applied on differenced X variable (percentage of data exceeding µ±5σ),%
+H2O_HF10_FLAG,Flag for the homogeneity test (0: negligible evidences of error, IF HF10_STAT<0.5; 1: moderate evidences of error, IF 0.5≤HF10_STAT≤1; 2: severe evidences of error, IF HF10_STAT>1),nondimensional
+H2O_HF10_STAT,Statistic of the homogeneity test applied on the X variable (percentage of data exceeding µ±10σ),%
+H2O_HF5_FLAG,Flag for the homogeneity test (0: negligible evidences of error, IF HF5_STAT<2; 1: moderate evidences of error, IF 2≤HF5_STAT≤4; 2: severe evidences of error, IF HF5_STAT>4),nondimensional
+H2O_HF5_STAT,Statistic of the homogeneity test applied on the X variable (percentage of data exceeding µ±5σ),%
+H2O_KID_FLAG,Flag for the W_KID_STAT (0: negligible evidences of error, IF KID_STAT<30; 1: moderate evidences of error, IF 30≤KID_STAT≤50; 2: severe evidences of error, IF KID_STAT>50),nondimensional
+H2O_KID_STAT,Kurtosis Index of differenced X variable,nondimensional
+H2O_SIGMA,Standard deviation of water vapor mole fraction,mmolH2O mol-1
+ITC_FLAG,Flag for the ITC test (0: negligible evidences of error, IF ITC_STAT<30; 1: moderate evidences of error, IF 30≤ITC_STAT≤50; 2: severe evidences of error, IF ITC_STAT>50),nondimensional
+ITC_STAT,Statistic of the Integral Turbulence Characteristics test (Foken and Wichura, 1996),%
+LE,Latent heat turbulent flux (no storage correction, cleaned),W m-2
+LE_DATA_FLAG,Flag for LE (0: observed flux for which any quality control (QC) tests provided negligible evidences of error; 1: outlying flux rejected because at least one of the QC tests provided a moderate evidence of error; 2: flux removed because at least one of the QC test provided a severe evidence of error),nondimensional
+LE_FMR_FLAG,Flag for the FMR test (0: negligible evidences of error, IF FMR<5; 1: moderate evidences of error, 1 IF 5≤FMR≤15; 2: severe evidences of error, 2 IF FMR>15),nondimensional
+LE_FMR_STAT,Fraction of Missing Records in raw, high-frequency, data used for H flux estimation,%
+LE_LGD_FLAG,Flag for the LGD test (0: negligible evidences of error, IF LGD<90; 1: moderate evidences of error, IF 90≤LGD≤180; 2: severe evidences of error, IF LGD>180),nondimensional
+LE_LGD_STAT,Longest Gap Duration in raw, high-frequency, data used for H flux estimation,seconds
+LE_LSR_FLAG,Flag for the LSR test (0: negligible evidences of error, IF LSR_STAT>0.995; 1: moderate evidences of error, IF 0.99≤LSR_STAT≤0.995; 2: severe evidences of error, IF LSR_STAT<0.99),nondimensional
+LE_LSR_STAT,Statistic of the Low Signal Resolution test,nondimensional
+LE_M98_FLAG,Flag of the X_M98_STAT (0: negligible evidences of error, IF M_98_STAT<2; 1: moderate evidences of error, IF 2≤M98_STAT≤3; 2: severe evidences of error, IF M98_STAT>3),nondimensional
+LE_M98_STAT,Statistic of the nonstationarity ratio test by Mahrt (1998),nondimensional
+LE_OOR_FLAG,Flag for values out of the physically plausible range (0: within range; 1: out of range),nondimensional
+LE_OUTLYING_FLAG,Flag for outliers (0: no outlying flux; 1: outlying flux),nondimensional
+LE_SCF_STAT,Spectral correction factor for the X variable,nondimensional
+LE_SSITC_TEST,Quality flag according to the classification scheme by Foken et al (2004), from EddyPro, based on the combination of the results of Steady State and Integral Turbulence Characteristics tests by Foken and Wichura (1996) (0: high quality; 1:intermediate quality; 2: low quality). Currently not used in the data cleaning procedure,nondimensional
+LE_UNCLEANED,Latent heat turbulent flux (no storage correction, uncleaned),W m-2
+MISSING_LEV_ID_X,Position indexes of missing storage profile levels. Reported as decimal number, must be converted to binary representation (1/0) to see the actual missing level(s), 1 = sampled, 0 = missing. Level positions from 1 to N, from left to right,integer
+MISSING_LEV_N_X,Number of missing storage profile levels for a given half-hour,integer
+MO_LENGTH,Monin-Obukhov length,m
+NEE,Net Ecosystem Exchange (cleaned),µmolCO2 m-2 s-1
+NEE_DATA_FLAG,Flag for NEE (0: observed flux for which any quality control (QC) tests provided negligible evidences of error; 1: outlying flux rejected because at least one of the QC tests provided a moderate evidence of error; 2: flux removed because at least one of the QC test provided a severe evidence of error),nondimensional
+NEE_OOR_FLAG,Flag for values out of the physically plausible range (0: within range; 1: out of range),nondimensional
+NEE_OUTLYING_FLAG,Flag for outliers (0: no outlying flux; 1: outlying flux),nondimensional
+NEE_UNCLEANED,Net Ecosystem Exchange (uncleaned),µmolCO2 m-2 s-1
+PBLH,Planetary boundary layer height, as estimated in the FFP function,m
+SA_DIAG_FLAG,Sonic anemometer (SA) Flag for instrumental diagnostics (0: negligible evidences of error; 2: severe evidences of error),nondimensional
+SC,Carbon dioxide (CO2) storage flux,µmolCO2 m-2 s-1
+SC_OOR_FLAG,Flag for SC denoting values out of the physically plausible range (0: within range; 1: out of range),nondimensional
+SC_UNC,Estimated uncertainty for SC,µmolCO2 m-2 s-1
+SC_UNC_FLAG,SC QC flag for uncertainty  (0: none; 1: flux data for which the estimated uncertainty exceeds the respective NEE absolute value by 3 times),nondimensional
+SC_UNCLEANED,Carbon dioxide storage flux, not QC filtered,µmolCO2 m-2 s-1
+SH,Sensible heat (H) storage flux (only if air temperature is measured along a profile),W m-2
+SH_OOR_FLAG,Flag for SH denoting values out of the physically plausible range (0: within range; 1: out of range),nondimensional
+SH_UNC,Estimated uncertainty for SH,W m-2
+SH_UNC_FLAG,SC QC flag for uncertainty  (0: none; 1: flux data for which the estimated uncertainty exceeds the respective NEE absolute value by 3 times),nondimensional
+SH_UNCLEANED,Sensible heat storage flux, not QC filtered,W m-2
+SLE,Latent heat (LE) storage flux (only if air temperature and H2O are measured along a profile),W m-2
+SLE_OOR_FLAG,Flag for SLE denoting values out of the physically plausible range (0: within range; 1: out of range),nondimensional
+SLE_UNC,Estimated uncertainty for SLE,W m-2
+SLE_UNC_FLAG,SLE QC flag for uncertainty  (0: none; 1: flux data for which the estimated uncertainty exceeds the respective NEE absolute value by 3 times),nondimensional
+SLE_UNCLEANED,Latent heat storage flux, not QC filtered,W m-2
+SX_1P,Single-point storage flux for the X variable. Approximation of the actual storage flux as estimated from a single air sampling point at the EC system height,X specific
+SX_FLAG,Flag for the storage flux computation method for the X variable (0: flux from profile samplings; 1: flux from single-point; 2: linearly interpolated missing value; 3: linearly interpolated value discarded by the RFlux::cleanset SC QC procedure),nondimensional
+T_SONIC,Sonic temperature,°C
+T_SONIC_AL1_FLAG,Flag for the autocorrelation at lag 1 for the X variable (0: negligible evidences of error, IF X_AL1_STAT>0.75; 1: moderate evidences of error, IF 0.5<X_AL1_STAT<0.75; 2: severe evidences of error, IF X_AL1_STAT<0.5). Formerly (Rflux version < 3.2.0) named *_ACF_*,nondimensional
+T_SONIC_AL1_STAT,Autocorrelation at lag 1 for the X variable. Formerly (Rflux version < 3.2.0) named *_ACF_*,nondimensional
+T_SONIC_DDI_FLAG,Flag for the X_DDI_STAT (0: negligible evidences of error, IF X_DDI_STAT < hz*60*2.5; 1: moderate evidences of error, IF hz*60*2.5 < X_DDI_STAT < hz*60*5; 2: severe evidences of error, IF X_DDI_STAT > hz*60*5, where hz denoting the acquisition frequency),nondimensional
+T_SONIC_DDI_STAT,Maximum number of binned data points for the X variable (number of bins proportional to the sample size),integer
+T_SONIC_DIP_FLAG,Flag for the X_DIP_STAT (0: negligible evidences of error, IF X_DIP_STAT>0.1; 1: moderate evidences of error, IF 0.05 <X_DDI_STAT<0.1; 2: severe evidences of error, IF X_DIP_STAT > 0.05),nondimensional
+T_SONIC_DIP_STAT,P-value of the Hartigans’ Dip Test for Unimodality,nondimensional
+T_SONIC_HD10_FLAG,Flag for the homogeneity test applied on differenced X variable (0: negligible evidences of error, IF HD10_STAT<0.5; 1: moderate evidences of error, IF 0.5≤HD10_STAT≤1; 2: severe evidences of error, IF HD10_STAT>1),nondimensional
+T_SONIC_HD10_STAT,Statistic of the homogeneity test applied on differenced X variable (percentage of data exceeding µ±10σ),%
+T_SONIC_HD5_FLAG,Flag for the homogeneity test applied on differenced X variable (0: negligible evidences of error, IF HD5_STAT<2; 1: moderate evidences of error, IF 2≤HD5_STAT≤4; 2: severe evidences of error, IF HD5_STAT>4),nondimensional
+T_SONIC_HD5_STAT,Statistic of the homogeneity test applied on differenced X variable (percentage of data exceeding µ±5σ),%
+T_SONIC_HF10_FLAG,Flag for the homogeneity test (0: negligible evidences of error, IF HF10_STAT<0.5; 1: moderate evidences of error, IF 0.5≤HF10_STAT≤1; 2: severe evidences of error, IF HF10_STAT>1),nondimensional
+T_SONIC_HF10_STAT,Statistic of the homogeneity test applied on the X variable (percentage of data exceeding µ±10σ),%
+T_SONIC_HF5_FLAG,Flag for the homogeneity test (0: negligible evidences of error, IF HF5_STAT<2; 1: moderate evidences of error, IF 2≤HF5_STAT≤4; 2: severe evidences of error, IF HF5_STAT>4),nondimensional
+T_SONIC_HF5_STAT,Statistic of the homogeneity test applied on the X variable (percentage of data exceeding µ±5σ),%
+T_SONIC_KID_FLAG,Flag for the W_KID_STAT (0: negligible evidences of error, IF KID_STAT<30; 1: moderate evidences of error, IF 30≤KID_STAT≤50; 2: severe evidences of error, IF KID_STAT>50),nondimensional
+T_SONIC_KID_STAT,Kurtosis Index of differenced X variable,nondimensional
+T_SONIC_SIGMA,Standard deviation of sonic temperature,°C
+TAU,Momentum flux,kg m-1 s-2
+TAU_DATA_FLAG,Flag for TAU (0: observed flux for which any quality control (QC) tests provided negligible evidences of error; 1: outlying flux rejected because at least one of the QC tests provided a moderate evidence of error; 2: flux removed because at least one of the QC test provided a severe evidence of error) ,nondimensional
+TAU_FMR_FLAG,Flag for the FMR test (0: negligible evidences of error, IF FMR<5; 1: moderate evidences of error, 1 IF 5≤FMR≤15; 2: severe evidences of error, 2 IF FMR>15),nondimensional
+TAU_FMR_STAT,Fraction of Missing Records in raw, high-frequency, data used for H flux estimation,%
+TAU_LGD_FLAG,Flag for the LGD test (0: negligible evidences of error, IF LGD<90; 1: moderate evidences of error, IF 90≤LGD≤180; 2: severe evidences of error, IF LGD>180),nondimensional
+TAU_LGD_STAT,Longest Gap Duration in raw, high-frequency, data used for H flux estimation,seconds
+TAU_LSR_FLAG,Flag for the LSR test (0: negligible evidences of error, IF LSR_STAT>0.995; 1: moderate evidences of error, IF 0.99≤LSR_STAT≤0.995; 2: severe evidences of error, IF LSR_STAT<0.99),nondimensional
+TAU_LSR_STAT,Statistic of the Low Signal Resolution test,nondimensional
+TAU_M98_FLAG,Flag of the X_M98_STAT (0: negligible evidences of error, IF M_98_STAT<2; 1: moderate evidences of error, IF 2≤M98_STAT≤3; 2: severe evidences of error, IF M98_STAT>3),nondimensional
+TAU_M98_STAT,Statistic of the nonstationarity ratio test by Mahrt (1998),nondimensional
+TAU_OOR_FLAG,Flag for values out of the physically plausible range (0: within range; 1: out of range),nondimensional
+TAU_OUTLYING_FLAG,Flag for outliers (0: no outlying flux; 1: outlying flux),nondimensional
+TAU_SCF_STAT,Spectral correction factor for the X variable,nondimensional
+TAU_SSITC_TEST,Quality flag according to the classification scheme by Foken et al (2004), from EddyPro, based on the combination of the results of Steady State and Integral Turbulence Characteristics tests by Foken and Wichura (1996) (0: high quality; 1:intermediate quality; 2: low quality). Currently not used in the data cleaning procedure,nondimensional
+TAU_UNCLEANED,Momentum flux (no storage correction, uncleaned) kg m-1 s-2,kg m-1 s-2
+U_SIGMA,Standard deviation of lateral velocity fluctuations (towards main-wind direction after coordinates rotation),m s-1
+USTAR,Friction velocity,m s-1
+V_SIGMA,Standard deviation of lateral velocity fluctuations (cross main-wind direction after coordinates rotation),m s-1
+W_AL1_FLAG,Flag for the autocorrelation at lag 1 for the X variable (0: negligible evidences of error, IF X_AL1_STAT>0.75; 1: moderate evidences of error, IF 0.5<X_AL1_STAT<0.75; 2: severe evidences of error, IF X_AL1_STAT<0.5). Formerly (Rflux version < 3.2.0) named *_ACF_*,nondimensional
+W_AL1_STAT,Autocorrelation at lag 1 for the X variable. Formerly (Rflux version < 3.2.0) named *_ACF_*,nondimensional
+W_DDI_FLAG,Flag for the X_DDI_STAT (0: negligible evidences of error, IF X_DDI_STAT < hz*60*2.5; 1: moderate evidences of error, IF hz*60*2.5 < X_DDI_STAT < hz*60*5; 2: severe evidences of error, IF X_DDI_STAT > hz*60*5, where hz denoting the acquisition frequency),nondimensional
+W_DDI_STAT,Maximum number of binned data points for the X variable (number of bins proportional to the sample size),integer
+W_DIP_FLAG,Flag for the X_DIP_STAT (0: negligible evidences of error, IF X_DIP_STAT>0.1; 1: moderate evidences of error, IF 0.05 <X_DDI_STAT<0.1; 2: severe evidences of error, IF X_DIP_STAT > 0.05),nondimensional
+W_DIP_STAT,P-value of the Hartigans’ Dip Test for Unimodality,nondimensional
+W_HD10_FLAG,Flag for the homogeneity test applied on differenced X variable (0: negligible evidences of error, IF HD10_STAT<0.5; 1: moderate evidences of error, IF 0.5≤HD10_STAT≤1; 2: severe evidences of error, IF HD10_STAT>1),nondimensional
+W_HD10_STAT,Statistic of the homogeneity test applied on differenced X variable (percentage of data exceeding µ±10σ),%
+W_HD5_FLAG,Flag for the homogeneity test applied on differenced X variable (0: negligible evidences of error, IF HD5_STAT<2; 1: moderate evidences of error, IF 2≤HD5_STAT≤4; 2: severe evidences of error, IF HD5_STAT>4),nondimensional
+W_HD5_STAT,Statistic of the homogeneity test applied on differenced X variable (percentage of data exceeding µ±5σ),%
+W_HF10_FLAG,Flag for the homogeneity test (0: negligible evidences of error, IF HF10_STAT<0.5; 1: moderate evidences of error, IF 0.5≤HF10_STAT≤1; 2: severe evidences of error, IF HF10_STAT>1),nondimensional
+W_HF10_STAT,Statistic of the homogeneity test applied on the X variable (percentage of data exceeding µ±10σ),%
+W_HF5_FLAG,Flag for the homogeneity test (0: negligible evidences of error, IF HF5_STAT<2; 1: moderate evidences of error, IF 2≤HF5_STAT≤4; 2: severe evidences of error, IF HF5_STAT>4),nondimensional
+W_HF5_STAT,Statistic of the homogeneity test applied on the X variable (percentage of data exceeding µ±5σ),%
+W_KID_FLAG,Flag for the W_KID_STAT (0: negligible evidences of error, IF KID_STAT<30; 1: moderate evidences of error, IF 30≤KID_STAT≤50; 2: severe evidences of error, IF KID_STAT>50),nondimensional
+W_KID_STAT,Kurtosis Index of differenced X variable,nondimensional
+W_SIGMA,Standard deviation of vertical velocity fluctuations,m s-1
+WD,Wind direction,decimal degrees
+WS,Wind speed,m s-1
+WSECT_FLAG,Footprint quality flag indicating periods when wind was blowing from directions known to significantly affect the turbulent flow (0: negligible evidences of error; 2: severe evidences of error),nondimensional
+X_n,Average concentrations of the X variable at each storage profile level (this are not the values used for the flux calculation, as are averaged over the full 30 minutes),ppt/ppm/ppb
+X_n_SE,Standard error of the average concentrations of the X variable at each storage profile level ,ppt/ppm/ppb
+ZL,Monin-Obukhov stability parameter,nondimensional

@@ -1,0 +1,25 @@
+http://meta.icos-cp.eu/resources/cpmeta/etcAncillaryRawBif,ICOS ETC Ancillary Raw BIF,1,http://meta.icos-cp.eu/ontologies/cpmeta/badmIF,
+http://meta.icos-cp.eu/resources/cpmeta/etcArchiveProduct,ETC L2 ARCHIVE,2,http://meta.icos-cp.eu/ontologies/cpmeta/zipArchive,
+http://meta.icos-cp.eu/resources/cpmeta/etcBioMeteoRawSeriesBin,ICOS ETC Bio Meteo Raw binary,0,http://meta.icos-cp.eu/ontologies/cpmeta/binEtcRawTimeSer,
+http://meta.icos-cp.eu/resources/cpmeta/etcBioMeteoRawSeriesCsv,ICOS ETC Bio Meteo Raw ASCII,0,http://meta.icos-cp.eu/ontologies/cpmeta/asciiEtcRawTimeSer,
+http://meta.icos-cp.eu/resources/cpmeta/etcEddyFluxRawSeriesBin,ICOS ETC Eddy Flux Raw binary daily archive,0,http://meta.icos-cp.eu/ontologies/cpmeta/etcRawTimeSerMultiZip,
+http://meta.icos-cp.eu/resources/cpmeta/etcEddyFluxRawSeriesCsv,ICOS ETC Eddy Flux Raw ASCII daily archive,0,http://meta.icos-cp.eu/ontologies/cpmeta/etcRawTimeSerMultiZip,
+http://meta.icos-cp.eu/resources/cpmeta/etcFluxnetProduct,ICOS ETC Fluxdata Preview Selection,2,http://meta.icos-cp.eu/ontologies/cpmeta/asciiEtcHalfHourlyProductTimeSer,http://meta.icos-cp.eu/resources/cpmeta/etcFluxnetDataset
+http://meta.icos-cp.eu/resources/cpmeta/etcFootprintProduct,ETC footprint product,3,http://meta.icos-cp.eu/ontologies/cpmeta/netcdf,
+http://meta.icos-cp.eu/resources/cpmeta/etcL2AuxData,ETC L2 AuxData,2,http://meta.icos-cp.eu/ontologies/cpmeta/zipArchive,
+http://meta.icos-cp.eu/resources/cpmeta/etcL2Fluxes,ETC L2 Fluxes,2,http://meta.icos-cp.eu/ontologies/cpmeta/asciiEtcHalfHourlyProductTimeSer,http://meta.icos-cp.eu/resources/cpmeta/etcFluxesDataset
+http://meta.icos-cp.eu/resources/cpmeta/etcL2Fluxnet,ETC L2 Fluxnet (half-hourly),2,http://meta.icos-cp.eu/ontologies/cpmeta/asciiEtcHalfHourlyProductTimeSer,http://meta.icos-cp.eu/resources/cpmeta/etcFluxnetL2AndNrtDataset
+http://meta.icos-cp.eu/resources/cpmeta/etcL2Meteo,ETC L2 Meteo,2,http://meta.icos-cp.eu/ontologies/cpmeta/asciiEtcHalfHourlyProductTimeSer,http://meta.icos-cp.eu/resources/cpmeta/etcMeteoDataset
+http://meta.icos-cp.eu/resources/cpmeta/etcL2Meteosens,ETC L2 Meteosens,2,http://meta.icos-cp.eu/ontologies/cpmeta/asciiEtcHalfHourlyProductTimeSer,http://meta.icos-cp.eu/resources/cpmeta/etcMeteosenseDataset
+http://meta.icos-cp.eu/resources/cpmeta/etcNrtAuxData,ETC NRT AuxData,1,http://meta.icos-cp.eu/ontologies/cpmeta/zipArchive,
+http://meta.icos-cp.eu/resources/cpmeta/etcNrtFluxes,ETC NRT Fluxes,1,http://meta.icos-cp.eu/ontologies/cpmeta/asciiEtcHalfHourlyProductTimeSer,http://meta.icos-cp.eu/resources/cpmeta/etcFluxesDataset
+http://meta.icos-cp.eu/resources/cpmeta/etcNrtFluxnet,ETC NRT Fluxnet (half-hourly),1,http://meta.icos-cp.eu/ontologies/cpmeta/asciiEtcHalfHourlyProductTimeSer,http://meta.icos-cp.eu/resources/cpmeta/etcFluxnetL2AndNrtDataset
+http://meta.icos-cp.eu/resources/cpmeta/etcNrtMeteo,ETC NRT Meteo,1,http://meta.icos-cp.eu/ontologies/cpmeta/asciiEtcHalfHourlyProductTimeSer,http://meta.icos-cp.eu/resources/cpmeta/etcMeteoDataset
+http://meta.icos-cp.eu/resources/cpmeta/etcNrtMeteosens,ETC NRT Meteosens,1,http://meta.icos-cp.eu/ontologies/cpmeta/asciiEtcHalfHourlyProductTimeSer,http://meta.icos-cp.eu/resources/cpmeta/etcMeteosenseDataset
+http://meta.icos-cp.eu/resources/cpmeta/etcNrtPhenocam,ICOS ETC NRT Phenocam (produced daily),1,http://meta.icos-cp.eu/ontologies/cpmeta/genericCsv,
+http://meta.icos-cp.eu/resources/cpmeta/etcPhenocamDaily,ICOS ETC Daily phenocam images,0,http://meta.icos-cp.eu/ontologies/cpmeta/multiImageZip,
+http://meta.icos-cp.eu/resources/cpmeta/etcSaheatFlagFile,ICOS ETC Sonic anemometer heating status,0,http://meta.icos-cp.eu/ontologies/cpmeta/asciiEtcRawTimeSer,
+http://meta.icos-cp.eu/resources/cpmeta/etcStorageFluxRawSeriesBin,ICOS ETC Storage Flux Raw binary,0,http://meta.icos-cp.eu/ontologies/cpmeta/binEtcRawTimeSer,
+http://meta.icos-cp.eu/resources/cpmeta/etcStorageFluxRawSeriesCsv,ICOS ETC Storage Flux Raw ASCII,0,http://meta.icos-cp.eu/ontologies/cpmeta/asciiEtcRawTimeSer,
+http://meta.icos-cp.eu/resources/cpmeta/fluxnet-archive-nc,Fluxnet Archive product (netcdf),2,http://meta.icos-cp.eu/ontologies/cpmeta/netcdfTimeSeries,
+spec,label,level,format,dataset

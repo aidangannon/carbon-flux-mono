@@ -1,0 +1,794 @@
+
+
+===== page 1 =====
+
+                                                               ICOS Ecosystem Instructions
+                                                               PLANT SPECIES REPORTING
+
+                                                               Version: 20231128
+
+
+
+                                      INSTRUCTIONS FOR
+
+         PLANT SPECIES REPORTING
+
+
+
+
+
+
+
+
+
+ Version             Release date           Summary of changes
+ 20170129            20170129               First version
+ 20231128            20231128               Changed  the  reference  we   b-portal  from  theplantlist.com  (not
+                                            updated any more) to Catalogue of Life
+
+
+
+
+The ICOS protocols and the derived Instructions documents can be changed and amended in time, because
+new methods become available or to improve their clearness. For this reason, it is crucial to keep track of the
+versions and differences.
+
+===== page 2 =====
+
+                                                                                                         ICOS Ecosystem Instructions
+                                                                                                         PLANT SPECIES REPORTING
+
+                                                                                                         Version: 20231128
+
+
+CONTENTS
+
+SUMMARY ......................................................................................................................................................... 2
+FINDING AND REPORTING SPECIES ................................................................................................................... 3
+    The Catalogue of Life website and database ................................................................................................. 3
+    Status and name to be reported ................................................................................................................... 5
+            Status Accepted ..................................................................................................................................... 5
+            Status Synonym ..................................................................................................................................... 6
+            Status Misapplied or Unresolved .......................................................................................................... 7
+            Other special cases ................................................................................................................................ 8
+        Name to report .......................................................................................................................................... 9
+EXAMPLES ........................................................................................................................................................ 10
+            Case 1 – Accepted name...................................................................................................................... 10
+            Case 2 – Synonymous name ................................................................................................................ 10
+            Case 3 – Hybrid between species ........................................................................................................ 10
+            Case 4 – Beyond the species................................................................................................................ 11
+            Case 5 – Unresolved names ................................................................................................................. 12
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                                                                         1
+
+
+===== page 3 =====
+
+                                                                      ICOS Ecosystem Instructions
+                                                                      PLANT SPECIES REPORTING
+
+                                                                      Version: 20231128
+
+SUMMARY
+
+
+This  Instruction  document  describes  the  procedure  to  report  plant  species                  present  in  the  ICOS
+stations to the ETC.     The species classification (to be done in the field or in the lab) is not discussed
+here  because  it  is  a  standard  procedure  that  must  be  done  by  experts  in  the  station  team.                The
+reference   nomenclature          has    to   follow   the   approach   of       the   Catalogue   of   Life      database
+(https://www.catalogueoflife.org/), that is becoming a reference portal internationally accepted for
+species names and synonymy relationships. Further details on the database are available on the
+original website. The Catalogue of Life is a work in progress and, therefore, it may undergo updates;
+for this reason the website is the reference to be used             .
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                            2
+
+
+===== page 4 =====
+
+                                                                   ICOS Ecosystem Instructions
+                                                                   PLANT SPECIES REPORTING
+
+                                                                   Version: 20231128
+
+FINDING AND REPORTING SPECIES
+
+The Catalogue of Life website and database
+
+Catalogue  of  Life  (COL)  is  a  collaboration  bringing  together  the  effort  and  contributions  of
+taxonomists  and  informaticians  from  around  the  world.  COL  aims  to  address  the  needs  of
+researchers, policy-makers, environmental managers and the wider public for                     a consistent and up     -
+to-date listing of all the world’s known species. COL also supports those who need to manage their
+own taxonomic information and species lists.
+
+Catalogue  of  Life    was  originally  established  as  a  partnership  between  Species  2000  and  the
+Integrated  Taxonomic  Information  System  (ITIS)              and  it  has  been  strengthened  through  the
+involvement of the Global Biodiversity Information Facility (GBIF). The aim is to develop Catalogue
+of Life as a joint infrastructure for names and taxonomy to create core services for biodiversity data
+initiatives, also for Research Infrastructures.
+
+The species search and validation tool is available directly at the address:
+                            https://www.catalogueoflife.org/data/search
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Figure 1: the home page of the species search tool of Catalogue of Life. Arrow with number 1 indicates the
+field to report the species name to be checked before submission.
+
+
+
+                                                                                                                       3
+
+
+===== page 5 =====
+
+                                                                       ICOS Ecosystem Instructions
+                                                                       PLANT SPECIES REPORTING
+
+                                                                       Version: 20231128
+
+Before starting the species name search it is suggested to deselect the “Include extinct” option and
+select the “Exact” matching, as indicated in Figure 2.              This will help to limit the number of results.
+
+Note however that with the “Exact” matching option selected, any errors in the spelling or any other
+missing characters would lead to no results.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Figure 2: Before starting the search it is suggested to de-select the “Include extinct” option (1) and to select
+the “Exact” matching option (2)
+
+
+
+After this setup of the search system, type the species name without the author (e.g. write Abies
+alba and not Abies alba Mill) and click on the search icon (Figure 3).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                              4
+
+
+===== page 6 =====
+
+                                                                      ICOS Ecosystem Instructions
+                                                                      PLANT SPECIES REPORTING
+
+                                                                      Version: 20231128
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Figure 3: type the name of the species to       be checked (red box in the figure, in this example “       Abies alba”) and
+then click on the search icon (1)
+
+
+Status and name to be reported
+
+Status Accepted
+
+If the species name is correct and it is an accepted name, this will be reported in the search                       results
+just below the se     arch system, with the Status         “accepted” (Figure 4). The species name reported in
+the “Scientific name     ” column is the name to be reported             in the BADM, including the author.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                            5
+
+
+===== page 7 =====
+
+                                                                     ICOS Ecosystem Instructions
+                                                                     PLANT SPECIES REPORTING
+
+                                                                     Version: 20231128
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Figure 4: the search result show an accepted species name (here example for “             Abies alba Mill.”). The official
+name is reported (red box in the figure) and also       the accepted status (number 1)
+
+
+Status Synonym
+
+The Synonym category refers to           a name that is considered to refer to a species properly known by
+an Accepted name. A synonym can be also classified as “Ambiguous Synonym” in COL. In this case
+the name has been used to refer to more than one possible species and so great attentions should
+be put in the exact definition of the species to report.
+
+If the species you are looking for is classified as Synonym, the name you used to search cannot be
+used in the reporting to ETC. In these cases, a list of possible accepted names is provided and the
+most appropriate should be selected and used, function of the original species checked (Figure 5).
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                          6
+
+
+===== page 8 =====
+
+                                                                         ICOS Ecosystem Instructions
+                                                                         PLANT SPECIES REPORTING
+
+                                                                         Version: 20231128
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Figure 5: In case the species name is not         and accepted name        (here example for “Pinus picea”), a list of the
+possible non-accepted species is proposed (          red box 1), with an indication that they are synonyms (           2). In this
+case,  one  of  the  accepted  names  (    red  box  3)  should  be  used,  function  of  which  i    s the  species   originally
+checked (here in the example all with the same name but different authors)
+
+
+Status Misapplied or Unresolved
+
+In case a species is not censed in the system, nei              ther as accepted o      r synonym, an empty result will
+be provided (Figure 6). This can be due to a misspelling of the species name that should be checked
+carefully, but also to species where the classification process still did not arrive to a consensus and
+in these cases a specific solution must be found with the ETC (e.g. reporting only the Genus and a
+comment)
+
+
+
+
+
+
+
+
+                                                                                                                                 7
+
+
+===== page 9 =====
+
+                                                                       ICOS Ecosystem Instructions
+                                                                       PLANT SPECIES REPORTING
+
+                                                                       Version: 20231128
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Figure 6: landing page for a      misapplied or unresolved species name (here example for “               Pinus  pinus”).   No
+results are provided (number 1 in the figure)        and in these cases it is important to carefully check the species
+name and if no solutions are found, contact the ETC          .
+
+
+
+Other special cases
+
+Among the different results that the           search tool can provide there are also:
+    •    Provisionally Accepted: A name that is included in the list to refer to a species, but where
+         more information is required to be certain of the validity of the species in question                      .
+    •    Misapplied: A name that has been incorrectly used by some authors to refer to a species
+         other than the one for which it was established              .
+    •    Bare Name: A name that has not been formally published                    .
+All these cases should be treated like          unresolved and ETC should be contacted.
+
+
+
+                                                                                                                             8
+
+
+===== page 10 =====
+
+                                                                      ICOS Ecosystem Instructions
+                                                                      PLANT SPECIES REPORTING
+
+                                                                      Version: 20231128
+
+Name to report
+
+The exact names as reported in Catalogue of Life database must be used to avoid any confusion                            . Be
+sure to include all the characters which are part of the string indicating the species, hybrids, clones,
+varieties, forms, etc. you are referring to, including the author(s) name(s) and other symbols such
+parenthesis, dots, spaces, brackets, or any other character such for example “×” (ASCII code: 215)
+for  hybrids.  Therefore, it  is  strongly      recommended         to  copy-paste  the  entries  directly  from  the
+website. It is not needed to use the italic characters in the submission.
+
+Generally, it is not necessary to go more in details than the species name for natural ecosystems,
+while  it  can  be  relevant to  report  hybrid,  clone  or  variety         for  short  rotation  forestry  and  some
+cropland.    However a detailed reporting (e.g. subspecies, forma etc.) would be accepted also for
+natural ecosystem but the classification must be accurate. The selection of the level is for this reason
+left to the station team according to its knowledge.
+
+The indication of the genus only (without reporting the species and without any additional indication
+such sp or spp, e.g. report just “Sphagnum” and not “Sphagnum sp.”) is allowed only for unidentified
+clones, for ecosystems with a high level of specific biodiversity (e.g. natural prairies) where it is too
+complex  to  classify  at  species  level  all  the  plants  present,  and  in  some  unresolved  cases after
+discussion with the ETC.
+
+In case you cannot find the name you are looking for, check if you spell it correctly and look for a
+synonym consulting a local flora list. If you do not get to a positive match, contact the ETC team. In
+particular, if you cannot find a hybrid name you can insert only the genus name and add a note
+about the names of parental crossing species.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                            9
+
+
+===== page 11 =====
+
+                                                                     ICOS Ecosystem Instructions
+                                                                     PLANT SPECIES REPORTING
+
+                                                                     Version: 20231128
+
+
+
+EXAMPLES
+
+
+Case 1 – Accepted name
+
+Species classified locally     and used in the search      : Pinus sylvestris
+
+Results from COL: one Scientific name with            Status = accepted
+Species to report in the BADM: Pinus sylvestris L.
+
+Note: in the name to report all the symbols are reported but there is no need of the use of italic character
+
+
+
+Case 2 – Synonymous name
+Species classified locally and used in the search: Pinus nigra
+
+Results from COL: three Scientific name, one with Status = accepted, two with Status = ambiguous
+synonym
+
+Identification of the species: since there are three options possible, it is needed to identify with
+precision which is the species classified. In this example let’s assume that it was the Pinus nigra
+Aiton – the species is classified as ambiguous synonym and there is a link to the accepted name.
+
+Species to report in the BADM: Picea mariana (Mill.) Britton & et al.
+
+
+
+Case 3 – Hybrid between species
+
+Species classified locally and used in the search: hybrid of Populus nigra and Populus deltoides
+Results from COL: you can not search hybrids starting from the two original species. You can only
+search for the known name of the hybrid result (in this case Populus canadensis)
+
+Species to report in the BADM: in case you know the name of the hybrid the right name to report is
+Populus × canadensis Moench          . Otherwise, in case you are unsure about the hybrid,               report only the
+genus Populus and the two parental species in the comments.
+Please note that also hybrids between different genus exists. For example, the genus                         Elymus and
+Hordeum     have  been  crossed  and  the  result  is  a  new  genus  with  a  specific  name  (           Elyhordeum).
+However since it is an hybrid the         × is also used but in this case before the genus, like for example
+the species: × Elyhordeum arachleicum Peschkova                 . In this case,   to search the species in the COL
+system, you need to either use the         “×” (ASCII code: 215)      in front of the species name, or remove the
+option “Exact” from the Matching options.
+
+
+                                                                                                                         10
+
+
+===== page 12 =====
+
+                                                                       ICOS Ecosystem Instructions
+                                                                       PLANT SPECIES REPORTING
+
+                                                                       Version: 20231128
+
+Case 4 – Beyond the species
+
+Species classified locally and used in the search:            Populus alba
+
+Results from COL: one result is presented, as accepted name (Populus alba L.) and this can be already
+reported. However clicking on the species name you open a new page where a number of Synonyms
+and Combinations are provided (Figure 7). If you are sure about combination (form, variety, subsp)
+this can also be reported.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Figure 7: species page where the        official species name (Name) is provided but also a list of Synon            yms and
+combinations (Form, Subspecies,        Variety) that can be used if known       .
+
+Identification of the species      : let’s imagine that the variety       “acerifolia” is the one present at the site.
+The verification of the status and acceptance of the varie                ty can be done searching         again, this time
+for  the  variety   directly   as  reported  in    the   webpage  (“Populus  alba  var.  acerifolia         ”,  without  the
+author). The results (Figure 8) show that the sp             ecies is a  synonym of Populus alba L. (the species is
+the same) but the variety is official       ly recognized in the Rank.
+
+Species to report in the BADM: Populus alba var. acerifolia Loudon
+
+
+
+
+
+
+
+
+                                                                                                                            11
+
+
+===== page 13 =====
+
+                                                                       ICOS Ecosystem Instructions
+                                                                       PLANT SPECIES REPORTING
+
+                                                                       Version: 20231128
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Figure 8: species variety case. The species searched is classified         with the status of synonym       but the Rank (1)
+is a variety. In this case the  Variety can be reported (     Populus alba var. acerifolia Loudon      ).
+
+
+
+Case 5 – Unresolved names
+
+Species classified locally and used in the search: Crocus fatuus
+
+Results from COL: no matches
+Species to report in the BADM: contact the ETC. Possible solution will be to report only Crocus and
+then add a comment.
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                            12

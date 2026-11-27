@@ -1,0 +1,435 @@
+
+
+===== page 1 =====
+
+THE ICOS BADM
+
+
+    and the system behind them
+
+===== page 2 =====
+
+        The standard pipeline to final data
+
+
+
+
+    Daily submission    Data
+    between by 6 AM     -   ASCII or Binary
+                        -   Predefined units                                                                                              4) Raw data
+                        -   Predefined vars labels                             CPCP                                       3) List of      files
+                        -   Few missing indicator options                                  2) Query: PIDs                 files’ PIDs
+                        -   Predefined file name                                           of these files
+Station                                                                                                            CPX tool
+                        Metadata
+                        -   BADM format
+                        -   Sensor models and SN                                                                                             Raw data files
+                        -   Calibration history                               ETC                                                            transformed to
+    Submission when     -   Disturbances                                      ETC                 1) Query: which files                      be ready for
+    needed              -   Data file characteristics                                             should be expected                         processing
+                        -   Setup …
+
+
+                                                                                          Metadata
+                                                                                                                  RFlux     tool
+
+
+                                                                                          Metadata                                            Fluxes and
+                                                                                                                                              Meteo
+                                                                    Daily   for NRT o periodically             for L2
+
+===== page 3 =====
+
+Metadata DB needs
+
+The requirements based on the needs were:
+
+    1)  flexible enough to be applied to a large range of information (e.g. from
+        diameter of a tube, to the number of trees, to the ORCID of the PI, to the
+        number of heard lines in the data files)
+
+    2)  that could be used in an “easy” way by all the data submitters
+
+    3)  that could implement checks        and controls    during data import
+
+    4)  able to export   the information in an easy way in multiple formats
+
+    5)  possibly without re-inventing things and using existing standards
+
+===== page 4 =====
+
+The BADM system
+
+
+BADM (Biological Ancillary Disturbance Management) is a system for the
+organization of non-continuous data developed by the FLUXNET
+community and currently used by AmeriFlux          and the European Fluxes
+Database
+
+In ICOS we used the same structure and logic but developed a more
+detailed level (ICOSBADM) in order to collect all the information needed for
+the data processing and data description
+
+===== page 5 =====
+
+The BADM system
+
+
+The variables are organized following a hierarchical scheme
+
+
+ GROUP                                   TEAM
+
+        VAR                                      TEAM_MEMBER
+                 PARAMETER                                ORCID
+
+===== page 6 =====
+
+The BADM system
+
+
+Prescribed type of data (function of the variable)
+
+    1)  Numeric   – with ranges evaluated in the import
+
+    2)  List– controlled vocabulary (in some cases hundreds of options like for sensors)
+
+    3)  Controlled text  – the structure of the value reported in checked (e.g. email)
+
+    4)  Date  – reported using the ICOS standard YYYYMMDDHHMM (trunked)
+
+    5)  Free text  –only for few variables because not machine usable
+
+===== page 7 =====
+
+Model, calibration history,                 Logger used, file structure,
+parameters, installation                    wind sectors to exclude,
+date…                                       disturbances, maintenance
+                                            operations …
+Orientation                Tube length
+
+                                                  Tube heating         Distance
+
+
+Model, calibration history,
+parameters, installation
+date…
+
+
+
+
+
+Height
+
+
+
+
+
+
+Latitude, Longitude,
+Elevation
+
+===== page 8 =====
+
+Sumbission-Management-Export
+
+
+
+
+
+
+
+ SUBMISSION          IMPORT AND           USE AND
+                    MANAGEMENT            EXPORT
+
+===== page 9 =====
+
+Submission                 systems
+
+
+Three different methods to submit the metadata, to answer to different
+needs    and different station team members IT capacities
+
+
+Option 1: Excel or ASCII
+
+For large number of
+entries (e.g. diameters and
+species of 2000 trees),
+Excel has explanations an
+organization that can help
+
+===== page 10 =====
+
+Submission                systems
+
+
+Option 2: online interface
+
+Real time check of the compliance
+with rules (units, mandatory vars etc.)
+
+===== page 11 =====
+
+Submission                  systems
+
+
+
+
+
+Option 3: Mobile APP
+
+Developed specifically to
+communicate sensors
+specific activities done in
+field. Linked to DB and
+rules, works offline
+
+===== page 12 =====
+
+Import systems
+
+
+During the data import consistency and quality controls                      are done before
+the actual writing of the information in the SQL database. Feedback
+automatically sent to the submitter
+
+Managing the submission
+
+Depending on the type of variable a new entry can be treated as additional record
+or deprecate the existing one. The geographical coordinates of a sensor deprecate
+the previous (that are still recorded and listed), a disturbance to a sensor is added.
+
+Removal is mainly human curated, except if the variable is identical in date and all
+parameters except one (that will replace the record)
+
+===== page 13 =====
+
+Import systems
+
+
+
+
+
+
+
+
+                                                            Rules
+
+                                                            There are dependency rules (e.g. if
+                                                            you submit a latitude then also a
+                                                            longitude is needed), mandatory
+                                                            variables (date is always mandatory)
+                                                            etc. that are checked in import
+
+===== page 14 =====
+
+Examples   for submission
+
+===== page 15 =====
+
+Examples for submission
+
+
+       NO                 YES
+
+===== page 16 =====
+
+Examples   for submission
+
+===== page 17 =====
+
+Examples   for submission
+
+===== page 18 =====
+
+Examples   for submission
+
+===== page 19 =====
+
+Excel also       as  guide…
+
+
+
+
+
+
+
+
+
+
+
+
+
+                             The measurement units (imposed)
+
+===== page 20 =====
+
+Excel also           as    guide…
+
+
+
+
+
+
+
+
+
+
+
+
+                        The controlled vocabulary terms to be used
+The identifier of the
+controlled vocabulary
+
+===== page 21 =====
+
+   Excel also             as     guide…
+
+
+
+
+
+
+
+
+
+                                                                                Explanations
+
+Group. Same               Mandatory or not.
+group must be in          IMPORTANT: required for the submission, not for ICOS
+different columns
+                          r = required, r(1) & r(2) = required with alternatives
+                          a(1) & a(2) = not required but alternative
+
+===== page 22 =====
+
+Excel also          as   guide…
+
+
+
+
+
+
+
+
+
+
+
+
+
+         Versions and changes. Use always the last
+         version available!
+
+===== page 23 =====
+
+ The FAQs              as    guide
+
+
+
+Not all the variables can be
+submitted in all cases. Some
+are function of ecosystem or
+other selections and type of
+data.
+
+===== page 24 =====
+
+Export systems
+
+
+Once imported in the SQL database and curated, the data are easily
+exported in multiple formats
+
+Metadata for processing
+
+Exported through and API in a
+format directly usable in the
+processing pipeline. About 30
+variables from different
+groups, covering the full
+timeseries. Used NRT
+
+===== page 25 =====
+
+Export systems
+
+
+Export toward the Carbon Portal
+
+Specific APIs are used to export data that in the ICOS CP are transformed (SPAQL)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                             Real example of ID:
+                                                                             23e3d8be-02c5-4679-9023-cdf88e016947
+
+===== page 26 =====
+
+Export systems
+
+
+Exports to users
+
+BIF (BADM Interchangeable Format) as international standard in flux community.
+netCDF  in preparation
+
+===== page 27 =====
+
+Specific on Instruments
+
+===== page 28 =====
+
+Specific on Instruments
+
+===== page 29 =====
+
+Specific on Instruments
+
+===== page 30 =====
+
+Some material
+
+
+
+The ICOS Instruction on the BADM system:
+https://doi.org/10.18160/6m8s-fy7m
+
+The FAQ and rules for each single variable:
+https://docs.google.com/document/d/1f9EK_i9piUQqRFpLRjhtmvYrFRn_4-Rd8S9szS2-M2g
+
+Controlled Vocabulary and unique ID for environmental sensors:
+https://docs.google.com/spreadsheets/d/1-QZ_i--hLO7QfEkCxzxj9I8GHS9FykpqJKs8UPPtRPI
+
+The ICOS Ecosystem Thematic Centre
+www.icos-etc.eu
+
+===== page 31 =====
+
+            Thanks
+
+            darpap@unitus.it
+
+for questions and help: info@icos-etc.eu

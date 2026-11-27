@@ -1,0 +1,5 @@
+{
+  "comments": ["Updated 2026-04-15 to support GPP_REF and RECO_REF as optional variables"],
+  "label": "ETC Fluxnet (NRT, L2)",
+  "uri": "http://meta.icos-cp.eu/resources/cpmeta/etcFluxnetL2AndNrtDataset"
+}

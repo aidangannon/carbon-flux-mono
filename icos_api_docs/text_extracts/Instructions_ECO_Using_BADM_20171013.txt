@@ -1,0 +1,889 @@
+
+
+===== page 1 =====
+
+                                                          ICOS Ecosystem Instructions
+                                                          ICOS BADM USE
+
+                                                          Version: 20170920
+
+
+
+                                   INSTRUCTIONS FOR
+
+    HOW TO USE THE ICOS BADM
+                        TO SUBMIT DATA
+
+
+
+
+
+
+
+
+ Version           Release date          Summary of changes
+ 20171013          20171013              Changed to file name format for the BADM adding the flexibility
+                                         to use up to 6 characters before the extension.
+
+
+
+
+
+
+The ICOS protocols and the derived Instructions documents can be changed and amended in time, because
+new methods become available or to improve their clearness. For this reason, it is crucial to keep track of the
+versions and differences.
+
+===== page 2 =====
+
+                                                                                                          ICOS Ecosystem Instructions
+                                                                                                          ICOS BADM USE
+
+                                                                                                          Version: 20170920
+
+
+CONTENTS
+
+SUMMARY ......................................................................................................................................................... 2
+THE BADM SYSTEM ............................................................................................................................................ 3
+    The BADM structure ...................................................................................................................................... 3
+HOW TO USE THE BADM ................................................................................................................................... 5
+        Rules to respect ......................................................................................................................................... 5
+             Data types .............................................................................................................................................. 5
+             Required variables ................................................................................................................................. 7
+             Alternative options ................................................................................................................................ 7
+             Variable resubmission and multiple entries .......................................................................................... 7
+        Systems for data submission ..................................................................................................................... 8
+             Excel template ....................................................................................................................................... 8
+             ASCII version of the template .............................................................................................................. 12
+             BADM Online Tool ............................................................................................................................... 13
+        From ICOS BADM to standard BADM ...................................................................................................... 13
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                                                                            1
+
+
+===== page 3 =====
+
+                                                                   ICOS Ecosystem Instructions
+                                                                   ICOS BADM USE
+
+                                                                   Version: 20170920
+
+SUMMARY
+
+
+The ICOS BADM (Biological, Ancillary, Disturbance and Metadata) is the system used to submit non-
+continuous data, metadata and information to the ICOS ETC. It is based on an international system
+agreed  across  the  flux  networks  globally  (in  particular  between  AmeriFlux  and  the  European
+Database) but adapted to the specific needs of ICOS.
+
+In this document the general structure of the ICOS BADM, the different type of variables and the
+options are described. Then instructions on how to fill in an ICOS BADM are provided.
+It is important to remind that for any type of questions and assistance in filling the ICOS BADM is
+always possible to contact info@icos-etc.eu
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                      2
+
+
+===== page 4 =====
+
+                                                                   ICOS Ecosystem Instructions
+                                                                   ICOS BADM USE
+
+                                                                   Version: 20170920
+
+THE BADM SYSTEM
+
+
+The BADM (Biological, Ancillary, Disturbance and Metadata) is a standardized protocol developed
+originally  by  AmeriFlux    and  the  European  Fluxes  Database  and  then  proposed  and  used across
+different networks in the context of FLUXNET. It has been designed to submit and organize data and
+metadata related to the eddy covariance stations, in particular all the non-continuous information.
+
+For part of the variables the standard BADM is designed to submit information about the average
+value at the site (e.g. the average biomass or average LAI) and this required the creation of a new
+set of BADM specific for ICOS (ICOS_BADM) where the level of detail in the data collected is coherent
+with the ICOS protocols and Instructions.
+
+In this activity however the overall logic and structure of the standard BADM have been respected
+and also the compatibility between what is collected with the ICOS_BADM and what is defined as
+standard across networks.
+
+The BADM structure
+
+Independently of the format used to visualize and fill in the BADM information (Excel spreadsheet,
+online tool, documentation), the structure of the BADM system is always the same. Variables are
+grouped with a number of parameters that are used to better describe all the information needed
+to interpret the values reported. For this reason, a group is composed by one or more variables that
+should be considered as “one entity”, with one reference date. To check which are the variables
+linked in the same group it is possible to refer to the “Explanations” sheet of each Excel template
+(Figure 1) where the “VariableGroup” field reports the group code.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Figure 1: example of VariableGroup. In this case all the variable with the same group code (e.g. GRP_TEAM)
+must be considered as one entity and all filled separately for each case to report (e.g. each Team member)
+
+
+                                                                                                                       3
+
+
+===== page 5 =====
+
+                                                                   ICOS Ecosystem Instructions
+                                                                   ICOS BADM USE
+
+                                                                   Version: 20170920
+
+This means that when this group of variables and parameters is filled-in, it is considered to be related
+to a single event / measurement / information.
+
+Variables that are grouped start always with the same code or characters (e.g. in the example of
+Figure 1 they all start with TEAM_MEMBER) with underscores to separate different terms. The last
+terms identify the parameters and their number varies among variables. The parameters “_DATE”
+and “_COMMENT” are in general present in all the variables (few exceptions) and so each “event”
+or “information” has a date and the possibility to add a comment. This also means that different
+events  or  information      related  to  the  same  variable      must  be  submitted  all  independently  (see
+following sections).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                       4
+
+
+===== page 6 =====
+
+                                                                    ICOS Ecosystem Instructions
+                                                                    ICOS BADM USE
+
+                                                                    Version: 20170920
+
+
+HOW TO USE THE BADM
+
+
+Submitting data and information using the BADM system is rather easy. There are few rules to be
+respected in terms of data types and data organization and different methods to submit the data
+(online forms or offline templates).
+Rules to respect
+
+The variables are organized in groups and for this reason the BADM must be filled considering this
+organization. When for the same variable group it is needed to report more than one value, one
+“instance” for each entry must be done (i.e. one column in the Excel version or one online form
+filling and submission). This is however possible only for the variables where multiple entries are
+possible. In addition, for each submission it is needed to respect the data types and units requested
+and to report all the parameters that are mandatory.
+
+Data types
+
+All the variables in the BADM system have units and data formats that are pre-defined and must be
+respected. This information is reported in the Excel template (column Unit, see Figure 2) and in the
+online system.
+
+
+
+
+
+
+
+
+
+
+
+
+Figure 2: example of the Excel template where the required data format and units are reported in the “Units”
+column.
+
+The control for the appropriate data format is done automatically at the submission when the online
+system is used while it is done at the file processing when a template is used. The different data
+types used are the following:
+
+    -    VALUE: for all the variables where a numeric values is expected the unit is reported and in
+         these cases a number must be submitted, with a resolution (number of decimal digits) that
+         is variable specific and reported in the related Instructions. This means that only numeric
+         characters from 0 to 9, the minus sign (“-“, ASCII code 150) before the numbers to report
+         negative  values    and  the  dot  as  decimal  separator  can  be  used,  no  other  characters.  For
+         example  entries  such  “<4.5”,  “+/-       3”,  “9±1.2”,  “5.3-6.2”  are  all  examples  of  entries  not
+         accepted in a numeric field.
+
+                                                                                                                         5
+
+
+===== page 7 =====
+
+                                                                      ICOS Ecosystem Instructions
+                                                                      ICOS BADM USE
+
+                                                                      Version: 20170920
+
+    -    free text: in these variables it is possible to report all the characters and these are the most
+         open formats in the BADM. There is a limit to 512 characters. Hyperlinks are not reported.
+
+    -    LIST (X): variables with LIST as “units” have a controlled vocabulary. It means that the only
+         values admitted are the ones listed in the specific list identified with a name in parenthesis.
+         The  options  available  are  reported  in  the  second  sheet  of  the  Excel  template  (named
+         “LIST(Vocabulary)”, see Figure 3 as example) and directly available as pick-up options in the
+         online  system.  What  must  be  reported  is  exactly  the  same  word/words given                     as  option
+         without any addition of characters. For this reason, when a template is used, it is suggested
+         to copy and paste the value from the list. An explanation of the different options available is
+         also reported in the Excel template as documentation (Figure 3)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+         Figure 3: example of controlled vocabulary. In this case the LIST(TEAM_ROLE) is reported and it has
+         12 options. The options for the variable that uses this list (TEAM_MEMBER_ROLE) is in the column
+         “shortname” while the column “description” gives a short explanation of the meaning of the different
+         options.
+
+    -    controlled text: these variables require text entries that however, differently from the free
+         text  format,  must  follow  a  given  structure.  An  example  for  controlled  text  is  the  email
+         address: there are clearly no rules on the number and type of characters but there must be
+         one “@” and in the following text one dot. For some variables the controlled text is also
+         reported directly with a structure indication (e.g. for the  SITE_ID variable  where the unit
+         reports CC-Xxx:  it is a controlled text where the  code  must be the official site  code with
+         country and station identifying strings). Information about the structure of the text are in
+         the Explanations sheet of the BADM and in the Instructions of the variable submitted.
+    -    YYYYMMDDHHMM (or shorter): the standard format for the date and time is the same used
+         for the continuous data and it is based on the ISO 8601 standard. The date can be always
+         truncated  at  the  relevant  resolution  and  must  be  reported  at  the  real  measurement
+         resolution. For example in case a past disturbance must be reported and what is known is
+         only the year, a format YYYY (e.g. “1965”) must be used. If also the month is known then the
+         format can be extended to YYYYMM (e.g. “196508”) and so on.
+
+
+
+
+                                                                                                                           6
+
+
+===== page 8 =====
+
+                                                                     ICOS Ecosystem Instructions
+                                                                     ICOS BADM USE
+
+                                                                     Version: 20170920
+
+
+
+Required variables
+
+The  BADM  variables are  used  to  describe  and  submit  information  that  can  be  mandatory  or
+facultative   to  measure  in     the  ICOS  stations.  Which  are  the  mandatory  data  is  function  of  the
+ecosystem,  station Class, site characteristics, etc., and is explained in the  Instruction documents
+related to the measurements. In this section it is instead described how to identify the variables and
+parameters that must be always submitted together.
+
+There are variables that characterize a group and for this reason are always mandatory in case any
+of the parameters/variables of the group is submitted. These can be identified in the Explanations
+section as indicated with an “r” in the “Required” column. Often it is the _DATE parameter but there
+are cases where other variables are mandatory, for example the _MODEL and _SN when information
+about a sensor is submitted. There are cases where the mandatory variable can be selected among
+2 or more alternatives and in this case the different options are indicated in the “Required” column
+with “r(X)” where X = 1, 2, … In this case one of the available alternatives must be used. For example
+in reporting an event could be possible to report a specific date (_DATE, r(1)) or a period using to
+variables (_DATE_START and _DATE_END, r(2)).
+
+It is important to note that if a Required variable is missing the whole entry record is discarded.
+
+
+
+Alternative options
+
+There are variables that have alternative options to be reported and where each option is selected
+has a group of parameters that must be all reported. These can be identified in the Explanations
+section as indicated with an “a” in the “Required” column and a number in parenthesis that will
+indicate the options available and parameters linked. For example if the coordinates of a point can
+be either reported as latitude (_LAT) and longitude (_LONG) or as distance (_DIST) and angle (_ANG)
+respect to a reference point (_REF), the variables _LAT and _LONG will have a(1) reported in the
+“Required” column while _DIST, _ANG and _REF will have a(2) indicating that they are alternative
+one respect to the other and also which are the parameters to be report in the two cases.
+
+
+
+Variable resubmission and multiple entries
+
+There  are  few  variables  that      are  not  changeable  using  the  BADM  and  where  only  one  value  is
+accepted. Examples are the station code (CC-Xxx) or the PI name that is communicated through the
+ICOS Head Office. For all the other variables there are three possibilities:
+
+    -    Multiple values. There are variables and parameters where multiple values are possible and
+         are all considered valid and actual. Variables that allow this possibility are indicated with a
+         “m” in the “Multiple” column of the Explanation sheet of the BADM. Examples are the power
+         source  at  the  station  (TOWER_POWER)  that  could  be  multiple  (e.g.  direct  power  +  solar
+
+
+
+                                                                                                                         7
+
+
+===== page 9 =====
+
+                                                                     ICOS Ecosystem Instructions
+                                                                     ICOS BADM USE
+
+                                                                     Version: 20170920
+
+         panels)  or  the  info  about  the  instruments  (INST  group)  because  multiple  sensors  are
+         communicated.
+
+    -    Updated values. Variables where only one value is considered valid and for this reason don’t
+         have any letter in the “Multiple” column of the Explanation sheet. In these cases a new value
+         submitted is considered an update of the previous that is for this reason replaced as current
+         value   (that   remain   valid   for   the   past).   Examples   are   the   coordinates   of   the   tower
+         (LOCATION_LAT,  LOCATION_LONG  in  case  of  minor  changes  of  position  for  example  in
+         croplands) or the climate characteristics such mean annual temperature and mean annual
+         precipitation (MAT and MAP). Note that to submit an updated value using the online tool a
+         new entry must be added without editing the previous value. It is also important to note that
+         in  case  of  Updated  values  the  previous  is  considered  valid  until  the  date  of  the  new
+         submission.
+
+    -    Correction of a wrong value. In case a value must be changed because wrong or however not
+         any more useful       it must be done through the online tool (see below) either deleting the
+         entire entry (variable and parameters connected) or updating the wrong value. In case the
+         online tool can not be used it is needed to contact the ETC to apply the correction because
+         variables submitted using the Excel format are considered either Multiple or Updated values.
+         The basic difference between an Updated value and a Correction is that in the second case
+         the previous value is retired and not considered useful any more. This can be in the case of
+         errors but also, for example, if the email of a team member changed (there is no reason to
+         consider the previous valid until a certain date).
+
+These general rules could have few specific exceptions linked to specific variables that are always
+reported in the Instructions of the measurements or in the Explanation of the BADM. For example
+although it is possible to submit multiple values for the TEAM_MEMBER variable (e.g. more than
+one technician or scientist) in case of the Station Manager this is not accepted and submission of a
+new Station Manager name is considered as an update of the previous.
+
+
+Systems for data submission
+
+The BADM is a system to submit the data to the database into which they are imported. For this
+reason, there are multiple methods for the data submission and all of them can be used because
+the data are imported in the same database structure.
+
+
+
+Excel template
+
+The  template     is  composed  by  three  sheets  in  an  Excel  file.  The  first  is  where  the  data  must  be
+reported while the other two are for documentation: the “LIST(Vocabulary)” sheet that reports the
+list of the controlled vocabulary options that can be used in the variables with this data format and
+the “Explanations” sheet where it is possible to find detailed explanation of the variables and their
+groups (VariableGroups).
+
+                                                                                                                          8
+
+
+===== page 10 =====
+
+                                                                      ICOS Ecosystem Instructions
+                                                                      ICOS BADM USE
+
+                                                                      Version: 20170920
+
+The  Excel  templates are  organized  in different files  where  variables  generally used together  are
+grouped  (e.g.  all  the  variables  related  to  the  site  description         are  in  one  file).  However      what  is
+important is to report the variables and parameters linked in the same Group, even creating a new
+file (but respecting the format). In other words you could even create and submit one file for each
+Group or a single file with all the Groups now presented in multiple files.
+
+If the BADM template for a specific group of variables has one or more versions that were already
+used, a forth sheet “Versioning” is present where the changes are described.
+
+
+
+How to fill the template
+In  filling  the  template  it  must  be  considered  that  each  group  of  variables is              independent.  For
+example the two hypothetical variables VAR1 and VAR2 and their parameters reported in Figure 4
+are  part  of  two  different  groups  (GRP_VAR1  and  GRP_VAR2)  and  for  this  reason  are  filled
+independently. The data are reported using the first sheet where the variables / parameters are
+described and units reported (Figure 5).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Figure 4: example of two different groups of variables (GRP_VAR1 and GRP_VAR2). The two variables are for
+this reason independent.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+         Figure 5: example of the reporting sheet for the two group of variables reported in figure 4.
+
+
+                                                                                                                            9
+
+
+===== page 11 =====
+
+                                                                    ICOS Ecosystem Instructions
+                                                                    ICOS BADM USE
+
+                                                                    Version: 20170920
+
+
+
+Each group of variables can be reported in a column if they share the same date. For example the
+VAR2_PAR1 and VAR2_PAR2 (both part of the groups GRP_VAR2) in figure 6 are reported in the
+same column because the Date 1 (VAR2_DATE) is valid for both of them and also the comments
+(VAR2_COMMENT).
+
+Since each group is independent it is possible to report in the same column another variable with a
+different date. For example in the VAR1 in figure 7 is reported in the same column of VAR2 although
+the reference date is different (Date 2 in VAR1_DATE)
+
+Following this logic it is possible to organize in the same sheet groups of variables with different
+reference dates (Figure 8). What is important is that the same group in the same column will have
+to share the same date and comment (i.e. all the values reported for a given group in a given column
+are  linked  to  the  same  measurement).           In  fact  the  data  are  imported  per  column  and  group
+separately.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Figure 6: the VAR2 variable (VAR2_PAR1 and VAR2_PAR2) are reported in the same column because they are
+part of the same group and share the same reference date (Date 1) and comment.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Figure 7: since the groups are independent is it possible to report VAR1 and parameters in the same column
+of VAR2 although they have different dates (Date 1 for VAR2 and Date2 for VAR1)
+
+
+
+                                                                                                                       10
+
+
+===== page 12 =====
+
+                                                                      ICOS Ecosystem Instructions
+                                                                      ICOS BADM USE
+
+                                                                      Version: 20170920
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Figure 8: variables that are part of the same group and linked to the same measurement (same date, same
+comment) are reported in the same column. The date could be the same for the different groups (second
+data column in the figure, Date 3), different dates (first column) or even only one variable reported (last
+column).
+
+It is also important to remind that when a variable is reported only the “Required” parameters must
+be submitted while the others are facultative (only for the format point of view, if mandatory in
+ICOS   this is  reported  in  the  variables  instructions).  The  date  however  is  always  mandatory  (see
+Figure 9 as example).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Figure 9: only the variables that are “Required” must be submitted (from a                format point of view). In this
+example VAR1_PAR1 and VAR2_PAR1 are the two required variables (and for this reason always reported) in
+addition to the DATE that are always mandatory.
+
+
+The name for the filled BADM file must follow the format:
+                               CC-Xxx_YYYYMMDD_BADM_NNNNNN.ext
+
+where CC-Xxx is the site identifier, YYYYMMDD is the date of submission, and ext is the file extension
+that can be only xls or xlsx. The _NNNNNN is an optional string (numbers or characters) of up to 6
+digits  in   case   more   than   one   BADM   are          prepared   or     submitted   the   same   day        (e.g.   FI-
+Hyy_20161225_BADM_spec.xlsx, or simply FI-Hyy_20161225_BADM_1.xlsx)
+
+
+
+
+                                                                                                                          11
+
+
+===== page 13 =====
+
+                                                                   ICOS Ecosystem Instructions
+                                                                   ICOS BADM USE
+
+                                                                   Version: 20170920
+
+The file must be submitted through the file submission tool in the PI area and a report about the
+import and formal quality check is created and submitted to the station team by email as soon as
+the file is processed. In this report errors and warnings are reported (if present).
+
+
+ASCII version of the template
+
+There are variables where it can be easier to organize the template by rows, i.e. with the different
+variables in columns and an entry per row. This is possible using the ASCII format for the BADM data
+submission. The rules for this template are identical to the Excel version, including units and options
+to be used, mandatory variables to be reported and all the other details reported above.
+The format must be a comma separated file with in the first row the names of the BADM variables
+to be reported and the for each row a different observation to be reported. In the preparation of
+this template it is important to note that:
+
+    -   Only variables of the same Group can be reported in the same file
+
+    -   All the mandatory variables must be present
+    -   Only the variables or parameters that are reported in at least one case must be present, the
+        others can be omitted (in nor mandatory). For example if the _COMMENT is never used it is
+        not needed to add it
+
+    -   The SITE_ID is not needed
+
+    -   The file name must be like the Excel BADM but the extension must be .csv
+
+Using as example what is reported in Figure 9 for the group of VAR1, the same information can be
+submitted using the ASCII version of the template using a file with the following structure:
+
+        VAR1_PAR1,VAR1_PAR2,VAR1_PAR3,VAR1_PAR4,VAR1_DATE,VAR1_COMMENT
+        value,,,Date 2,
+        value,,value,Date 3,value
+        value,value,,Date 4,
+
+where the three lines with values report the information that in figure 9 are in the three columns.
+If, for example, the entry with “Date 3” didn’t have a comment, the “VAR1_COMMENT” could be
+removed from the file.
+The file must be submitted through the file submission tool in the PI area and a report about the
+import and formal quality check is created and submitted to the station team by email as soon as
+the file is processed. In this report errors and warnings are reported (if present).
+
+
+
+
+
+
+
+
+                                                                                                                     12
+
+
+===== page 14 =====
+
+                                                                     ICOS Ecosystem Instructions
+                                                                     ICOS BADM USE
+
+                                                                     Version: 20170920
+
+BADM Online Tool
+
+A tool available in the PI Area of the ICOS ETC portal allows the station team to submit BADM data
+through a web interface. The variables are organized by groups (GRP_VAR) and all the parameters
+associated and available for the selected group are presented.
+The Online tool applies a set of standard format QAQC to the data entered (e.g. check of the format,
+the  presence  of  all  the  Required  variables  of  the  group,  the  coherence  with  the  previous  data
+submitted,    etc.)  and  for  this  reason  it  is  the  best  solution  when  few  information  need  to  be
+submitted.
+
+There are basically three options to operate on the BADM data using the Online Tool: adding a new
+record, correcting an existing record or deleting an existing record. It is very important to consider
+the implications that are linked to the tool used:
+
+    -    Add a new record. With this option a new group of variables is submitted and stored in the
+         database.  This  is  the  tool  to  be  used  in  case  of  new  data  submissions.  If  the  variable
+         submitted doesn’t allow multiple entries and it was submitted before, the new value will
+         become the actual and the previous is maintained as historical. For example if the tower
+         height is raised (TOWER_HEIGHT), the new values submitted is considered the actual and
+         the previous is kept as historical, valid until the date of the new submission.
+
+    -    Correct or Delete a record. This option (Edit and Delete) can be used only in case of variables
+         that need to be corrected, where the previous value doesn’t have any interest any more
+         either  because  was  wrong  or  because  not  more  useful.  Examples  of  values  that  can  be
+         corrected (in addition to errors) are a new email address of a team member or a new owner
+         of the land where the tower is located. The deleted and corrected data are still recorded in
+         the database for traceability reasons but not used and visible any more.
+
+
+From ICOS BADM to standard BADM
+
+The ICOS BADMs are specific versions of the BADM where all the detailed information needed in
+ICOS is collected. In fact, differently with respect to the other networks, in ICOS specific Instructions
+and protocols are applied and the raw data are collected and processed, requiring more information
+and metadata.
+
+The system is however very similar and to fill a BADM or an ICOS BADM it is needed to follow the
+same rules.
+
+In order to share the ICOS data also in the context of the larger networks and to keep the ICOS
+Ecosystem data coherent with the international standards it is important to reorganize the ICOS
+BADM  variables  following  the  standard  BADM  variables  and  groups.  This  activity  is  however
+performed automatically by the ETC using both the ICOS BADM and the raw data processing results
+(e.g. the LAI or Above Ground Biomass calculation at footprint level) for all the variables that are
+collected in ICOS. In case of variables that are not part of the ICOS list it is still possible for the PIs to
+
+
+                                                                                                                        13
+
+
+===== page 15 =====
+
+                                                                     ICOS Ecosystem Instructions
+                                                                     ICOS BADM USE
+
+                                                                     Version: 20170920
+
+use  the  standard  BADM  to  submit  them  to  the  general  databases  (Figure 10).                      However      this
+possibility is limited only to the variables not included in the ICOS BADM options and there is no
+transfer of information from the BADM to the ICOS BADM systems.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Figure 10: relation between the ICOS BADM and the standard BADM. For variables collected in ICOS the ETC
+will convert the detailed ICOS BADM variables in the international standard.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                         14

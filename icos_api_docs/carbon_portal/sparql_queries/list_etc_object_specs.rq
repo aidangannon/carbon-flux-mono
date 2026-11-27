@@ -1,0 +1,8 @@
+prefix cpmeta: <http://meta.icos-cp.eu/ontologies/cpmeta/>
+prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+select ?spec ?label ?level ?format ?dataset where {
+  ?spec cpmeta:hasDataTheme <http://meta.icos-cp.eu/resources/themes/ecosystem> ;
+        rdfs:label ?label ; cpmeta:hasDataLevel ?level ; cpmeta:hasFormat ?format .
+  OPTIONAL { ?spec cpmeta:containsDataset ?dataset }
+  FILTER(contains(str(?spec), "etc") || contains(lcase(?label), "etc"))
+} order by ?level ?label

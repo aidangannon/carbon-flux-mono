@@ -1,0 +1,629 @@
+
+
+===== page 1 =====
+
+                                                                      ICOS Ecosystem Instructions
+                                                                      STORAGE RAW DATA FORMAT
+
+                                                                      Version: 20211223
+
+
+
+
+                                         INSTRUCTIONS FOR
+
+    STORAGE FLUX DATA FORMAT
+
+
+
+
+
+
+
+ Version               Release date             Summary of changes
+ 20171013              20171013                 Changed file name structure requiring 2 digits for logger and file
+                                                ID. Clarified  how  to  submit  TIMESTAMP         and  missing  values.
+                                                Clarified the header format
+ 20180809              20180809                 Added the options to submit concentration also as molar fraction
+                                                in  dry  air  and  concentration  density.  Corrected  a  typo  in  the
+                                                timestamp format in Table 1.
+ 20181007              20181007                 Clarified the mandatory variables for the gas analysers (flow rate
+                                                for CP, temperature and pressure for OP). Clarified that profile
+                                                of humidity meteorological sensors is optional.
+ 20190419              20190419                 Added the option that a custom code can be used to prepare the
+                                                files and the requirements.
+ 20191130              20191130                 General revision of the document structure. Redefinition of the
+                                                mandatory variables and related considerations. Introduction of
+                                                a new variable (LEVEL_FRATE).
+ 20211223              20211223                 Clarified that non-ICOS variables will not be processed, but will
+                                                be stored
+
+
+The ICOS protocols and the derived Instructions documents can be changed and amended in time, because
+new methods become available or to improve their clearness. For this reason, it is crucial to keep track of the
+versions and differences.
+
+===== page 2 =====
+
+                                                                                                          ICOS Ecosystem Instructions
+                                                                                                          STORAGE RAW DATA FORMAT
+
+                                                                                                          Version: 20211223
+
+
+
+CONTENTS
+
+INTRODUCTION .................................................................................................................................................... 2
+        Summary on implementations and hardware setup for data acquisition ................................................... 2
+VARIABLES STRUCTURE ........................................................................................................................................ 3
+    Variable names ................................................................................................................................................. 3
+FILE FORMAT ........................................................................................................................................................ 5
+        File name ...................................................................................................................................................... 5
+        External header file name ............................................................................................................................ 6
+        ASCII format specifications ........................................................................................................................... 6
+        Binary format specifications ......................................................................................................................... 7
+    Use of custom codes for file preparation ......................................................................................................... 8
+    Metadata and non-continuous information .................................................................................................... 8
+EXAMPLES OF FILE NAMEING ............................................................................................................................... 9
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                                                                         1
+
+
+===== page 3 =====
+
+                                                                       ICOS Ecosystem Instructions
+                                                                       STORAGE RAW DATA FORMAT
+
+                                                                       Version: 20211223
+
+
+
+INTRODUCTION
+
+
+The following document describes the            compliant format, structure and name of the              storage raw data
+files in ICOS.  The variables    to report are those related to         the storage system, installed following the
+respective ICOS protocols and instruction document               s.
+Summary on implementations and hardware setup for data acquisition
+
+All the information on how to         achieve the measurements following the ICOS standard are reported
+in  the  respective  protocols  and  instruction  documents.  Here  a  summary  is  made  in  order  to
+contextualize the file format information.
+
+The variables of     interest for the calculation of the storage flux include both those acquired by the
+storage   logging  system      (e.g.  gas  analyser  output,  flow  rate,  sampled  level  number)              and  some
+meteorological  variable      s. The  time  resolution       (can)   differs  between  the  two        groups    and  their
+acquisition and logging is completely independent             .
+
+The meteorological variable used for the storage computation are the profile of                    air temperatures, the
+air relative humidity and       air pressure (possibly measured along a profile). T            heir acquisition and file
+format requirements        are described in the instructions for meteorological data format; please refer to
+this document for details.
+The variables acquired by the storage logging system, those of concern in this document, must be
+reported at 1 Hz frequency. However, their original logging frequencies may differ according to the
+sampling scheme actually implemented (see the instruction for CO2, H2O, CH4 and N2O storage flux
+measurements for the description of the different sampling system configurations):
+
+    -    Separate sampling: if buffer volumes are used the logging frequency may be at 1 Hz, while if
+         buffer volumes are not used it can be as the one used for turbulent flow (e.g. 10 Hz), but 1 Hz
+         average values have to be recorded (note that in case the EC level is considered as the topmost
+         profile  level,  the  turbulent  measurements  file (10  or  20  Hz) will  be  used  without  need  to
+         resend it). Data from different levels must be reported in different files.
+
+    -    Sequential  sampling:  although  the  effective  sampling  frequency  of  each  line  (level)                     is
+         determined by the discontinuous sampling (generally between 0.01 and 0.003 Hz), data must
+         be recorded at 1 Hz. This, implies discontinuous time-series with respect of a given level, yet
+         a continuous time-series with respect to the full profile. Data from different levels must be
+         reported in the same file and distinguished by the actual level identifier (see later).
+
+    -    Simultaneous sampling: logging frequency may be 1 Hz. The 1 Hz integrated data from the
+         whole profile must be reported in a single file, without distinguishing the level (see later)
+
+As different loggers can be used for the variables in the two groups (meteo and storage), their clocks
+must be synchronised via GPS or NTP, also with the EC data logging system.
+
+
+                                                                                                                            2
+
+
+===== page 4 =====
+
+                                                                        ICOS Ecosystem Instructions
+                                                                        STORAGE RAW DATA FORMAT
+
+                                                                        Version: 20211223
+
+VARIABLES STRUCTURE
+
+Variable names
+
+Data must be registered per         each single sensor, and those acquired from a profile, per each sampling
+level  (see  later).  The   variable   codes    to  be  used   in  the  storage  data  file    are  reported  in  Table  1.
+Additional variables can be requested             by or suggested to the ETC          as function of a specific system
+characteristic. The sampling heights are deduced from the corresponding metadata describing the
+sensor locations submitted using the BADM system.
+
+Table 1. Storage-related variable codes, units and description.
+
+ ICOS labels                   Units              Description                                               Mandatory
+ TIMESTAMP                     Date               Time in the form YYYYMMDDHHMMSS.ss                        In ASCII files
+ TIMESTAMP_DLSS                Seconds            Seconds since the epoch reference date                    In binary files
+ TIMESTAMP_DLNS                nanoseconds        Nanoseconds from the beginning of the second              In binary files
+ CO2                           μmol mol-1         CO2 molar fraction (in humid air)
+ CO2_DRY                       μmol mol-1         CO2 molar fraction (in dry air)                           1 of the 3 (at least)
+ CO2_CONC                      mmol m-3           CO2 concentration density
+ H2O                           mmol mol-1         H2O molar fraction (in humid air)
+ H2O_DRY                       mmol mol-1         H2O molar fraction (in dry air)                           1 of the 3 (at least)
+ H2O_CONC                      mmol m-3           H2O concentration density
+ CH4                           nmol mol-1         CH4 molar fraction (in humid air)
+ CH4_DRY                       nmol mol-1         CH   molar fraction (in dry air)                          1 of the 3 (if
+                                                     4                                                      measured)
+ CH4_CONC                      mmol m-3           CH4 concentration density *
+ N2O                           nmol mol-1         N2O molar fraction (in humid air)
+                                          -1                                                                1 of the 3 (if
+ N2O_DRY                       nmol mol           N2O molar fraction (in dry air)                           measured)
+ N2O_CONC                      mmol m-3           N2O concentration density
+ LEVEL                         #                  Sampling level number                                     Yes
+ FLOW_VOLRATE                  litres min-1       Volume flow rate through the GA                           For closed path GA
+
+                                          -1                                                                For simultaneous
+ LEVEL_FRATE                   litres min         Volume flow rate through each air inlets.                 configuration only
+ T_CELL                        °C                 Temperature of the GA measurement cell                    Suggested
+ PRESS_CELL                    kPa                Pressure in the GA measurement cell                       Suggested
+* = named “number density” in LI-7700 open path analyser.
+
+The following considerations hold:
+
+    •    In case the    sequential sampling scheme  is used, the LEVEL values  must be  consistent with
+         those reported in the BADM system (namely STO_PROF_LEVEL).
+
+    •    In case the separate sampling scheme is used, the LEVEL values must be consistent with those
+         reported  in  the  BADM  system  (namely              STO_PROF_LEVEL),          and  unique  for  each  of  the
+         produced data file (or levels, see the file format Section)            .
+
+    •    In case the simultaneous sampling scheme is used, the                  LEVEL values must be set to 0 (zero),
+         independently      from the level numbers reported in the BADM (namely                   STO_PROF_LEVEL         ).
+
+                                                                                                                             3
+
+
+===== page 5 =====
+
+                                                                       ICOS Ecosystem Instructions
+                                                                       STORAGE RAW DATA FORMAT
+
+                                                                       Version: 20211223
+
+
+    •    In case the sequential or the separate sampling scheme is used                , the LEVEL_FRATE must not be
+         reported.
+
+    •    In case the simultaneous sampling scheme is used               , the LEVEL_FRATE must be reported in the
+         data  file,  even  if  its  logging  frequency  differ    s from  1  Hz.  In  this  case,  to  match  the  1  Hz
+         frequency, the values can        be either repeated or filled with         any of the missing data code (see
+         the file format specification Section)        . The LEVEL_FRATE of one level must be reported in one
+         column.   Each   column   must   be   named              by   adding     the   respective   level   number        to
+         “LEVEL_FRATE” and using the underscore as separator                   (e.g.  LEVEL_FRATE_1 is the flow rate
+         through the topmost air inlet, LEVEL_FRATE_2 the flow rate through the level number 2 and
+         so on up to the lowest level).
+
+    •    In case it is used an open path GA which gives in output the gas molar fraction, this must be
+         reported (even if the native measure is the density)
+
+    •    If the used gas analyser provides other variables, these can be added in the file after having
+         defined with the ETC their variable code.
+
+    •    Other variables may be requested according to specific characteristics of the used GA(s) and
+         sampling system. They will be communicated by the ETC once the system is agreed.
+
+    •    The  concerning  m     eteorological  variables  are  also  mandatory          .  Their  codes  and  format  are
+         described in the     respective    instruction document.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                             4
+
+
+===== page 6 =====
+
+                                                                       ICOS Ecosystem Instructions
+                                                                       STORAGE RAW DATA FORMAT
+
+                                                                       Version: 20211223
+
+
+
+FILE FORMAT
+
+
+Two formats are ac      cepted for gas analyser(s) data files used in storage calculation              : ASCII and binary.
+Each file must contain      1 day of measurements.
+
+The  order  of the  variables  is  not  relevant      but a header      must    be  submitted     reporting the  variable
+names    according to the      list reported in Table 1 (note: for the updated version of the table always
+refer  to  the  version  online  in  the  ICOS  ETC  portal:  www.icos           -etc.eu).   Any  other  variable      name
+different from the ones reported in Table 1             (and the additional ones       possibly communicated by the
+ETC) will be stored in the repository at the Carbon Portal, but they will be recognised as non                         -ICOS
+variables,  and  will  be  ignored  during  QAQC  and  processing           .  Units  of  the  variables  must  be     those
+indicated in Table 1     (or those communicated by the ETC for the additional variables                  ).
+
+Each  row  in  the  file  must  contain  a  single  record  and  timestamp  ha            s  to  report  the    moment      of
+sampling, truncated at the relevant time resolution             , in Local Standard Time (without Daylight Saving
+Time). The formatting of timestamp and missing data is different between ASCII and binary files, and
+is described in the respective sections (see below            ).
+
+For ASCII format, the minimum number of digits must correspond to the resolution of the sensor, as
+found in the instruments manual. The data format must be consistent with time: all the characteristics
+selected by the PI among those listed in the present document can                      not be changed, unless agreed
+with the ETC.
+
+The number of files per day will be different according to the used               sampling scheme. Also the variable
+LEVEL will behave differently according to the different sampling configurations                    :
+
+    -    Separate sampling: each gas analyser must be logged in a dedicated file,                   and LEVEL will report
+         the corresponding level number all along the file.            NOTE: if the EC GA is used as topmost profile
+         point, the file with data collected by this sensor can be submitted as defined in the Instructions
+         for Eddy Covariance Turbulent Flux Raw Data Format.
+
+    -    Sequential sampling: a single file will be produced, and LEVEL will report the sequence of level
+         numbers ordered according to the switching strategy.
+
+    -    Simultaneous sampling configuration: a single file will be produced, and LEVEL will be 0 all
+         along  the  file.  This  value  will  be  interpreted  by  ETC  as an  indication  of  the  sampling
+         configuration, and data will be treated accordingly.
+
+
+File name
+
+The gas analyser(s) raw storage (ST) data filename must follow the structure:
+
+                                   CC-###_ST_YYYYMMDD_LLN_FFN.zzz
+
+                                                                                                                             5
+
+
+===== page 7 =====
+
+                                                                       ICOS Ecosystem Instructions
+                                                                       STORAGE RAW DATA FORMAT
+
+                                                                       Version: 20211223
+
+
+
+where:
+    −    CC-### is the official station code (case sensitive)
+    −    YYYYMMDD is the time stamp indicating the day of measurements
+    −    LN (two digits) is the logger number (each logger must be identified by a unique number)
+    −    FN  (two digits) is the number of the file generated by the logger (in case multiple files are
+         generated in the same logger each file must be identified by a unique number)
+    −    zzz is the file extension. Accepted extensions: .csv for ASCII uncompressed files; .zip for ASCII
+         compressed files; .bin for binary files; .dat is accepted for both ASCII and binary formats.
+
+
+
+
+External header file name
+
+An external header file must be submitted for each type of file (see description below), even if a header
+is present in the raw data files. This file must have the following name structure:
+
+                        CC-###_STHEADER_YYYYMMDDHHMM_LLN_FFN.csv
+
+where all the variable parameters are the same of the raw data file excepted the timestamp that must
+report the starting date and time of validity of the header. Whenever the structure of the raw data
+files  will  change,  a  new  header  must  be  submitted.  Header  file  format  can  only  be  in  comma
+separated value format with .csv extension.
+
+It is important to note that in case of change of the data file content and structure (and consequently
+the header) for the day when this happens there will be two data files, and a new header file will be
+needed. This will reflect in a new file number in both the file names (FFN). See the examples at the
+end of this section.
+
+
+ASCII format specifications
+
+ASCII  files  must  be  comma-separated,  possibly           compressed  (*.zip)       to  save  transfer  time  (but  not
+mandatory). They  may  or  may  not  contain  one  or  more  header  lines,  one  of  them reporting  the
+variable names. For each type of file, i.e. for each combination of logger and file numbers (LN and FN
+in the filename), a     header must be sent as a separate ASCII, comma-separated file, independently
+from the choice of the PI to embed it or not also in the f           ile. This external   header file will be composed
+of 1 line only, listing the variables in the order they are reported in the raw files, and according t                  o the
+codes   indicated  in  Table    1 and  to  those  communicated  by  the  ETC  after  the  selection  of  the  gas
+analyser(s).  The  external  header  file      must    only  be  sent  before     (in  the  same  day  of  ) the  first  data
+submission event, and then only when a change will occur                   , in the same day when it becomes valid
+
+                                                                                                                             6
+
+
+===== page 8 =====
+
+                                                                       ICOS Ecosystem Instructions
+                                                                       STORAGE RAW DATA FORMAT
+
+                                                                       Version: 20211223
+
+
+(before midnight). The (new) header will be considered valid                  for all the data files received starting
+from the date and time reported in the header filename, and                 until replaced with a new one.         Fields in
+both the external and, if present, in the internal header must be put between doub                    le quotes (“ - ASCII
+code: 34). Both the header and the data must be comma                  -separated (, - ASCII code: 44), with the end
+of line indicated by a combination of carriage return              (CR - ASCII code: 13)      and line feed (LF - ASCII
+code: 10), and the dot (. - ASCII code 46) as decimal mark. Information on the raw file structure must
+be  reported  to  the  ETC  via  the  BADM  system,  including  file  number,  logger  number,  number  of
+header-lines (if embedded) and header line number reporting variable labels (if embedded).
+
+The  timestamp  must  be  in  the  first  column  (variable  name  TIMESTAMP)  for  each  record  in  the
+numeric format YYYYMMDDHHMMSS.SS truncated at the relevant time resolution as shown in the
+examples below. Alternatively, a string between double quotes correspondin                      g to the same structure
+will also be  accepted.     Missing  data  will  be  accepted either  as        -9999   (without  decimal  digits,  i.e.    -
+9999.000 not accepted), NaN (numeric), or “NaN” (string between double quotes).
+
+       Examples of time stamp – data collected on November 24th 2015
+
+       Data at 1 Hz time resolution:
+       - first timestamp of the file: 20151124000001
+       - last timestamp of the file: 20151125000000
+
+       Note that the TIMESTAMP has been truncated at the relevant time resolution.
+
+
+Binary format specifications
+
+The binary files may or may not have a comma-separated ASCII header included, made of two or more
+lines with one of them reporting the variable labels in the order they are reported in the raw files,
+and according to the codes indicated in Table 1 and to those communicated by the ETC after the
+selection of the gas analyser(s), and one the corresponding data type. Data will be reported below as
+sequences  of  binary  values.       Binary  data  can  be  only  of  the  types:  unsigned  longword               for  the
+timestamp, and 4-byte standard floating point (standard IEEE-754) for the data. This latter format
+consists of a single sign bit, an eight-bit binary exponent, and a 23-bit significand.
+
+For each type of file, i.e. for each combination of logger and file numbers (LN and FN in the filename),
+a header containing the names of the variables using the codes defined in Tab. 1 (or communicated
+by the ETC) must be submitted in a separate ASCII, comma-separated file, independently from the
+choice of the PI to embed it or not in the file. This external header file will be composed of 2 lines,
+the first listing the variables in the order they are reported in the raw files, and according to the official
+codes (Table 1); and the second indicating the corresponding data type. Labels for the data type must
+be “U_LONG” for the unsigned longword and “IEEE_4” for the 4-byte standard floating point. The
+header file must only be sent before (in the same day of) the first data submission event, and then
+
+                                                                                                                            7
+
+
+===== page 9 =====
+
+                                                                      ICOS Ecosystem Instructions
+                                                                      STORAGE RAW DATA FORMAT
+
+                                                                      Version: 20211223
+
+
+only when a change will occur, in the same            day when it becomes valid (before midnight). The (new)
+header will be considered valid for all the data files received starting from the date and time reported
+in the header filename, and until replaced with a new one. F                 ields in the header      must be between
+double quotes (“ - ASCII code: 34) and comma separated (                , - ASCII code: 44). The end of line must be
+the combination of carriage return (CR           - ASCII code: 13) and line feed (LF       - ASCII code: 10).
+
+Information on the      raw file structure must be reported to the          ETC via the BADM system, including file
+number,  logger  number,  number  of  header             -lines  (if  embedded),     header  line     number     reporting
+variable names (if embedded)         , and header line     number containing the data type (if embedded).               The
+timestamp must be split in two column          s, the first reporting the    seconds from an epoch date, the other
+the nanoseconds (variable names: TIMESTAMP_                 DLSS and TIMESTAMP_DLNS              respectively   ) for each
+record.  The   epoch    date and  time  zone must  be  reported  in  the  BADM. Missing  data  must  be  as
+defined in the IEEE-754 standard: the infinity is represented with an exponent made of all 1 bits, and
+the fraction made of all 0 bits. NaN is also represented by an all-1-bits exponent, but the fraction will
+be composed of anything except all 0 bits. For both, the sign will be 0 for positive and 1 for negative
+sign.
+
+Note: TOB1 files from Campbell Scientific dataloggers are compliant with the scheme above, provided
+that they are set correctly (e.g. with the reported data types)
+Use of custom codes for file preparation
+
+Although the most safe and preferred option is to have the data logger preparing already the ICOS
+compliant file and submitting it to the Carbon Portal, it is possible to use custom codes or software
+to perform specific actions. In particular it is possible to do timestamp formatting, filename creation,
+variables labelling, saving and compressing file, submission to the CP, conversion in physical units,
+merging of two files in the same day, filling missing lines to prepare complete.
+
+In case of use of custom codes it is requested to prepare, store and submit upon request, all the codes
+used and one example of each file in the two versions 1) as collected by the logger and 2) the final
+result (i.e. the input and output of the code).
+
+
+Metadata and non-continuous information
+
+Metadata and variables relevant for the storage measurements must be reported using the BADM
+system. These include the description of all the sensors used, their characteristics, setup and position,
+the mapping between sensor and variables produced including the logger identification and all the
+calibration,  maintenance  and  disturbance  events.  More  information  about  the  BADM  system  and
+how to fill and use it and the list of the metadata to be submitted are reported in the relative instruction
+documents.
+
+
+
+
+
+                                                                                                                           8
+
+
+===== page 10 =====
+
+                                                                    ICOS Ecosystem Instructions
+                                                                    STORAGE RAW DATA FORMAT
+
+                                                                    Version: 20211223
+
+EXAMPLES OF FILE NAMING
+
+In a station with code BE    -Bra, on September 16th 2016 there is a profile for CO2 storage that follows
+the   Sequential   scheme   with   one      gas   analyser   (GA)    that   is   acquired   on   a   data-logger.   The
+meteorological  profile  is  acquired     with  the  same  data-logger.      A  different  gas  analyser  is  used  to
+calculate storage flux of CH4, again connected to the same logger. No other meteorological files are
+produced by this logger. File names will be:
+
+                          CO2: BE-Bra_ST_20160916_L01_F01.csv
+                          CH4: BE-Bra_ST_20160916_L01_F02.csv
+                          Profile meteo: BE-Bra_BM_20160916_L01_F01.csv
+
+And their header files (submitted only one time when created) will be named:
+
+                          CO2: BE-Bra_STHEADER_201609160000_L01_F01.csv
+                          CH4: BE-Bra_STHEADER_201609160000_L01_F02.csv
+                          Profile meteo: BE-Bra_BMHEADER_201609160000_L01_F01.csv
+
+On December 11th 2016 at 15:40 the model of the gas analyser                for CO2 is changed and an additional
+column with the temperature of the reference cell is added               to the corresponding file      in agreement
+with the ETC. Two files will be created        in that day relative to this GA: one with the previous setup
+until 15:40, and one with the new setup starting from 15:40. These files will have different file number
+in the filename. On that day these are the files expected from the GAs:
+
+                          CO2 (data until 15:40): BE-Bra_ST_20161211           _L01_F01.csv
+                          CH4: BE-Bra_ST_20161211_L01_F02.csv
+                          CO2 (data form 15:40): BE-Bra_ST_20161211_L01_F03.csv
+                          Profile meteo: BE-Bra_BM_20161211_L01_F01.csv
+
+Also a new external header file is      created for CO2 (header valid from 15:40):
+
+                          BE-Bra_BMHEADER_201612111540_L01_F03.csv
+
+From the day after (December 12th in the example) the old file (F01 in logger L01) is not anymore
+produced, and then logger L      01 will produce only files named F       02 and F03:
+
+                          CO2: BE-Bra_ST_20161212_L01_F03.csv
+                          CH4: BE-Bra_ST_20161212_L01_F02.csv
+                          Profile meteo: BE-Bra_BM_20161212_L01_F01.csv
+
+
+
+                                                                                                                       9
+
+
+===== page 11 =====
+
+                                                                        ICOS Ecosystem Instructions
+                                                                        STORAGE RAW DATA FORMAT
+
+                                                                        Version: 20211223
+
+
+The  header  file  relative  to  file  F  03  of  logger  L01  does  not  need  to  be  sent  again       ,  while  it  will  be
+requested to send via the BADM system the info on the new GA installed                      . If a second modification to
+the file structure will occur in the future, the file numeration will go on (i.e.               new files are created and
+the ID of the file will be    incremented while the one not produced any more retired                    ).
+
+This example holds true for whatever change may occur to the data file structure                         . When sending a
+new header file, there is no need to map again all the variables in the data file via the BADM, but o                       nly
+those that have been added in the file, if any. This includes, for example, variables in output from
+new sensors, but also variables from sensors already in place and previously recorded in a different
+file. Any other information that changed must be p              romptly communicated using as usually the BADM
+system (e.g. removal of sensors, change of position/height, etc.)                .
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                             10

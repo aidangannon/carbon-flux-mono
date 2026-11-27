@@ -1,0 +1,44 @@
+VARIABLE NAME,VARIABLE DESCRIPTION,UNIT
+SITE_ID,Six character site identifier,CC-Xxx
+ACKNOWLEDGEMENT,Acknowledgement text (88 character limit),free text
+ACKNOWLEDGEMENT_COMMENT,Additional information about the acknowledgement,free text
+ASPECT,Direction the site is facing (Exposure),LIST(ASPECT)
+CLIMATE_KOEPPEN,Köppen climate classification,LIST(CLIMATE_KOEPPEN)
+FLUX_MEASUREMENTS_COMMENT,Flux measurements comments,free text
+FLUX_MEASUREMENTS_DATE_END,Date when data collection for the reported flux variable/method ended,YYYYMMDDHHMM
+FLUX_MEASUREMENTS_DATE_START,Date when data collection for the reported flux variable/method started.,YYYYMMDDHHMM
+FLUX_MEASUREMENTS_METHOD,Method used to measure the flux variables,LIST(FLUX_METHOD)
+FLUX_MEASUREMENTS_OPERATIONS,Operational status of flux measurements.,LIST(FLUX_OPERATIONS)
+FLUX_MEASUREMENTS_VARIABLE,Flux variable measured,LIST(FLUX_VARIABLE)
+IGBP,Vegetation type based on the IGBP definition.,LIST(IGBP)
+IGBP_COMMENT,Vegetation type comments,free text
+IGBP_DATE_START,Date when this vegetation type first applied,YYYYMMDDHHMM
+LAND_OWNER,Land owner,free text
+LAND_OWNERSHIP,Land ownership type,LIST(LAND_OWNERSHIP)
+LOCATION_COMMENT,Location information comments,free text
+LOCATION_DATE_START,Begin date of the location information,YYYYMMDDHHMM
+LOCATION_ELEV,Elevation of the site above sea level,m
+LOCATION_LAT,Latitude of the site.,decimal deg ref WGS84
+LOCATION_LONG,Longitude of the site,decimal deg ref WGS84
+MAP,Climatological long-term mean annual average precipitation,mm
+MAT,Climatological long-term mean annual average air temperature,deg C
+NETWORK,Network affiliation(s) of the site.,ICOS
+RESEARCH_TOPIC,Site research topics,Reseach Infrastructure
+SITE_DESC,Short description of the site characteristics and history,free text
+SITE_FUNDING,Site funding agencies/institutions (one column only),free text
+SITE_NAME,Site name,free text
+SITE_SNOW_COVER_DAYS,Days per year that the site is covered by snow,days
+SURFACE_HOMOGENEITY,Distance for which the ecosystem is homogeneous in the prevailing wind direction.,m
+TEAM_MEMBER_ADDRESS,Site tower team member address (not required),free text
+TEAM_MEMBER_EMAIL,Site tower team member email,free text
+TEAM_MEMBER_INSTITUTION,Site tower team member institution (required for PI only),free text
+TEAM_MEMBER_NAME,Site tower team member name (First Last/Family).,free text
+TEAM_MEMBER_ROLE,Site tower team member role,LIST(TEAM_ROLE)
+TERRAIN,Slope and/or relief of the site,LIST(TERRAIN)
+TOWER_POWER,How the eddy covariance system is powered,LIST(TOWER_POWER)
+TOWER_TYPE,Type of physical tower structure used in the site,LIST(TOWER_TYPE)
+URL,Tower web site URL (maintained by tower team),URL
+UTC_OFFSET,Offset from UTC of site data,hours
+UTC_OFFSET_COMMENT,Offset from UTC comments,free text
+UTC_OFFSET_DATE_START,Begin date of the UTC offset,YYYYMMDDHHMM
+WIND_DIRECTION,Prevailing wind direction,LIST(DIR)

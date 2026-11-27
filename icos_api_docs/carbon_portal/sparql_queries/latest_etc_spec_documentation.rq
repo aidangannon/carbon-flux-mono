@@ -1,0 +1,14 @@
+# Lists documentation objects attached to every ETC data object spec, with
+# submission time and whether a newer version exists. Re-run to spot
+# schema/product-description updates (a non-empty ?newerVersion = superseded).
+prefix cpmeta: <http://meta.icos-cp.eu/ontologies/cpmeta/>
+prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+prefix prov: <http://www.w3.org/ns/prov#>
+select ?spec ?doc ?fileName ?submitted ?newerVersion where {
+  ?spec cpmeta:hasDataTheme <http://meta.icos-cp.eu/resources/themes/ecosystem> ;
+        cpmeta:hasDocumentationObject ?doc .
+  FILTER(contains(str(?spec), "etc"))
+  ?doc cpmeta:hasName ?fileName .
+  OPTIONAL { ?doc cpmeta:wasSubmittedBy/prov:endedAtTime ?submitted }
+  OPTIONAL { ?newerVersion cpmeta:isNextVersionOf ?doc }
+} order by ?spec desc(?submitted)

@@ -1,0 +1,97 @@
+VARIABLE NAME,VARIABLE DESCRIPTION,UNIT
+CO2_ABSLIM_NREX,Total number of CO2 readings exceeding its absolute limits,nondimensional
+CO2_DIAG_NREX,Total number of records flagged for a bad gas analyser diagnostic for CO2,nondimensional
+CO2_NUM_SPIKES,Total number of spikes detected and eliminated for CO2 (1 spike is intended here as less than 3 consecutive bad readings),nondimensional
+CO2_SPIKE_NREX,Total number of single spikes for CO2 (1 spike is intended here as 1 record),nondimensional
+H2O_ABSLIM_NREX,Total number of H2O readings exceeding its absolute limits,nondimensional
+H2O_DIAG_NREX,Total number of records flagged for a bad gas analyser diagnostic for H2O,nondimensional
+H2O_NUM_SPIKES,Total number of spikes detected and eliminated for H2O (1 spike is intended here as less than 3 consecutive bad readings),nondimensional
+H2O_SPIKE_NREX,Total number of single spikes for H2O (1 spike is intended here as 1 record),nondimensional
+INST_LI7200_AGC_OR_RSSI,Average signal strength for the LI-7200 gas analyzer,%
+INST_LI7200_AUX_IN,Total number of records flagged for a bad internal reference voltages gas analyzer diagnostic,nondimensional
+INST_LI7200_CHOPPER,Total number of records flagged for a bad chopper wheel temperature gas analyzer diagnostic,nondimensional
+INST_LI7200_CO2_STR_LW,"Lower whisker of the CO2 signal strength for the gas analyzer (calculated as max(min(x), Q1 - 1.5 * IQR), where Q1 is the first quartile and IQR)",%
+INST_LI7200_CO2_STR_NUM_20,Total number of CO2 signal strength data points which lie below 20%,nondimensional
+INST_LI7200_CO2_STR_NUM_OUT,Total number of any data points which lie beyond the extremes of the CO2 signal strength whiskers,nondimensional
+INST_LI7200_CO2_STR_P50,Second quartile (median) of the volume CO2 signal strength for the gas analyzer,%
+INST_LI7200_CO2_STR_UW,"Upper whisker of the CO2 signal strength for the gas analyzer (calculated as min(max(x), Q3 - 1.5 * IQR), where Q3 is the third quartile and IQR is the interquartile range)",%
+INST_LI7200_DELTA_P,Total number of records flagged for a bad differential pressure sensor gas analyzer diagnostic,nondimensional
+INST_LI7200_DELTA_T,Total number of times the difference between inlet and outlet temperatures is more than 3 degC,nondimensional
+INST_LI7200_DETECTOR,Total number of records flagged for a bad detector temperature in relation to the setpoint gas analyzer diagnostic,nondimensional
+INST_LI7200_FLOW_PUMPDRIVE_MAX,Maximum of the flow drive input to the pump of gas analyzer sampling line,%
+INST_LI7200_FLOW_PUMPDRIVE_MIN,Minimum of the flow drive input to the pump of gas analyzer sampling line,%
+INST_LI7200_FLOW_PUMPDRIVE_P05,Fifth percentile of the flow drive input to the pump of gas analyzer sampling line,%
+INST_LI7200_FLOW_PUMPDRIVE_P50,Second quartile (median) of the flow drive input to the pump of gas analyzer sampling line,%
+INST_LI7200_FLOW_PUMPDRIVE_P95,NInety-fifth percentile of the flow drive input to the pump of gas analyzer sampling line,%
+INST_LI7200_FLOW_VOLRATE_MAX,Maximum of the volume flow rate in the gas analyzer sampling line,liters min-1
+INST_LI7200_FLOW_VOLRATE_MIN,Minimum of the volume flow rate in the gas analyzer sampling line,liters min-1
+INST_LI7200_FLOW_VOLRATE_P05,Fifth percentile of the volume flow rate in the gas analyzer sampling line,liters min-1
+INST_LI7200_FLOW_VOLRATE_P50,Second quartile (median) of the volume flow rate in the gas analyzer sampling line,liters min-1
+INST_LI7200_FLOW_VOLRATE_P95,Ninety-fifth percentile of the volume flow rate in the gas analyzer sampling line,liters min-1
+INST_LI7200_H2O_STR_LW,"Lower whisker of the H2O signal strength for the gas analyzer (calculated as max(min(x), Q1 - 1.5 * IQR), where Q1 is the first quartile and IQR)",%
+INST_LI7200_H2O_STR_NUM_20 ,Total number of H2O signal strength data points which lie below 20%,nondimensional
+INST_LI7200_H2O_STR_NUM_OUT,Total number of any data points which lie beyond the extremes of the H2O signal strength whiskers,nondimensional
+INST_LI7200_H2O_STR_P50,Second quartile (median) of the volume H2O signal strength for the gas analyzer,%
+INST_LI7200_H2O_STR_UW,"Upper whisker of the H2O signal strength for the gas analyzer (calculated as min(max(x), Q3 - 1.5 * IQR), where Q3 is the third quartile and IQR is the interquartile range)",%
+INST_LI7200_HEAD_DETECT,Total number of records flagged for a bad sensor head attached gas analyzer diagnostic,nondimensional
+INST_LI7200_PLL,Total number of records flagged for a bad phase lock loop gas analyzer diagnostic,nondimensional
+INST_LI7200_SYNC,Total number of records flagged for a bad sync gas analyzer diagnostic,nondimensional
+INST_LI7200_T_GA_LW,"Lower whisker of the gas analyzer temperature (calculated as max(min(x), Q1 - 1.5 * IQR), where Q1 is the first quartile and IQR)",deg C
+INST_LI7200_T_GA_NUM_OUT,Total number of any data points which lie beyond the extremes of the gas analyzer temperature whiskers,nondimensional
+INST_LI7200_T_GA_P25,First quartile of the gas analyzer temperature,deg C
+INST_LI7200_T_GA_P50,Second quartile (median) of the gas analyzer temperature,deg C
+INST_LI7200_T_GA_P75,Third quartile of the gas analyzer inlet thermocouple temperature,deg C
+INST_LI7200_T_GA_UW,"Upper whisker of the gas analyzer temperature (calculated as min(max(x), Q3 - 1.5 * IQR), where Q3 is the third quartile and IQR is the interquartile range)",deg C
+INST_LI7200_T_IN,Total number of records flagged for a bad inlet thermocouple gas analyzer diagnostic,nondimensional
+INST_LI7200_T_IN_DIFF,Total number of times the inlet temperature differential is more than 0.5 degC,nondimensional
+INST_LI7200_T_IN_LW,"Lower whisker of the gas analyzer inlet thermocouple temperature data (calculated as max(min(x), Q1 - 1.5 * IQR), where Q1 is the first quartile and IQR)",deg C
+INST_LI7200_T_IN_NUM_OUT,Total number of any data points which lie beyond the extremes of the gas analyzer inlet thermocouple temperature whiskers,nondimensional
+INST_LI7200_T_IN_P25,First quartile of the gas analyzer inlet thermocouple temperature data,deg C
+INST_LI7200_T_IN_P50,Second quartile (median) of the gas analyzer inlet thermocouple temperature data,deg C
+INST_LI7200_T_IN_P75,Third quartile of the gas analyzer inlet thermocouple temperature data,deg C
+INST_LI7200_T_IN_UW,"Upper whisker of the gas analyzer inlet thermocouple temperature data (calculated as min(max(x), Q3 - 1.5 * IQR), where Q3 is the third quartile and IQR is the interquartile range)",deg C
+INST_LI7200_T_OUT,Total number of records flagged for a bad outlet thermocouple gas analyzer diagnostic,nondimensional
+INST_LI7200_T_OUT_DIFF,Total number of times the outlet temperature differential is more than 0.5 degC,nondimensional
+INST_LI7200_T_OUT_LW,"Lower whisker of the gas analyzer outlet thermocouple temperature data (calculated as max(min(x), Q1 - 1.5 * IQR), where Q1 is the first quartile and IQR)",deg C
+INST_LI7200_T_OUT_NUM_OUT,Total number of any data points which lie beyond the extremes of the gas analyzer outlet thermocouple temperature whiskers,nondimensional
+INST_LI7200_T_OUT_P25,First quartile of the gas analyzer outlet thermocouple temperature data,deg C
+INST_LI7200_T_OUT_P50,Second quartile (median) of the gas analyzer outlet thermocouple temperature data,deg C
+INST_LI7200_T_OUT_P75,Third quartile of the gas analyzer outlet thermocouple temperature data,deg C
+INST_LI7200_T_OUT_UW,"Upper whisker of the gas analyzer outlet thermocouple temperature data (calculated as min(max(x), Q3 - 1.5 * IQR), where Q3 is the third quartile and IQR is the interquartile range)",deg C
+INST_LI7200_TUBE_HEAT_MAX,Maximum of the Watts provided to the gas analyzer tube for heating,W
+INST_LI7200_TUBE_HEAT_MIN,Minimum of the Watts provided to the gas analyzer tube for heating,W
+INST_LI7200_TUBE_HEAT_P05,Fifth percentile of the Watts provided to the gas analyzer tube for heating,W
+INST_LI7200_TUBE_HEAT_P50,Second quartile (median) of the Watts provided to the gas analyzer tube for heating,W
+INST_LI7200_TUBE_HEAT_P95,Ninety-fifth percentile of the Watts provided to the gas analyzer tube for heating,W
+INST_LI7200_TUBE_HEAT_V_MAX,Maximum of the volts provided to the gas analyzer tube for heating,V
+INST_LI7200_TUBE_HEAT_V_MIN,Minimum of the volts provided to the gas analyzer tube for heating,V
+INST_LI7200_TUBE_HEAT_V_P05,Fifth percentile of the volts provided to the gas analyzer tube for heating,V
+INST_LI7200_TUBE_HEAT_V_P50,Second quartile (median) of the volts provided to the gas analyzer tube for heating,V
+INST_LI7200_TUBE_HEAT_V_P95,Ninety-fifth percentile  of the volts provided to the gas analyzer tube for heating,V
+INTS_HS_DIAG_NREX,Total number of records flagged for a bad sonic anemometer diagnostic,nondimensional
+INTS_HS_DIAG_NVM_FAIL,"Flag for errors with the non-volatile memory in the half-hour: 1 yes, 0 no, regardless of when it occurred",nondimensional
+INTS_HS_DIAG_PRT_FAIL,"Flag for errors with the PRT temperature sensor in the half-hour: 1 yes, 0 no, regardless of when it occurred",nondimensional
+INTS_HS_DIAG_T1_FAIL,Half-hour fraction (as percentage of 30 minutes) in which the transducer pair 1 failed,%
+INTS_HS_DIAG_T2_FAIL,Half-hour fraction (as percentage of 30 minutes) in which the transducer pair 2 failed,%
+INTS_HS_DIAG_T3_FAIL,Half-hour fraction (as percentage of 30 minutes) in which the transducer pair 3 failed,%
+INTS_HS_HEAT_ON,Switch-on time (as percentage of the half-hour) of the sonic anemometer heating,%
+INST_HS_INCL_V_P01,First percentile of the anemometer tilt angles as measured by the inclinometer along the vertical plane,degrees,HORIZ
+INST_HS_INCL_V_P50,Second quartile (median) of the anemometer tilt angles as measured by the inclinometer along the vertical plane,degrees
+INST_HS_INCL_V_P99,Ninety-ninth percentile of the anemometer tilt angles as measured by the inclinometer along the vertical plane,degrees,VERT
+INST_HS_INCL_V_MAD,Median absolute deviation (median of the absolute deviations from the median) of the anemometer tilt angles as measured by the inclinometer along the vertical plane,degrees
+INST_HS_INCL_H_P01,First percentile of the anemometer tilt angles as measured by the inclinometer along the horizontal plane,degrees
+INST_HS_INCL_H_P50,Second quartile (median) of the anemometer tilt angles as measured by the inclinometer along the horizontal plane,degrees
+INST_HS_INCL_H_P99,Ninety-ninth percentile of the anemometer tilt angles as measured by the inclinometer along the horizontal plane,degrees
+INST_HS_INCL_H_MAD,Median absolute deviation (median of the absolute deviations from the median) of the anemometer tilt angles as measured by the inclinometer along the horizontal plane,degrees
+T_SONIC_ABSLIM_NREX,Total number of T_SONIC readings exceeding its absolute limits,nondimensional
+T_SONIC_NUM_SPIKES,Total number of spikes detected and eliminated for T_SONIC (1 spike is intended here as less than 3 consecutive bad readings),nondimensional
+T_SONIC_SPIKE_NREX,Total number of single spikes for T_SONIC (1 spike is intended here as 1 record),nondimensional
+U_ABSLIM_NREX,Total number of U readings exceeding its absolute limits,nondimensional
+U_NUM_SPIKES,Total number of spikes detected and eliminated for U (1 spike is intended here as less than 3 consecutive bad readings),nondimensional
+U_SPIKE_NREX,Total number of single spikes for U (1 spike is intended here as 1 record),nondimensional
+V_ABSLIM_NREX,Total number of V readings exceeding its absolute limits,nondimensional
+V_NUM_SPIKES,Total number of spikes detected and eliminated for V (1 spike is intended here as less than 3 consecutive bad readings),nondimensional
+V_SPIKE_NREX,Total number of single spikes for V (1 spike is intended here as 1 record),nondimensional
+W_ABSLIM_NREX,Total number of W readings exceeding its absolute limits,nondimensional
+W_NUM_SPIKES,Total number of spikes detected and eliminated for W (1 spike is intended here as less than 3 consecutive bad readings),nondimensional
+W_SPIKE_NREX,Total number of single spikes for W (1 spike is intended here as 1 record),nondimensional

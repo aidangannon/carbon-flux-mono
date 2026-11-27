@@ -1,0 +1,1957 @@
+
+
+===== page 1 =====
+
+                                                          ICOS Ecosystem Instructions
+                                                          ANCILLARY DATA - GRASSLANDS
+
+                                                          Version: 20200316
+
+
+
+                                 INSTRUCTIONS FOR
+
+            ANCILLARY VEGETATION
+                        MEASUREMENTS
+                                                in
+                              GRASSLANDS
+                                GREEN AREA INDEX
+                          ABOVEGROUND BIOMASS
+                                   LITTER BIOMASS
+                                   CANOPY HEIGHT
+
+
+ Version           Release date        Summary of changes
+ 20180129          20180129            Changed the method for the selection of the SP-II points to take
+                                       measurements (now randomly extracted by the PI from all the
+                                       SP-II including -R). Added info on the BADM data submission.
+ 20181122          20181122            Moved canopy height measurements from Appendix B to main
+                                       text. Added a few textual corrections.
+ 20200316          20200316            Removed  some  unneeded  equations  (Eqs  2,  4  &  6),  updated
+                                       section Submission
+
+The ICOS protocols and the derived Instructions documents can be changed and amended in time, because
+new methods become available or to improve their clearness. For this reason, it is crucial to keep track of the
+versions and differences.
+
+===== page 2 =====
+
+                                                                                                            ICOS Ecosystem Instructions
+                                                                                                            ANCILLARY DATA - GRASSLANDS
+
+                                                                                                            Version: 20200316
+
+CONTENTS
+
+SUMMARY ......................................................................................................................................................... 3
+MEASUREMENTS ............................................................................................................................................... 4
+    Sensors and Material needed ........................................................................................................................ 4
+        Destructive sampling ................................................................................................................................. 4
+        Plate meter measurements ....................................................................................................................... 4
+        Linear ceptometer measurements ............................................................................................................ 5
+        Litter collection .......................................................................................................................................... 5
+        Grazing cages ............................................................................................................................................. 6
+        Canopy height measurements ................................................................................................................... 6
+    Spatial and temporal sampling ...................................................................................................................... 6
+        Spatial sampling ......................................................................................................................................... 6
+        Temporal sampling .................................................................................................................................... 8
+            Additional measurements for estimation of grazed biomass ............................................................. 10
+            Additional measurements for estimation of harvest biomass ............................................................ 10
+        Rotational grazing systems ...................................................................................................................... 12
+    Measurements at each sampling point ....................................................................................................... 14
+        Destructive sampling ............................................................................................................................... 14
+            Weather conditions ............................................................................................................................. 14
+            A sample quadrat ................................................................................................................................ 14
+        Plate meter measurements ..................................................................................................................... 19
+            Weather conditions ............................................................................................................................. 19
+            Sampling area ...................................................................................................................................... 19
+            A plate measurement step-by-step ..................................................................................................... 19
+        Ceptometer measurements .................................................................................................................... 20
+            Weather conditions ............................................................................................................................. 20
+            Light conditions ................................................................................................................................... 20
+            Measurements at one sampling point ................................................................................................ 21
+            Measurements for comparison with directly measured GAI .............................................................. 21
+        Litter and harvest residue collection ....................................................................................................... 22
+            Weather conditions ............................................................................................................................. 22
+            Measurements at one point ................................................................................................................ 23
+            Calculation ........................................................................................................................................... 23
+
+
+                                                                                                                                                                                          1
+
+
+===== page 3 =====
+
+                                                                                                           ICOS Ecosystem Instructions
+                                                                                                           ANCILLARY DATA - GRASSLANDS
+
+                                                                                                           Version: 20200316
+
+        Stubble measurements............................................................................................................................ 24
+        Canopy height measurements ................................................................................................................. 24
+MANTENANCE ................................................................................................................................................. 25
+            Sensor maintenance ............................................................................................................................ 25
+            Sensor calibration ................................................................................................................................ 25
+            Sensor repair and substitutions ........................................................................................................... 25
+SUBMISSION .................................................................................................................................................... 26
+            Ceptometer measurements ................................................................................................................ 26
+            Other data and metadata .................................................................................................................... 26
+PROCESSING .................................................................................................................................................... 27
+    Data processing ........................................................................................................................................... 27
+        Calculation of GAI from ceptometer files ................................................................................................ 27
+            SS1 SunScan Canopy Analysis System ................................................................................................. 27
+            AccuPAR LP-80 ..................................................................................................................................... 28
+        Calculation of averages for the target area ............................................................................................. 29
+        Calculation of harvest biomass, grazed biomass, and yearly ANPP ........................................................ 29
+        Calculation of the number of sampling points N ..................................................................................... 31
+APPENDIX: Building a plate meter ................................................................................................................... 32
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                                                                        2
+
+
+===== page 4 =====
+
+                                                                        ICOS Ecosystem Instructions
+                                                                        ANCILLARY DATA - GRASSLANDS
+
+                                                                        Version: 20200316
+
+SUMMARY
+
+
+This  document  describes  the  measurement  of  ancillary  vegetation  variables  at  IC                  OS  ecosystem
+stations in grasslands. These variables include Green Area Index (GAI), Aboveground Biomass (AGB),
+litter biomass, and canopy height. I        n summary, they are measured with the following methods:
+    -    GAI and AGB are assessed from direct measurements by destructive sampling and from plate
+         meter measurements of bulk vegetation height,                  which are combined in a double sampling
+         design. Destructive sampling involves clipping vegetation to a site                   -specific stub   ble height.
+         Correction measurements           for the remaining biomass and area in the stubble                  are done by
+         infrequent destructive sampling           of stubble.
+    -    GAI can alternatively be measured with a linear ceptometer in grasslands where only a small
+         fraction of the vegeta      tion is non-green and where the vegetation is not extremely short or
+         sparse.
+    -    Litter biomass, which includes “natural”             litter as well as harvest residues after cuttings, is
+         measured from collected litter material. “Natural”              litter should only be measured if         relevant
+         and doable.
+    -    In agricultural grasslands, AGB measurements are used to estimate cut and grazed biomass
+         and might for the latter require grazing cages.
+    -    Canopy height is simply measured with a pasture rul                er yet may alternatively be monitored
+         with one  or  more  permanently installed            cameras     taking pictures  of the grass sward with
+         reference to installed graduated sticks.
+
+This document is structured in four different sections to facilitate the use and application:
+    -    Measurements: in this section the sensors, setup and methods to correctly collect the data
+         and   info   are   described.   It   includes   sub-sections   on   sensors   characteristics,   practical
+         indication  for  the  setup/collection,  info  on  the  sampling  design  and  guidelines  for  the
+         installation/sampling also respect to other sensors/measurements
+    -    Maintenance: in this section all the maintenance and calibration guidelines are described.
+    -    Submission: it is the section related to the data preparation and submission to the ETC. It
+         includes the list of all the parameters, the correct formatting and the way to submit them to
+         the  database.  It  is  linked  to  the  BADM  system  needed  to  submit  the  metadata  and  not
+         continuous measurements
+    -    Processing: this section is for internal use of the ETC and describes the processing applied to
+         the single variable/info/sample submitted.
+
+It is important to remind that the exact application of the protocol at station level is also discussed
+with the ETC in order to find agreed solutions for specific cases. If a specific part is relevant only for
+a specific ecosystem or station Class this is also reported in the document.
+
+This Instruction document is based on the following ICOS Ecosystem protocols:
+    -    Op de Beeck et al.  “Ancillary Vegetation Measurements in Grasslands ”
+
+
+                                                                                                                            3
+
+
+===== page 5 =====
+
+                                                                      ICOS Ecosystem Instructions
+                                                                      ANCILLARY DATA - GRASSLANDS
+
+                                                                      Version: 20200316
+
+MEASUREMENTS
+
+Sensors and Material needed
+Destructive sampling
+
+    -    a cutting tool: scissors, an (electric) grass shear, or a garden clipper
+    -    a metal grid    having the dimensions of the sampling quadrat and                  with legs of the desired
+         stubble height (see further)
+    -    paper bags + labeling mat       erial
+    -    airtight bags + cooling container, or a container filled with water
+    -    a drying oven
+    -    a desiccator
+    -    an  electronic  balance  with  a  measurement  precision  of  at  least  0.01  g  or  5%  of  sample
+         weight, the smallest of both.
+    -    for GAI: a planimeter (e.g. LI      -3100A or C Area Meters, WinDIAS) or a flatbed scanner and
+         image analysis software (e.g. ImageJ, Photoshop, GIMP, …)
+
+
+Plate meter measurements
+
+These  measurements  require          a plate  meter  with  height  readings  to  the  nearest  mm  and  with  a
+square plate that has the       same dimensions as the quadrat for destructive sampling (see further in
+the document). Guide values for the weight of the plate are from 3 to 7 kg m-2. Plate meters are
+commercially available but can also be built from cheap materials (Figure 1 and Appendix).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Figure 1: Self-built plate meters in the field.
+
+
+                                                                                                                         4
+
+
+===== page 6 =====
+
+                                                                       ICOS Ecosystem Instructions
+                                                                       ANCILLARY DATA - GRASSLANDS
+
+                                                                       Version: 20200316
+
+Linear ceptometer measurements
+
+A linear ceptometer with external PAR sensor and tripod                 is needed; accepted models are:
+    -    SS1 SunScan Canopy Analysis System (Delta              -T Devices; Figure 2a)
+
+    -    AccuPAR LP-80 (Decagon Devices; Figure 2b)
+
+Additionally  needed  are        a  compass  and  a       soft  microfiber     cloth.   More  info  on  the  required
+instrumentation for these measurements is found in the Instructions for SS1 Canopy Analysis System
+for Green Area Index Measurements and in the Ins               tructions for AccuPAR LP       -80 PAR/LAI ceptometer
+for Green Area Index Measurements.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Figure 2: Accepted ceptometer models: (a) the SS1 Sunscan Canopy Analysis System from Delta                     -T Devices,
+(b) the AccuPAR LP-80 from Decagon Devices.
+
+
+Litter collection
+
+    -    paper bags and labeling material
+    -    a drying oven
+    -    a desiccator
+    -    an  electronic  balance  with  a  measurement  precision  of  at  least  0.01  g  or  5%  of  smallest
+         sample weight, the smallest of both.
+    -    for collection of harvest residue: a rake or a hand rake              , a meter, a rope and four sticks to
+         mark the square area where harvest residues are collected (see further)
+
+
+
+
+                                                                                                                           5
+
+
+===== page 7 =====
+
+                                                                       ICOS Ecosystem Instructions
+                                                                       ANCILLARY DATA - GRASSLANDS
+
+                                                                       Version: 20200316
+
+Grazing cages
+
+    -    10 cages at Class 1 stations, 5 cages at Class 2 stations
+    -    a ground surface area of approximately 1x1 m
+    -    preferably a closed design as shown in Fig          ure 3.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   Figure 3: Example of two grazing cages. Photo courtesy: Katja Klumpp (left) and Sébastien Conil (right).
+
+Canopy height measurements
+
+    -    a pasture ruler with a cm precision
+If it is opted to monitor canopy height with one or more camera(s) installed in the target area, please
+contact ETC to discuss the details on camera set-up, data collection and data submission.
+
+Spatial and temporal sampling
+
+This section describes  where  in the  target area and when in the  growing season the vegetation
+measurements  have         to  be  carried  out.    A  station-specific  fine  tuning  of  the  sampling  scheme
+described here can be discussed with the ETC, if needed.
+
+
+Spatial sampling
+
+The measurements are carried out at the Sparse Measurement Points that are defined in the target
+area  at the  start of the ICOS term  as described in the  Instructions               document      for Setting Up the
+Spatial Sampling Scheme. At each measurement date, 60 second-order Sparse Measurement (SP-II-
+order) points are selected, i.e. three SP-II-order points around each of the 20 SP-I-order locations.
+The points can be selected considering all the SP-II locations communicated by the ETC, i.e. both the
+5 main points and the 15 reserve points. From these 60 points, a small subset of N points is selected
+
+                                                                                                                          6
+
+
+===== page 8 =====
+
+                                                                       ICOS Ecosystem Instructions
+                                                                       ANCILLARY DATA - GRASSLANDS
+
+                                                                       Version: 20200316
+
+(see example Figure 4), with N being a station-specific value determined as explained further below.
+The measurements are carried out at the selected points as follows:
+
+    -    GAI and AGB are assessed with a double sampling technique: bulk height is measured with
+         the plate meter at all 60 points, while GAI and AGB are measured directly by destructive
+         sampling at the subset of N points only. Average GAI and AGB for the target area are then
+         later at the ETC derived from relationships between bulk height and GAI and between bulk
+         height and AGB.
+
+    -    If  it  is  opted  to  measure  GAI  with  the  linear  ceptometer,  GAI  is  measured  with                   the
+         ceptometer at all 60 points. GAI is then not measured directly by destructive sampling at the
+         N points (while AGB is), except once per growing season. This once-per-season measurement
+         has to be done near or at a GAI peak. It is done for comparison/validation of the ceptometer
+         measurements with directly measured GAI.
+
+    -    Litter biomass measurements are done on litter material collected at the N points.
+
+    -    Stubble measurements are done at another set of N SP-II-order points in a designated part
+         of the target area where vegetation is representative for the target area. This is discussed
+         and agreed between the station PI and the ETC.
+
+    -    If the target area is grazed, grazing exclusion cages are additionally installed in the target
+         area at the start of the grazing period: 10 cages at Class 1 stations and 5 cages at Class 2
+         stations. Cages are installed at SP-II-order points other than the 60 selected points. At the
+         end of the grazing period, bulk height is measured with the plate meter in each cage for
+         estimation of AGB, which is needed to estimate grazed biomass. In at least two cages, AGB
+         is  also  measured  by  destructive  sampling.  The  latter  measurements  yield points  that  are
+         added to the dataset from which a relationship between AGB and bulk height is derived. If
+         needed, cages are relocated during the grazing period.
+
+    -    If the target area is cut, harvest residues are collected after each cutting event at another
+         set of N SP-II-order points.
+
+    -    Canopy height is measured with a pasture ruler at the subset of N points where GAI and AGB
+         are measured directly.
+
+At each measurement date, the SP-II-order points for measurements are selected by the station PI
+from all SP-II-order points in the following way:
+    -    To select a set of 60 SP-II-order points, randomly select per SP-I-order point three SP-II-order
+         points.  If  a  selected  point  is  unfit  for  measurements,  take  the  next  available  point.  For
+         example, if point SP-II_01-04 is unfit, take point SP-II_01-05. If also this point is unfit, take
+         SP-II_01-06, and so on. A point is unfit for measurements when it has been destructively
+         sampled earlier in the current or previous growing season. If the point has been sampled for
+         stubble, even if this sampling was done more than two seasons ago, the station PI should
+         determine   whether   the   vegetation   at   that   point   has   regrown   sufficiently   and   a
+         representative measurement can be done at the point.
+
+
+                                                                                                                          7
+
+
+===== page 9 =====
+
+                                                                       ICOS Ecosystem Instructions
+                                                                       ANCILLARY DATA - GRASSLANDS
+
+                                                                       Version: 20200316
+
+    -    To select a subset of N points for destructive sampling/litter collection, randomly select N
+         points from the 60 selected points. Each of the N points has to belong to a unique SP                    -I-order
+         point. So if two (or more) points        around a same SP      -I-order point are selected, only keep the
+         first point, and randomly select one (or more) other points. Repeat if needed.
+    -    To select N points for stubble measurements, randomly select N points from all SP                       -II-order
+         points available, i.e. from all points except the 60 selected points. Each of these N points has
+         to belong to a unique SP-I-order point.
+
+    -    To select N points for harvest residue collection, randomly select N points from all SP-II-order
+         points available. Each of these N points has to belong to a unique SP-I-order point.
+    -    To select points for grazing cages, select N points from all SP-II-order points available. Each
+         of these points has to belong to a unique SP-I-order point.
+
+The random selection of points can be done by means of a random number generator in Excel, by
+simply drawing lots from a bag, etc.
+
+The value for N is station-specific and determined from direct AGB measurements performed at the
+beginning of the station operation in the context of the site characterization (see Instructions for
+Site Characterization Measurements in Grassland). A value for N is calculated from the AGB data as
+being the minimum number of direct measurements needed to determine the mean AGB of the
+target area within a desired margin of error set by ETC. The calculated value is applied from the
+second year of ICOS measurements on, while for the measurements in the first year N is fixed to 10
+for Class 1 stations     and 5 for Class 2 stations. These values are valid for all numbers mentioned
+hereinabove that are denoted N.
+
+
+Temporal sampling
+
+The ancillary variables have to be measured repeatedly throughout the growing season. Minimum
+requirements  include  a  measurement  at  the  start  and  the  end  of  the  growing  season  and  a
+measurement at each peak and low of GAI/AGB within the growing season. The latter implies in
+agricultural grasslands a measurement immediately before and after each cutting (= max. 3 days),
+with  “natural”  litter  biomass  only  to  be  measured  immediately  before  the  cutting  and  harvest
+residue biomass obviously after the cutting. In case of grazing, it implies a measurement at the start
+and the end of each grazing period.
+
+In   those   cases   where   the   measurements   prescribed   above   appear   too   rare,   additional
+measurements in between are requested for good temporal coverage. This can be the case for a
+grasslands  with  one  vegetation  peak  (Figure  5a)  or  with  a  long  grazing  period  (Figure  5b).  The
+absolute  minimum  measurement  frequency  for  any  station  is  5  measurements  per  year.  The
+maximum  period  of  time  between  two  measurements  is  very  much  dependent  on  the  growth
+dynamics of the vegetation but, as a general rule, set to three to four weeks.
+
+
+
+
+                                                                                                                          8
+
+
+===== page 10 =====
+
+                                                                          ICOS Ecosystem Instructions
+                                                                          ANCILLARY DATA - GRASSLANDS
+
+                                                                          Version: 20200316
+
+Note: In agricultural grasslands, the measurement immediately after a cutting late in the season or
+the measurement         at the end of a grazing period that is timed late in the season can at once be the
+end-of-season measurement. This should be agreed with the ETC, considering also the estimated
+end-of-season contribution of the vegetation to the yearly ecosystem fluxes.
+Stubble measurements are done trice per year: at the start, in the middle, and at the end of the
+growing season.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Figure 4: Spatial sampling scheme. At each measurement date, 60 SP-II-order points are selected (all black
+dots), i.e. three SP-II-order points around each of the 20 SP-I-order locations (crosses). From these 60 points,
+a subset of N points is selected (large black dots). In this example N = 10. If the target area is grazed, grazing
+cages are additionally installed at the start of the grazing period at another 10 and 5 SP-II-order points in
+Class 1 and Class 2 stations (squares). For an explanation of what is measured at each point and in each
+grazing cage, see main text. Note: points for stubble measurements and points for harvest residue collection
+are not shown in this figure.
+
+
+
+
+
+
+                                                                                                                               9
+
+
+===== page 11 =====
+
+                                                                      ICOS Ecosystem Instructions
+                                                                      ANCILLARY DATA - GRASSLANDS
+
+                                                                      Version: 20200316
+
+Additional measurements f         or estimation of grazed biomass
+
+Grazing cages are installed       in the target area    at the start of each grazing period. The aboveground
+biomass in the cages is assessed at the          end of the grazing period (i.e.      bulk height is measured, from
+which AGB is then derived). The end of the grazing period is also a date for measurements of GAI,
+AGB, and litter in the target area (see Fig         ure 5), because it marks a low of GAI/AGB in the target
+area. In case of long grazing periods, AGB of the vegetation in the cages is also assessed during the
+grazing (i.e. bulk height is measured, from which AGB is then derived) and the cages are after this
+measurement subsequently relocated in the target area. Each relocation of cages should coincide
+with a measurement of GAI, AGB, and litter biomass in the target area. How frequently to relocate
+cages varies from station to station. As a general indication, it is suggested to relocate cages every
+three to four weeks.
+
+
+
+Additional measurements for estimation of harvest biomass
+
+If the target area is cut, harvest residues are measured immediately after machine collection of the
+cut biomass (max 3 days later).
+
+The station PI determines the timing of the vegetation measurements based on to the vegetation
+dynamics and the scheduled management activities at the station, and agrees it with the ETC. Figure
+5  illustrates  the  temporal  sampling  scheme.  The  seasonal  patterns  shown  are  hypothetical.  The
+given numbers of measurements represent the absolute minimum and the timings are illustrative.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                        10
+
+
+===== page 12 =====
+
+                                                                            ICOS Ecosystem Instructions
+                                                                            ANCILLARY DATA - GRASSLANDS
+
+                                                                            Version: 20200316
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Figure 5:  Examples of the timing of measurements in the growing season. a) in a grassland that is neither cut
+nor grazed and with one vegetation peak in the growing                 season. b) in a grassland that is first cut and later
+grazed. In this example, grazing cages are relocated once in the grazing period. See main text for                       a detailed
+explanation. Note: “natural” litter biomass should not be measured before and after a cuttin                       g, only before.
+Harvest residue is measured immediately after machine collection of the cut biomass.
+
+
+
+
+                                                                                                                                  11
+
+
+===== page 13 =====
+
+                                                                       ICOS Ecosystem Instructions
+                                                                       ANCILLARY DATA - GRASSLANDS
+
+                                                                       Version: 20200316
+
+Rotational grazing systems
+
+In rotational grazing systems, the target area is divided into paddocks at the start of the grazing
+period and the animals are          moved from one paddock to the next every few days to weeks. The
+estimation of grazed biomass requires AGB to be assessed in each paddock every time it is grazed,
+and hence requires additional measurements that somewhat differ from those in grasslands where
+the entire target area is grazed. The estimation is done on the basis of bulk height measurements:
+
+    -    If the grazing time in each paddock is short enough to assume no significant regrowth during
+         the grazing, which is typically a few days at maximum, grazed b                   iomass is simply assessed
+         from the difference in AGB before and after the grazing. Here, bulk height is measured with
+         the plate meter in at least 30 randomly selected SP-II-order points in the paddock just before
+         the grazers enter the paddock and again immediately after the grazers are taken away from
+         the paddock (Figures 6a & 7a).
+    -    If  the  grazing time  in  each  paddock  is  long  enough to  expect  significant  regrowth of the
+         vegetation during grazing, grazed biomass is assessed from the difference in AGB between
+         the vegetation accessible to the grazers and the vegetation inside grazing cages. Here, at
+         least 5 cages are installed at selected SP-II-order points just before the grazers enter the
+         paddock. After the grazers are taken away from the paddock, bulk height is then measured
+         with the plate meter inside the cages and in at least 30 randomly selected SP-II-order points
+         in the paddock (Figures 6b & 7b).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Figure 6: Example of the sampling during rotational grazing. Shown are only the measurements done for
+estimation of grazed biomass in one paddock (a) if the grazing time in each paddock is very short, (b) if the
+grazing time in each paddock is long enough for significant regrowth during the grazing. See main text for
+explanation.
+
+
+                                                                                                                         12
+
+
+===== page 14 =====
+
+                                                                           ICOS Ecosystem Instructions
+                                                                           ANCILLARY DATA - GRASSLANDS
+
+                                                                           Version: 20200316
+
+Values for AGB are derived           from bulk height with the relationship that is assessed from the direct
+AGB measurements and the bulk height measurements done at the subset of N sampling points in
+the  target  area  at  each  measurement  date.  Because  this  relationship  can  be  affected  by  the
+changing vegetation structure during the grazing period, it should updated at each measurement
+date or more often, if needed, using extra measurements. This has to be discussed between                                     the
+station PI and the ETC.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Figure 7: Example of the sampling design in a grassland with a period of rotational grazing in the target area
+divided into six paddocks. Measurements of GAI, AGB and litter biomass throughout the growing season are
+done in the target area following the sampling de            sign illustrated in Fig 5, but for the estimation of grazed
+biomass, AGB has to be measured in each paddock every time it is grazed. a) example with a grazing period
+of four rotation  cycles  and  grazing  times  in  each paddock  that  are  short enough  to  expect              no  significant
+regrowth of vegetation during the grazing. b) example with a grazing period of one rotation cycle and grazing
+times in each paddock that are long enough to expect significant regrowth of vegetation during the grazing
+(which implies the use o     f grazing cages). See main text for a detailed explanation.
+
+
+
+                                                                                                                               13
+
+
+===== page 15 =====
+
+                                                                      ICOS Ecosystem Instructions
+                                                                      ANCILLARY DATA - GRASSLANDS
+
+                                                                      Version: 20200316
+
+Measurements at each sampling point
+
+This section describes for each method            step-by-step how to carry out a measurement at a SP-II-
+order sampling point and, if needed, how to calculate from the measurements meaningful values to
+submit to the ETC. If a sampling point is visited for multiple measurements, the destructive sampling
+is   obviously   done    after   the   ceptometer       measurements,   the        plate   measurements        and   the
+measurements   of   canopy   height.          The    canopy   height   measurements   and   the             ceptometer
+measurements should be done before the plate meter measurements. Litter is collected after the
+destructive sampling.
+
+Destructive sampling
+
+Weather conditions
+
+Destructive sampling can in principle be done in any weather conditions yet will be restricted to the
+conditions  in  which  other  concomitantly  used  methods,  such  as  the  plate  meter  and  the  linear
+ceptometer, can be employed (see below).
+
+A sample quadrat
+
+Destructive sampling is done by sampling a square quadrat with a minimum size of 25x25 cm. The
+station PI determines a site-specific quadrat size on the basis of the density and structure of the
+vegetation.  In  grasslands  with  sparse  and  heterogeneous  vegetation,  larger  quadrat  sizes  are
+required than in grasslands with dense, homogeneous vegetation. In row-sown grasslands with clear
+rows, the size of the quadrats is chosen such that the quadrats span an integer number of rows
+(Figure 8). The same quadrat size is used at all sampling points and at all measurement dates in the
+growing season. It is also the quadrat size for the destructive measurement of stubble.
+By internal ICOS convention, the quadrat is oriented north-south and the center of the quadrat falls
+on the exact location of the SP-II-order point where the measurement is done (Figure 8 left). In row-
+sown grasslands with clear rows, quadrats are oriented along the direction of the rows. The center
+of the quadrat may deviate a little from the exact position of the SP-II-order point in order for the
+quadrat to span rows from inter-row to inter-row (Figure 8 right).
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                    Figure 8: A sampling quadrat. See main text.
+
+
+                                                                                                                       14
+
+
+===== page 16 =====
+
+                                                                        ICOS Ecosystem Instructions
+                                                                        ANCILLARY DATA - GRASSLANDS
+
+                                                                        Version: 20200316
+
+Destructive sampling step        -by-step
+
+The sampling is done by clipping vegetation to stubble height, a few centimetres above the ground.
+Vegetation is not clipped to ground to ensure proper vegetation regrowth. The stubble height has
+to be lower than machine cutting height and grazing height, but higher than the critical clipping
+height for proper regrowth. The station PI determines an appropriate stubble height, which is fixed
+for all the measurements in a growing season.
+
+    1.   Install  the  metal  grid,  marking the  quadrat.  Make  sure  the  grid  is  resting  on  the  ground
+         surface  and  not  “floating”  on  the  vegetation.  Be  careful  not  to  include  vegetation  from
+         outside the quadrat or exclude vegetation from inside the quadrat by pushing it under the
+         grid frame.
+
+    2.   Clip all standing vegetation within the quadrat down to the metal grid, i.e. to stubble height
+         (Figure 9a).
+
+    3.   If a very large amount of plant material is collected, the material can be subsampled on a
+         fresh weight basis. First measure the fresh weight (FW) of the full sample with the balance
+         to a precision of 0.01 g or 5% of FW, the smallest of both. Thoroughly mix the full sample
+         and take a subsample that is at least 25% of the whole sample on a FW basis. Determine FW
+         of the subsample with the balance to a precision of 0.01 g or 5% of FW, the smallest of both.
+         Continue the measurements with this subsample. Try nevertheless to avoid subsampling as
+         much as possible, since it introduces error.
+The clipped material can usually not be processed further in the field but is taken to the lab. Put the
+material  in  a  paper  bag  and  keep  it  cool  and  hydrated  until  further processing  (max  24  h  after
+clipping, ideally as soon as possible). This can be done by putting the material in airtight bags inside
+cooling containers or by soaking the green material in a container filled with water. Avoid freezing
+very tender material, particularly when green area has to be determined.
+
+    1.   Separate   the   green   material   from   the   non-green   material.   The   latter   contains   all
+         photosynthetically  inactive  structures,  which  are  usually  of  yellow  or  brown  color.  If  a
+         structure has a distinct green and non-green part, separate the two parts (Fig 9c). If this is
+         not possible, consider the whole structure green if at least 50% of its area is green (Fig 9d).
+         Consider the whole structure non-green if less than 50% of its area is green (Fig 9e).
+
+    2.   Separate   the      green   material   between   legumes   and   non-leguminous   plants.   Further
+         separation of the latter between graminoids and non-leguminous forbs is not mandatory but
+         recommended  (Fig  9b). The  non-green  material does not  have  to  be  separated between
+         plant functional types.
+
+    3.   For GAI: determine for each plant functional type x the total hemi-surface area of the green
+         material (GAx).
+
+         -    The hemi-surface area of flat structures, such as leaves, is determined with a planimeter
+              or with image analysis software after scanning the structures with a flatbed scanner (Fig
+              10).
+
+
+                                                                                                                           15
+
+
+===== page 17 =====
+
+                                                                      ICOS Ecosystem Instructions
+                                                                      ANCILLARY DATA - GRASSLANDS
+
+                                                                      Version: 20200316
+
+         -   The  hemi-surface  area  of  non        -flat  structures  is  determined  by  approximating  the
+             structure as a geometric volume and calculating the hemi                  -surface area of this volume
+             from measurements of basic dimensions.
+
+             Example: A stem with substantial thickness is considered a cylinder and its hemi                   -surface
+             area A is calculated from its length l, measured with a measurement tape to the nearest
+             mm, and its diameter d, measured with a precision caliper to the nearest tenth of a m                     m.
+
+                                                              𝐴  =  Π𝑑𝑙
+                                                                      2
+             The  total  hemi-surface  area  is  obtained  by  summing  the  hemi-surface  area  of  the
+             individually measured structures.
+
+    4.   Put all separated material  in separate paper bags and dry in a drying oven at 65 °C until
+         constant weight is achieved. Usually 48 to 72 hours suffice. Let the dry material cool in a
+         desiccator until it can be weighed.
+    5.   Measure dry weight (DW) of the separated material with a balance to a precision of 0.01 g
+         or 5% of DW, the smallest of both.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                       16
+
+
+===== page 18 =====
+
+                                                                                ICOS Ecosystem Instructions
+                                                                                ANCILLARY DATA - GRASSLANDS
+
+                                                                                Version: 20200316
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Figure 9: a) To clip vegetation to stub        ble height, a metal grid with legs the length of the desired stubble height
+is installed on the quadrat and all plant material is clipped down to the grid. b) Clipped vegetation is separated
+between  green  and  non         -green  material.  The  green  material  is  separ            ated  between  legumes  and  non            -
+leguminous  plants.  It  is  highly  recommended  but  not  mandatory  to  separate  the  latter  further  between
+graminoids  and  non      -leguminous  forbs.  The  non         -green  material  does  not  have  to  be  separated  between
+functional groups. c     -e) Separation of green and non-green material: example for grass leaves. If a structure
+has  a  green  and  a  non    -green  part,  separate  the  two  parts  (c).  If  this  is  not  possible,  consider  the  whole
+structure green if at least 50% of its area is green (d) and consider                 the whole structure non-green if less than
+50% of its area is green (e).
+
+
+                                                                                                                                         17
+
+
+===== page 19 =====
+
+                                                                         ICOS Ecosystem Instructions
+                                                                         ANCILLARY DATA - GRASSLANDS
+
+                                                                         Version: 20200316
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Figure 10: Left: measuring the area of leaves with the LI         -3100A Area Meter from LiCOR Biosciences (above)
+and the WinDIAS system from Delta          -T Devices (below). Right: Hemi       -surface   area calculated with the free
+image analysis software ImageJ for a set of leaves scanned with a standard flatbed scanner. When scanning
+structures, make sure that the individual structures are not folded and do not overlap. In this regard, the
+shown scan is a good example of how it should not be done (see arrows).
+
+
+
+Calculations
+Calculate the Green Area index per plant functional type x (GAI                  x) by dividing the total hemi       -surface
+area of the green material (GA        x) by the area of the quadrat (A). Multiply with            the FW ratio of the full
+sample and the subsample in case the clipped material was subsampled:
+             𝐺𝐴𝐼    =  𝐺𝐴𝑥    𝐹𝑊𝑠𝑎𝑚𝑝𝑙𝑒                                                                    (Eq.1)
+                  𝑥      𝐴  𝐹𝑊𝑠𝑢𝑏𝑠𝑎𝑚𝑝𝑙𝑒
+
+Calculate the green fraction of AGB per plant functional type x (AGBgr_x) by dividing the dry weight
+of the green material (DWgr_x) with the area of the quadrat (A). Multiply with the FW ratio of the full
+sample and the subsample in case the clipped material was subsampled:
+             𝐴𝐺𝐵        =   𝐷𝑊𝑔𝑟_𝑥    𝐹𝑊𝑠𝑎𝑚𝑝𝑙𝑒                                                            (Eq.2)
+                  𝑔𝑟_𝑥         𝐴    𝐹𝑊𝑠𝑢𝑏𝑠𝑎𝑚𝑝𝑙𝑒
+
+Calculate  total non-green  AGB  (AGBnongr)  by dividing the  measured dry weight  of the  non-green
+material (DWnongr) with the area of the quadrat (A). Multiply with the FW ratio of the full sample and
+the subsample in case the clipped material was subsampled:
+            𝐴𝐺𝐵           =  𝐷𝑊𝑛𝑜𝑛𝑔𝑟     𝐹𝑊𝑠𝑎𝑚𝑝𝑙𝑒                                                         (Eq. 3)
+                  𝑛𝑜𝑛𝑔𝑟          𝐴      𝐹𝑊𝑠𝑢𝑏𝑠𝑎𝑚𝑝𝑙𝑒
+
+
+                                                                                                                            18
+
+
+===== page 20 =====
+
+                                                                      ICOS Ecosystem Instructions
+                                                                      ANCILLARY DATA - GRASSLANDS
+
+                                                                      Version: 20200316
+
+
+Plate meter measurements
+
+Weather conditions
+
+Avoid measuring when        vegetation is frozen stiff or when it is heavy from rain.
+
+Sampling area
+
+Measurements are done with a square plate having the same dimensions as the sample qu                          adrat for
+destructive samplings.
+
+A plate measurement step         -by-step
+
+    1.   Place the plate meter at the exact position of the SP-II-order sampling point. Place the stick
+         on the ground surface (Figure 11).
+
+    2.   Hold the meter vertical and gently lower the plate until it is supported by the vegetation
+         beneath. If the vegetation at the sampling point is destructively sampled afterwards, the
+         plate has to align with the boundaries of the quadrat that is to be clipped.
+
+    3.   Wait for the plate to stabilize and record bulk height (= plate height) to the nearest mm.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                     Figure 11: Measuring with the plate meter
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                       19
+
+
+===== page 21 =====
+
+                                                                          ICOS Ecosystem Instructions
+                                                                          ANCILLARY DATA - GRASSLANDS
+
+                                                                          Version: 20200316
+
+Ceptometer measurements
+
+Weather conditions
+Do not measure when there is precipitation. Water droplets and snow on the probe or the external
+PAR   sensor   lead   to   incorrect   PAR   readings.         Do   not   measure   at   temperatures   outside   the
+ceptometer’s range of operation, i.e. bel           ow 0 °C.
+
+Light conditions
+
+Measurements are preferably done in stable light conditions, i.e. under a uniformly blue or grey sky.
+If measuring in unstable conditions, restrict measurements to the brief periods of rather stable light.
+Under broken clouds, the         se are either the sunny intervals or the intervals during which the sun is
+clearly blocked by a cloud. Avoid measurements at the critical moments in between, particularly if
+you  have  a  set-up  where  the  external  PAR  sensor  for  above               -canopy  PAR  measurements             is  not
+installed very near the sampling points where you measure below                       -canopy PAR. There is the risk of
+measuring a different PAR than incident at the plot; imagine the external PAR sensor being shaded
+by a passing cloud while the plot is sunlit.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Figure 12: Measurements are preferably done in stable light conditions, i.e. under a blue sky (a) or a uniformly
+grey sky (b). If measuring in unstable conditions, such as occurring under partly cloudy skies (c,                  d), restrict
+measurements to the brief periods of r        ather stable light.
+
+There is indication that the presence/absence of direct sunlight might slightly affect the ceptometer
+LAI results (unpublished data). For a most consistent GAI course, it is therefore recommended (                             but
+not  mandatory)  to  consistently  meas           ure  in  the  same  light  conditions  throughout  the  growing
+season.  This  means  that  you  could  try  to  either  do  all  measurements  in  the  presence  of  direct
+sunlight or do all in the absence of direct sunlight. Such consistency is not easy to achieve and for
+this reason, as already mentioned, not mandatory.
+
+
+                                                                                                                             20
+
+
+===== page 22 =====
+
+                                                                      ICOS Ecosystem Instructions
+                                                                      ANCILLARY DATA - GRASSLANDS
+
+                                                                      Version: 20200316
+
+Do not measure at solar zenith angles greater than 60°. Of course, high zenith angles cannot be
+avoided in winter, when the sun doesn’t rise above 30° in the sky. At high latitudes, the same goes
+for measurements in early spring and autumn.
+Do  not  measure  at  above-canopy  PAR  <  200  µmol  m             -2 s-1,  as  the  accuracy  of  the  ceptometer
+degrades at these levels.
+
+Measurements at one sampling point
+
+At  each   SP-II-order    sampling  point,  measurements  of  below-canopy  PAR  are  done  with  the
+ceptometer probe at three parallel, north-south oriented probe positions spaced 40 cm apart as
+shown in Figure 13, while  above-canopy PAR is measured simultaneously with the  external PAR
+sensor.  In  row-sown  grasslands  with  clear  rows,  the  probe           is  positioned  between  rows  and  the
+distance between the probe positions is hence adjusted to the distance between rows.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Figure 13: The three probe positions at one sampling point. The black dot shows the exact location of the SP-
+II-order sampling point.
+
+How  to  carry  out  the  measurements  with  the  ceptometer  is  for  each  of  the  two  accepted
+ceptometer models explained in detail in a separate Instructions document:
+
+    -    Instructions for SS1 Sunscan ceptometer
+
+    -    Instructions for AccuPAR LP-80 ceptometer
+
+These  Instructions  documents  explain  how  to  set  up  the  instrument,  how  to  carry  out  the
+measurements at each sampling point following the spatial scheme explained here, and also how
+the output files from the instrument that have to be submitted to the ETC are structured.
+
+Measurements for comparison with directly measured GAI
+
+Ceptometer measurements of GAI have to be compared against directly measured GAI once per
+growing season, at a measurement date for ancillary variables that is close to peak GAI.
+
+                                                                                                                       21
+
+
+===== page 23 =====
+
+                                                                        ICOS Ecosystem Instructions
+                                                                        ANCILLARY DATA - GRASSLANDS
+
+                                                                        Version: 20200316
+
+The measurements for comparison are carried out at the subset of N points where the vegetation
+is clipped afterwards (Fig     ure 4, large black dots). The measurements are done separately from the
+measurements at all 60 points (Fig          ure 4, large black dots). They are         also stored in a separate data
+file. These N points are     at this measurement date          hence visited twice      with the ceptometer       : once as
+part of the “regular” ceptometer measurements done in all 60 points, and once for the comparison
+measurements.  At  each  samplin          g  point,  below-canopy  PAR  is  measured  at  three  parallel  probe
+positions. These have to span the quadrat that is clipped afterwards, so you have to determine a
+proper  distance  between  the  probe  positions  (see  Fig            ure  14).  This  will  be  less  than  the  40  cm
+distance for the “regular” measurements, unless the quadrat is really large. In case of e.g. a 30x30
+cm  quadrat,  the  distance  can  be  10  cm.  In         row-sown  grasslands  with  clear  rows,  the  probe  is
+positioned between rows and the distance between the probe positio                      ns is adjusted to the distance
+between the rows.
+
+GAI is computed from the output of the probe segments or individual photodiodes that fall inside
+the quadrat    only (Figure 14, hatched parts). You have to             record and report to the ETC the number
+of the first and last segment or photodiode inside the quadrat. These can easily be                    derived, knowing
+that the Sunscan probe contains 64 photodiodes spaced 1.56 cm apart and that photodiode 1 is
+near the head and photodiode 64 i          s near the tip of the probe       ; the AccuPAR probe instead is divided
+in 8 segments and segment 1 is closest to the controller and segment 8 is closest to the tip of the
+probe. Always measure with the same part of the probe inside the quadrat. You can mark tha                            t part
+with two pieces of tape on the side of the probe before you start measuring.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Figure 14: The ceptometer measurements for comparison with directly measured GAI. For computation of
+GAI only the readings from the probe part falling inside the quadrat          are used (hatched).     The black dot shows
+the exact location of the SP   -II-order sampling point.
+
+Litter and harvest residue collection
+
+Weather conditions
+
+Litter and harvest residue can be collected in all weather conditions.
+
+
+                                                                                                                          22
+
+
+===== page 24 =====
+
+                                                                         ICOS Ecosystem Instructions
+                                                                         ANCILLARY DATA - GRASSLANDS
+
+                                                                         Version: 20200316
+
+Measurements at one point
+
+Litter collection is done by collecting all litter in the sampling quadrat after clipping the vegetation.
+Collection  of  harvest  residue  in  cut  grasslands  is  done  in  a  large  4x4  m  square  quadrat  that  is
+oriented north     -south and the center of which coincides with t              he location of the SP-II-order sample
+point (Figure 15).
+
+
+
+
+
+
+
+
+
+
+
+
+                                    Figure 15: Collection area for harvest residues
+For the litter collection follow the procedure:
+
+    1.   Handpick all litter within the boundaries of the sampling quadrat, marked by the grid.
+
+    2.   Sort and clean the collected material to discard soil and other non-plant elements, if needed.
+
+    3.   Put the litter material in a paper bag and dry in a drying oven at 65°C until constant weight.
+         Usually 48 to 72 hours suffice.
+    4.   Let the dry material cool in a desiccator until it can be weighed.
+
+    5.   Measure the dry weight (DWlitter) of the litter with a balance to a precision of 0.01 g or 5% of
+         DW, the smallest of both.
+
+For the collection of harvest residue the steps are:
+
+    1.   Collect all harvest residues within the 4x4 m collection area with a rake or a hand rake.
+    2.   Put the collected material in a paper bag and dry in a drying oven at 65°C until constant
+         weight. Usually 48 to 72 hours suffice.
+
+    3.   Measure the litter dry weight (DW) with a balance to a precision of 0.01 g or 5% of DW, the
+         smallest of both.
+
+Calculation
+
+A value for litter biomass is obtained by dividing measured dry weight of litter (DW) by the ground
+surface area of the sampling quadrat (A). Harvest residue is calculated similarly with A = 16 m2.
+
+                 𝑙𝑖𝑡𝑡𝑒𝑟   =  𝐷𝑊𝑙𝑖𝑡𝑡𝑒𝑟                                                                (Eq. 4)
+                                 𝐴
+
+
+                                                                                                                            23
+
+
+===== page 25 =====
+
+                                                                      ICOS Ecosystem Instructions
+                                                                      ANCILLARY DATA - GRASSLANDS
+
+                                                                      Version: 20200316
+
+Stubble measurements
+
+A stubble measurement is         done by first    installing at the SP-II-order sampling point the same metal
+grid that is used for destructive sampling and then clipping the vegetation in the quadrat back to
+stubble height. The stubble is then clipped down to the ground (Figure 16). The collected stubble
+material is rinsed with water to discard adhering soil particles and other non-plant material. Green
+Area index and AGB of the stubble are then determined as described in the Destructive sampling
+procedure. Stubble should however not be separated between plant functional types.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Figure  16:  After  first  clipping  the  vegetation  down  to  stubble  height,  the  stubble  is  clipped  down to the
+ground.
+
+Canopy height measurements
+
+Canopy height is measured by simply placing the pasture ruler on the ground surface at the SP-II-
+order sampling point, holding the ruler vertically, and reading the (average) height of the vegetation
+to the nearest cm. Take multiple readings in the sampling quadrat and average, if deemed needed.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                       24
+
+
+===== page 26 =====
+
+                                                                     ICOS Ecosystem Instructions
+                                                                     ANCILLARY DATA - GRASSLANDS
+
+                                                                     Version: 20200316
+
+MANTENANCE
+
+
+Sensor maintenance
+Ceptometer: Check the dessicant of the external PAR sensor and the probe. Replace if needed.
+
+
+
+Sensor calibration
+
+The external PAR sensor of the ceptometer requires              periodic calibration as its sensitivity is likely to
+shift over time. It should be sent to the manufacturer every few years for recalibration against a
+factory standard. Check your instrument’s User Manual.
+
+
+
+Sensor repair and substitutions
+
+Ceptometer: a new sensor should replace malfunctioning or broken PAR sensors. Probes with one
+or more malfunctioning photodiodes should be sent to the factory for repair
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                     25
+
+
+===== page 27 =====
+
+                                                                    ICOS Ecosystem Instructions
+                                                                    ANCILLARY DATA - GRASSLANDS
+
+                                                                    Version: 20200316
+
+SUBMISSION
+
+
+Ceptometer measurements
+Ceptometer measurements are submitted in the form of the raw                     txt or csv output files that are
+produced by the instrument.        All the information about the file naming convention and structure                is
+provided  in  the   relevant instrument  Instructions        documents.     The  files  are  submitted  after  each
+measurement date using the ETC interface.
+
+Other data and metadata
+All the other data must be submitted using the BADM system and they include the destructive
+measurements for GAI and AGB, the litter measurements (both natural and residual), the plate
+measurements, the canopy height measurements, and their exact locations.
+
+The GAI metadata and measurements are submitted using the “ICOSBADM_GAI” (group GAI and
+CEPT) and in particular:
+    -   The variables of the CEPT group to report the parameter of the SUNSCAN ceptometer and
+        the first and last sensors of the probe when measurements are done for comparison with
+        destructive sampling.
+    -   The variable of the BULKH group to report measurements of the bulk height. This group is
+        present also in the “ICOSBADM_AGB” and need to be reported only using one of the two
+        templates.
+    -   The  variables  of  the  GAI  group  to  report  the  information           and  data  when  destructive
+        measurements are performed (GAI_PLOT, GAI_PLOT_TYPE, GAI_AREA, GAI_METHOD, GAI,
+        GAI_HEIGHTC, GAI_PHEN, GAI_SPP, GAI_PTYPE, GAI_COMMENT, GAI_DATE)
+
+The AGB metadata and measurements are submitted using the “ICOSBADM_AGB” (group AGB)
+and in particular:
+    -   The variables include the information on the location where AGB is measured, the value and
+        the   characteristics   of   the   material   (variables   available   for   grassland   are   AGB_PLOT,
+        AGB_PLOT_TYPE,   AGB_AREA,   AGB,   AGB_HEIGHTC,   AGB_PHEN,   AGB_SPP,   AGB_PTYPE,
+        AGB_COMMENT, AGB_DATE)
+
+The litter (natural and residuals) metadata and measurements are submitted using the
+“ICOSBADM_Litter” (group LITTER) and in particular:
+    -   The variables include the information on the location where litter is measured, the value and
+        the  characteristics  of     the  material  (variables  available  for  grassland  are  LITTER_PLOT,
+        LITTER_AREA, LITTER_TYPE, LITTER, LITTER_COMMENT, LITTER_DATE)
+
+For more information about the variables refer to the Explanations sheet of the templates. For info
+about how to submit BADM variables refer to the Instruction on Using BADM.
+
+
+
+
+                                                                                                                    26
+
+
+===== page 28 =====
+
+                                                                    ICOS Ecosystem Instructions
+                                                                    ANCILLARY DATA - GRASSLANDS
+
+                                                                    Version: 20200316
+
+PROCESSING
+
+
+This section describes the processing applied at          the ETC to the submitted data       .
+
+Data processing
+Calculation of GAI from ceptometer files
+
+SS1 SunScan Canopy Analysis System
+
+The section describes how GAI is computed at the ETC from the submitted PAR data in the files. GAI
+is calculated per SP-II-order sampling point with the algorithm described in the SS1 Sunscan User
+Manual v3.0.
+
+First, PAR transmittance (τ) is calculated from each pair of measured above- and below-canopy PAR
+(PARa and PARb). Each PARb measurement is the average of the 64 photodiodes in the probe, except
+for the measurements for comparison with directly measured GAI, where each PARb measurement
+is the average of the photodiodes in the probe part inside the sample quadrat.
+              𝜏 =  𝑃𝐴𝑅𝑏                                                                              (Eq. 5)
+                   𝑃𝐴𝑅𝑎
+
+Green Area Index is then calculated from τ with an iterative solution for:
+
+              𝜏 =  𝑓𝑏 𝑒𝑥𝑝[−𝐾[1      − 𝑔𝑑𝑖𝑟(1   −  𝑎)]𝐺𝐴𝐼]    +                  direct               (Eq. 6)
+
+              +(1  −  𝑓𝑏)(𝑒𝑥𝑝(−𝐺𝐴𝐼𝑎)        + 𝐴 𝐺𝐴𝐼𝑎3𝑒𝑥𝑝(−𝐵 𝐺𝐴𝐼𝑎𝐶))             diffuse
+
+where
+
+              𝐺𝐴𝐼𝑎   =  𝐺𝐴𝐼  (1  −  𝑔𝑑𝑖𝑓(1  −  𝑎))                                                   (Eq. 7)
+
+The coefficients in Equation 9 are:
+
+              𝐴 =          1                                                                         (Eq. 8)
+                   0.15𝑥1.38+0.007
+
+              𝐵 =  4.32   + 2.60𝑒𝑥𝑝(−2.75𝑥)                                                          (Eq. 9)
+
+              𝐶 =  0.57  −  0.23𝑒𝑥𝑝(−1.40𝑥)                                                          (Eq. 10)
+
+In Equations 5 to 10, fb is beam fraction, K is the extinction coefficient, a is the leaf absorptivity for
+PAR, and gdir and gdif are functions related to the leaf angle distribution parameter ELAPD (x).
+
+The functions gdir and gdif are calculated with:
+              𝑔𝑑𝑖𝑟 =   𝑒𝑥𝑝(−1.5𝑥)(−0.2       +  0.7𝜃2)   +  0.2𝜃5   +  0.3                           (Eq. 11)
+
+
+                                                                                                                    27
+
+
+===== page 29 =====
+
+                                                                        ICOS Ecosystem Instructions
+                                                                        ANCILLARY DATA - GRASSLANDS
+
+                                                                        Version: 20200316
+
+              𝑔𝑑𝑖𝑓   =  0.5                                                                               (Eq. 12)
+
+Beam  fraction  fb     is  calculated  from  measured  total  and  diffuse  above            -canopy  PAR  (PARa        and
+PARa_dif).
+              𝑓   =  𝑃𝐴𝑅𝑎−𝑃𝐴𝑅𝑎_𝑑𝑖𝑓                                                                        (Eq. 13)
+               𝑏           𝑃𝐴𝑅𝑎
+
+The extinction coefficient K is calculated from:
+
+                         √𝑥2+𝑡𝑎𝑛2(𝜃)
+              𝐾  =   𝑥+1.702(𝑥+1.12)−0.708                                                                (Eq. 14)
+
+The zenith angle θ is calculated from site location and date and time of measurement with a set of
+standard astronomical equations.
+
+A GAI value for the sampling point is then simply the average of the three measurements:
+
+              𝐺𝐴𝐼   =   ∑3    𝐺𝐴𝐼                                                                         (Eq. 15)
+                          𝑖=1
+
+AccuPAR LP-80
+
+The  section  describes  how  GAI  is  computed  at  the  ETC  from  the  submitted  PAR  data.                      GAI  is
+calculated  per  SP-II-order  sampling  point  with  the  algorithm  described  in  the  AccuPAR  PAR/LAI
+ceptometer model LP-80  Operator’s Manual Version July 2015. The computed GAI values will in
+principle be the same as the GAI values written in the output files.
+
+First, PAR transmittance (τ) is calculated from each pair of measured above- and below-canopy PAR
+(PARa   and  PARb).  Each  PARa        measurement  is  the  reading  of  the  external  sensor.  Each  PARb
+measurement  is  the  average  of  the  eight  probe  segments,  unless  if  it  is  a  measurement  for
+comparison with directly measured GAI. In that case PARb is the average of the probe segments
+falling inside the sample quadrat.
+
+              𝜏  =  𝑃𝐴𝑅𝑏                                                                                  (Eq. 16)
+                    𝑃𝐴𝑅𝑎
+
+Green Area Index is then calculated from τ with:
+
+                        [(1− 1 )𝑓  −1]ln𝜏
+                            2𝐾   𝑏                                                               2
+              𝐺𝐴𝐼   =     𝐴(1−0.47𝑓   )              with 𝐴   =  0.283    +  0.785𝑎    +  159𝑎            (Eq. 17)
+                                     𝑏
+
+Here  K  is  the  extinction  coefficient,  fb     is  beam  fraction,  and      a  is  leaf  absorptivity  (=  0.9).  The
+extinction coefficient is calculated from zenith angle θ and the leaf angle distribution parameter X:
+
+                           √𝑋2+tan𝜃2
+              𝐾  =   𝑋+1.744(𝑋+1.182)−0.733                                                               (Eq. 18)
+
+
+
+
+
+                                                                                                                          28
+
+
+===== page 30 =====
+
+                                                                      ICOS Ecosystem Instructions
+                                                                      ANCILLARY DATA - GRASSLANDS
+
+                                                                      Version: 20200316
+
+The beam fraction fb in Equation 17 is estimated based on the fraction of potential incoming PAR
+that  reaches  the  canopy.  This  fraction  r  is  the  ratio  of  measured  above-canopy  PAR  (PARa)  to
+potential incoming PAR. The latter is calculated from a solar constant of 2550 μmol m-2 s-1 and zenith
+angle θ:
+              𝑟 =     𝑃𝐴𝑅𝑎                                                                               (Eq. 19)
+                    2550cos𝜃
+
+Here, an r value of 0.82 or above is set to 0.82 (a clear sky), while an r value of 0.2 or below is set to
+0.2 (a fully diffuse sky). Beam fraction is calculated from r with an empirical equation:
+
+              𝑓𝑏  =  1.395   +  𝑟 (−14.43     +  𝑟(48.57    +  𝑟(−59.024      +  24.835𝑟)))              (Eq. 20)
+
+The sun zenith angle θ is calculated from the date and time of measurement and from site location
+with a set of standard astronomical equations.
+
+A GAI value for the sampling point is then simply the average of the three measurements:
+
+              𝐺𝐴𝐼   =  ∑3    𝐺𝐴𝐼                                                                         (Eq. 21)
+                         𝑖=1
+
+Calculation of averages for the target area
+
+Averages  and  confidence  intervals  for  target  area  GAI  and  AGB  are  obtained  from  the  double
+sampling data using the relationships between bulk height, GAI, and AGB that are derived from the
+measurements at the N SP-II-order sampling points and then applied to infer GAI and AGB from the
+bulk height measured at all 60 SP-II-order sampling points. Two examples of such relationships from
+field data  are  shown  in Figure      17.  The  calculations  of  such  averages  and  confidence  intervals  is
+described in standard textbooks on sampling and rely on (linear) relationships between bulk height
+and GAI and AGB.
+
+If  GAI  is  measured  with  the  ceptometer,  a  target  area  average            and  its  standard  deviation  are
+calculated from the 60 sampling point values.
+
+For litter biomass, an average is calculated from the measurements at the N SP-II-order sampling
+points.
+
+Calculation of harvest biomass, grazed biomass, and yearly ANPP
+
+Harvest   biomass  is  calculated  for  each  cutting  event  as  the  difference  between  AGB  measured
+before the  cutting and AGB measured after the cutting. This value  is then corrected for the  cut
+biomass left on the field, which is measured as harvest residue. The amount                       of carbon exported
+from the grassland site through harvest is derived from harvest biomass with the carbon content
+values from vegetation samples analysed at the central ETC lab in Bordeaux.
+
+
+
+
+                                                                                                                        29
+
+
+===== page 31 =====
+
+                                                                         ICOS Ecosystem Instructions
+                                                                         ANCILLARY DATA - GRASSLANDS
+
+                                                                         Version: 20200316
+
+Grazed  biomass  is  calculated  for  each  grazing  period  by  summing  t              he  differences  between  AGB
+inside and outside the grazing cages, measured once or multiple times in the grazing period. In short
+rotational grazing systems, grazed biomass is calculated by summing the differences between AGB
+before and after the grazing, m         easured in each paddock each time it is grazed.
+
+Yearly ANPP is calculated in unmanaged grasslands by summing the positive changes in measured
+aboveground plus litter biomass between each two subsequent measurement dates. In grasslands
+that are cut and/or       grazed, yearly ANPP is calculated as the difference in aboveground plus litter
+biomass between the start and the end of the growing season, plus total harvest biomass and grazed
+biomass.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Figure 17: Examples of linear fits between GAI, AGB, and bulk height: (a) from measurements at nine sampling
+points in a row-sown grassland for silage making (Wilrijk, Belgium); (b) from measurements at eight sampling
+points  and  in  three  grazing  cages  in  a  grazed  grassland  (Dorinne,  Belgium).  Dashed  lines  represent  95%
+confidence bands.
+
+
+
+
+
+
+
+
+                                                                                                                            30
+
+
+===== page 32 =====
+
+                                                                     ICOS Ecosystem Instructions
+                                                                     ANCILLARY DATA - GRASSLANDS
+
+                                                                     Version: 20200316
+
+Calculation of the number of sampling points N
+
+The number of sampling points N is calculated from the             direct AGB measurements performed at the
+beginning of the station op      eration in the context of the site characterization (see Instructions for
+Site  Characterization  Measurements  in  Grasslands)           .  N  is  calculated  as  the  minimum  number  of
+direct AGB measurements needed to estimate the mean AGB with a target margin of error:
+
+                        𝑡    𝑠    2
+              𝑁  =  (𝑌   𝑋−1    )                                                                      (Eq. 22)
+                            ̅̅̅̅̅̅
+                       ⁄100 𝐴𝐺𝐵
+
+with N being rounded up to the next whole number. Here, the margin of error is expressed as a
+percentage Y of the mean, X is the number of direct AGB measurements done (≥30), and t is the t-
+                                                                                                 ̅̅̅̅̅̅
+statistic at a given confidence level and X-1 degrees of freedom. In Equation 25, 𝐴𝐺𝐵 is the mean of
+the X measurements and s is the sample standard deviation:
+
+                        ∑𝑋   𝐴𝐺𝐵           ∑𝑋   (𝐴𝐺𝐵  −𝐴𝐺𝐵)2
+              ̅̅̅̅̅̅     𝑖=1     𝑖       √   𝑖=1     𝑖
+              𝐴𝐺𝐵    =      𝑋     ; 𝑠 =           𝑋−1                                                  (Eqs. 23 & 24)
+
+These calculations are done centrally at the ETC from the uploaded measurement data. The ETC has
+to define confidence levels and target margin of errors for Class 1 and Class 2 stations.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                      31
+
+
+===== page 33 =====
+
+                                                                      ICOS Ecosystem Instructions
+                                                                      ANCILLARY DATA - GRASSLANDS
+
+                                                                      Version: 20200316
+
+APPENDIX: Building a plate meter
+
+
+A plate meter can easily be built from cheap materials available at any DIY store.                    The plate meter
+shown in section 1.3.2 is constructed from a broom stick, a square acrylic plastic plate, a piece of
+PVC tube, and a paper measurement tape with millimeter precision (Fig                   ure A1a). A hole is drilled in
+the center of the plate with a diameter          equal to the outer diameter of the PVC tube. The PVC tube
+fits into the hole and is glued to the plate with super glue. The PVC tube has an inner diameter
+slightly larger than the stick and facilitates smooth gliding of the plate along the stick. The pape                     r
+measurement tape is attached to the broom stick using double-sided adhesive tape. The end of the
+stick is somewhat pointed for easier penetration through the grass vegetation when placing the
+meter  on  the  ground  surface.  Figure  A1b  shows  another  and  even               simpler  plate,  described  in
+Rayburn,  E.B.  and  Lozier,  J.  (2003)      A  falling  plate  meter  for  estimating  pasture  forage  mass.
+Extension Service, West Virginia University. Nov 2003.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                              Figure A1: Two designs for a home-made plate meter.
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                       32
